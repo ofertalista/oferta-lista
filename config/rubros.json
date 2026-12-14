@@ -1,0 +1,47 @@
+{
+  "zona_horaria": "America/Santiago",
+  "dias_atras": 1,
+  "umbral_puntaje": 3,
+  "horas_minimas": {"Compra Ágil": 6, "Licitación": 48},
+  "ofertas_competencia_alta": 10,
+  "detalle_compra_agil": false,
+  "max_paginas_compra_agil": 200,
+  "url_compra_agil": "",
+  "resumen_max_items": 15,
+  "rubros": {
+    "produccion-eventos": {
+      "nombre": "Producción de eventos",
+      "fuertes": [
+        "produccion de eventos", "produccion integral", "amplificacion", "iluminacion escenica",
+        "escenario", "tarima", "arriendo de carpas", "arriendo de toldos", "pantalla led",
+        "ceremonia", "seminario", "show artistico", "animacion"
+      ],
+      "incluir": [
+        "evento", "eventos", "sonido", "iluminacion", "carpa", "carpas", "toldo", "toldos",
+        "montaje", "fiesta", "celebracion", "aniversario", "feria", "inauguracion",
+        "lanzamiento", "actividad comunitaria", "audiovisual", "banqueteria", "musica en vivo",
+        "presentacion artistica", "fonda", "fiestas patrias", "navidad", "graduacion", "licenciatura"
+      ],
+      "excluir": [
+        "evento adverso", "eventos adversos", "software", "licencia de software", "vehiculo",
+        "neumatico", "medicamento", "reactivo", "insumo medico", "examen", "camara de seguridad"
+      ]
+    },
+    "aseo": {
+      "nombre": "Aseo y limpieza",
+      "fuertes": [
+        "servicio de aseo", "servicios de aseo", "articulos de aseo", "insumos de aseo",
+        "limpieza", "sanitizacion", "desinfeccion", "desratizacion", "fumigacion"
+      ],
+      "incluir": [
+        "aseo", "higiene", "detergente", "cloro", "papel higienico", "toalla de papel",
+        "toallas de papel", "jabon", "lavaloza", "limpiavidrios", "bolsas de basura",
+        "basura", "mopa", "escobillon", "desengrasante", "alcohol gel", "control de plagas"
+      ],
+      "excluir": [
+        "limpieza de datos", "limpieza de base de datos", "aseo vehicular", "lavado de vehiculos",
+        "software", "limpieza de fosas", "limpieza de canales", "limpieza de playas"
+      ]
+    }
+  }
+}
