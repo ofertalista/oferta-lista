@@ -1,0 +1,161 @@
+"""Proceso diario: descarga, filtra, guarda y publica.
+
+Uso:
+    python -m oferta_lista.main                  # con la API real (necesita MP_TICKET)
+    python -m oferta_lista.main --archivos tests/datos --ahora 2026-12-15T09:00:00-03:00
+"""
+import argparse
+import json
+import os
+import sys
+from datetime import datetime, timedelta
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from . import generar
+from .api import Cliente, ErrorAPI, FuenteArchivos
+from .filtros import Rubro, clasificar, prefiltro_nombre, recomendar
+from .oportunidades import desde_compra_agil, desde_licitacion, leer_fecha
+
+RAIZ = Path(__file__).resolve().parent.parent
+
+
+def cargar_json(ruta, defecto):
+    try:
+        with open(ruta, encoding="utf-8") as f:
+            return json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return defecto
+
+
+def guardar(ruta, contenido):
+    ruta = Path(ruta)
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    texto = contenido if isinstance(contenido, str) else json.dumps(contenido, ensure_ascii=False, indent=1)
+    ruta.write_text(texto, encoding="utf-8")
+
+
+def recoger(fuente, cfg, rubros, ahora, errores):
+    nuevas = []
+    dias = int(cfg.get("dias_atras", 1))
+
+    # Licitaciones (v1): lista por fecha, detalle solo de lo que puede calzar.
+    try:
+        vistos = set()
+        for d in range(dias + 1):
+            for x in fuente.licitaciones_por_fecha((ahora - timedelta(days=d)).date()):
+                codigo = x.get("CodigoExterno")
+                if not codigo or codigo in vistos:
+                    continue
+                vistos.add(codigo)
+                if str(x.get("CodigoEstado", "5")) not in ("5", "Publicada", "publicada"):
+                    continue
+                if not prefiltro_nombre(x.get("Nombre"), rubros):
+                    continue
+                detalle = fuente.licitacion(codigo) or x
+                nuevas.append(desde_licitacion(detalle))
+    except ErrorAPI as ex:
+        errores.append(f"Licitaciones: {ex}")
+
+    # Compra Ágil (v2): la lista trae nombre y descripción, suficiente para filtrar.
+    try:
+        desde = ahora - timedelta(days=dias, hours=2)
+        for item in fuente.compras_agiles(desde, ahora, max_paginas=int(cfg.get("max_paginas_compra_agil", 200))):
+            op = desde_compra_agil(item, url_plantilla=cfg.get("url_compra_agil", ""))
+            if cfg.get("detalle_compra_agil") and clasificar(op, rubros, cfg["umbral_puntaje"]):
+                det = fuente.compra_agil(op["codigo"])
+                if det:
+                    op = desde_compra_agil(item, det, cfg.get("url_compra_agil", ""))
+            nuevas.append(op)
+    except ErrorAPI as ex:
+        errores.append(f"Compra Ágil: {ex}")
+    return nuevas
+
+
+def procesar(raiz, fuente, ahora, cfg):
+    rubros = [Rubro(k, v) for k, v in cfg["rubros"].items()]
+    errores = []
+    previas = cargar_json(raiz / "data" / "oportunidades.json", [])
+    nuevas = recoger(fuente, cfg, rubros, ahora, errores)
+
+    todas = {op["codigo"]: op for op in previas if op.get("codigo")}
+    for op in nuevas:
+        if op.get("codigo"):
+            todas[op["codigo"]] = op
+
+    abiertas = []
+    for op in todas.values():
+        cierre = leer_fecha(op.get("cierre"))
+        if cierre and cierre <= ahora:
+            continue
+        calce = clasificar(op, rubros, cfg["umbral_puntaje"])
+        if not calce:
+            continue
+        mejor = max(v["puntaje"] for v in calce.values())
+        rec = recomendar(op, mejor, ahora, cfg)
+        if rec is None:
+            continue
+        op["rubros"] = calce
+        op["recomendacion"], op["motivo"] = rec
+        abiertas.append(op)
+
+    abiertas.sort(key=lambda o: (o.get("cierre") or "9999", o["codigo"]))
+    guardar(raiz / "data" / "oportunidades.json", abiertas)
+
+    conteos = {}
+    carpeta = raiz / "docs" / "oportunidades"
+    for r in rubros:
+        del_rubro = [op for op in abiertas if r.id in op["rubros"]]
+        conteos[r.id] = len(del_rubro)
+        guardar(carpeta / f"{r.id}.html", generar.pagina_rubro(r, del_rubro, rubros, ahora))
+        recientes = [
+            op for op in del_rubro
+            if (leer_fecha(op.get("publicada")) or ahora) >= ahora - timedelta(days=7)
+        ]
+        guardar(
+            raiz / "resumenes" / f"{ahora:%Y-%m-%d}-{r.id}.txt",
+            generar.resumen_texto(r, recientes, ahora, int(cfg.get("resumen_max_items", 15))),
+        )
+    guardar(carpeta / "index.html", generar.pagina_indice(rubros, conteos, ahora))
+
+    estado = {
+        "ejecutado": ahora.isoformat(),
+        "nuevas_revisadas": len(nuevas),
+        "abiertas_por_rubro": conteos,
+        "llamadas_api": getattr(fuente, "llamadas", None),
+        "errores": errores,
+    }
+    guardar(raiz / "data" / "estado.json", estado)
+    return estado
+
+
+def main(argv=None):
+    p = argparse.ArgumentParser(description="Oferta Lista: oportunidades diarias de Mercado Público")
+    p.add_argument("--raiz", default=str(RAIZ), help="carpeta del proyecto")
+    p.add_argument("--archivos", help="carpeta con respuestas guardadas (sin conexión)")
+    p.add_argument("--ahora", help="fecha y hora ISO, para pruebas")
+    a = p.parse_args(argv)
+
+    raiz = Path(a.raiz)
+    cfg = cargar_json(raiz / "config" / "rubros.json", None)
+    if not cfg:
+        print("No se pudo leer config/rubros.json", file=sys.stderr)
+        return 2
+    tz = ZoneInfo(cfg.get("zona_horaria", "America/Santiago"))
+    ahora = datetime.fromisoformat(a.ahora).astimezone(tz) if a.ahora else datetime.now(tz)
+
+    try:
+        fuente = FuenteArchivos(a.archivos) if a.archivos else Cliente()
+    except ErrorAPI as ex:
+        print(f"Error: {ex}", file=sys.stderr)
+        return 2
+
+    estado = procesar(raiz, fuente, ahora, cfg)
+    print(json.dumps(estado, ensure_ascii=False, indent=1))
+    if estado["errores"] and estado["nuevas_revisadas"] == 0:
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
