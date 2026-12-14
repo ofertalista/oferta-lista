@@ -1,0 +1,28 @@
+{
+ "Cantidad": 1,
+ "Listado": [
+  {
+   "CodigoExterno": "PRUEBA-2-LP26",
+   "Nombre": "Servicio de aseo y limpieza de dependencias (PRUEBA)",
+   "Descripcion": "Aseo diario de oficinas.",
+   "CodigoEstado": 5,
+   "Moneda": "CLP",
+   "MontoEstimado": 42000000,
+   "Comprador": {
+    "NombreOrganismo": "Servicio de PRUEBA",
+    "RegionUnidad": "Región de Valparaíso"
+   },
+   "Fechas": {
+    "FechaPublicacion": "2026-12-15T08:30:00",
+    "FechaCierre": "2026-12-16T12:00:00"
+   },
+   "Items": {
+    "Listado": [
+     {
+      "NombreProducto": "Servicios de limpieza de edificios"
+     }
+    ]
+   }
+  }
+ ]
+}

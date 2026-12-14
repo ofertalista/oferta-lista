@@ -1,0 +1,195 @@
+{
+ "success": "OK",
+ "trace": "prueba",
+ "errors": [],
+ "payload": {
+  "items": [
+   {
+    "codigo": "PRUEBA-11-COT26",
+    "nombre": "Amplificación e iluminación para ceremonia de fin de año (PRUEBA)",
+    "estado": {
+     "id_estado": 2,
+     "codigo": "publicada",
+     "glosa": "Publicada"
+    },
+    "convocatoria": {
+     "estado_convocatoria": "primer_llamado",
+     "descripcion": "Arriendo de equipos de sonido para ceremonia."
+    },
+    "fechas": {
+     "fecha_publicacion": "2026-12-15T10:00:00Z",
+     "fecha_cierre": "2026-12-17T18:00:00Z",
+     "fecha_ultimo_cambio": "2026-12-15T10:00:00Z"
+    },
+    "montos": {
+     "moneda": "CLP",
+     "monto_disponible": 3200000,
+     "monto_disponible_clp": 3200000
+    },
+    "institucion": {
+     "organismo_comprador": "Municipalidad de PRUEBA",
+     "rut": "11111111-1",
+     "unidad_compra": "Adquisiciones",
+     "region": 13,
+     "nombre_region": "Región Metropolitana de Santiago"
+    },
+    "resumen": {
+     "total_ofertas_recibidas": 2
+    },
+    "links": {
+     "detalle": "https://api2.mercadopublico.cl/v2/compra-agil/PRUEBA-11-COT26"
+    }
+   },
+   {
+    "codigo": "PRUEBA-12-COT26",
+    "nombre": "Artículos de aseo para escuela (PRUEBA)",
+    "estado": {
+     "id_estado": 2,
+     "codigo": "publicada",
+     "glosa": "Publicada"
+    },
+    "convocatoria": {
+     "estado_convocatoria": "primer_llamado",
+     "descripcion": "Cloro, detergente y papel higiénico."
+    },
+    "fechas": {
+     "fecha_publicacion": "2026-12-15T10:00:00Z",
+     "fecha_cierre": "2026-12-18T18:00:00Z",
+     "fecha_ultimo_cambio": "2026-12-15T10:00:00Z"
+    },
+    "montos": {
+     "moneda": "CLP",
+     "monto_disponible": 900000,
+     "monto_disponible_clp": 900000
+    },
+    "institucion": {
+     "organismo_comprador": "Municipalidad de PRUEBA",
+     "rut": "11111111-1",
+     "unidad_compra": "Adquisiciones",
+     "region": 13,
+     "nombre_region": "Región Metropolitana de Santiago"
+    },
+    "resumen": {
+     "total_ofertas_recibidas": 14
+    },
+    "links": {
+     "detalle": "https://api2.mercadopublico.cl/v2/compra-agil/PRUEBA-12-COT26"
+    }
+   },
+   {
+    "codigo": "PRUEBA-13-COT26",
+    "nombre": "Arriendo de carpas para operativo (PRUEBA)",
+    "estado": {
+     "id_estado": 2,
+     "codigo": "publicada",
+     "glosa": "Publicada"
+    },
+    "convocatoria": {
+     "estado_convocatoria": "primer_llamado",
+     "descripcion": "Carpas y toldos."
+    },
+    "fechas": {
+     "fecha_publicacion": "2026-12-15T10:00:00Z",
+     "fecha_cierre": "2026-12-15T15:00:00Z",
+     "fecha_ultimo_cambio": "2026-12-15T10:00:00Z"
+    },
+    "montos": {
+     "moneda": "CLP",
+     "monto_disponible": 1100000,
+     "monto_disponible_clp": 1100000
+    },
+    "institucion": {
+     "organismo_comprador": "Municipalidad de PRUEBA",
+     "rut": "11111111-1",
+     "unidad_compra": "Adquisiciones",
+     "region": 13,
+     "nombre_region": "Región Metropolitana de Santiago"
+    },
+    "resumen": {
+     "total_ofertas_recibidas": 1
+    },
+    "links": {
+     "detalle": "https://api2.mercadopublico.cl/v2/compra-agil/PRUEBA-13-COT26"
+    }
+   },
+   {
+    "codigo": "PRUEBA-14-COT26",
+    "nombre": "Compra de resmas de papel (PRUEBA)",
+    "estado": {
+     "id_estado": 2,
+     "codigo": "publicada",
+     "glosa": "Publicada"
+    },
+    "convocatoria": {
+     "estado_convocatoria": "primer_llamado",
+     "descripcion": "Papel carta."
+    },
+    "fechas": {
+     "fecha_publicacion": "2026-12-15T10:00:00Z",
+     "fecha_cierre": "2026-12-18T18:00:00Z",
+     "fecha_ultimo_cambio": "2026-12-15T10:00:00Z"
+    },
+    "montos": {
+     "moneda": "CLP",
+     "monto_disponible": 500000,
+     "monto_disponible_clp": 500000
+    },
+    "institucion": {
+     "organismo_comprador": "Municipalidad de PRUEBA",
+     "rut": "11111111-1",
+     "unidad_compra": "Adquisiciones",
+     "region": 13,
+     "nombre_region": "Región Metropolitana de Santiago"
+    },
+    "resumen": {
+     "total_ofertas_recibidas": 3
+    },
+    "links": {
+     "detalle": "https://api2.mercadopublico.cl/v2/compra-agil/PRUEBA-14-COT26"
+    }
+   },
+   {
+    "codigo": "PRUEBA-15-COT26",
+    "nombre": "Sanitización de recintos (PRUEBA) cerrada",
+    "estado": {
+     "id_estado": 2,
+     "codigo": "publicada",
+     "glosa": "Publicada"
+    },
+    "convocatoria": {
+     "estado_convocatoria": "primer_llamado",
+     "descripcion": "Sanitización."
+    },
+    "fechas": {
+     "fecha_publicacion": "2026-12-15T10:00:00Z",
+     "fecha_cierre": "2026-12-14T18:00:00Z",
+     "fecha_ultimo_cambio": "2026-12-15T10:00:00Z"
+    },
+    "montos": {
+     "moneda": "CLP",
+     "monto_disponible": 700000,
+     "monto_disponible_clp": 700000
+    },
+    "institucion": {
+     "organismo_comprador": "Municipalidad de PRUEBA",
+     "rut": "11111111-1",
+     "unidad_compra": "Adquisiciones",
+     "region": 13,
+     "nombre_region": "Región Metropolitana de Santiago"
+    },
+    "resumen": {
+     "total_ofertas_recibidas": 4
+    },
+    "links": {
+     "detalle": "https://api2.mercadopublico.cl/v2/compra-agil/PRUEBA-15-COT26"
+    }
+   }
+  ],
+  "paginacion": {
+   "total_paginas": 1,
+   "numero_pagina": 1,
+   "tamano_pagina": 50,
+   "total_resultados": 5
+  }
+ }
+}

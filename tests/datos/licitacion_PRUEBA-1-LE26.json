@@ -1,0 +1,33 @@
+{
+ "Cantidad": 1,
+ "Listado": [
+  {
+   "CodigoExterno": "PRUEBA-1-LE26",
+   "Nombre": "Producción integral de seminario regional de PRUEBA",
+   "Descripcion": "Servicio de producción de eventos: amplificación, iluminación y coffee para 200 personas.",
+   "Estado": "Publicada",
+   "CodigoEstado": 5,
+   "Tipo": "LE",
+   "Moneda": "CLP",
+   "MontoEstimado": 18500000,
+   "Comprador": {
+    "NombreOrganismo": "Organismo de PRUEBA",
+    "RegionUnidad": "Región Metropolitana de Santiago",
+    "ComunaUnidad": "Santiago"
+   },
+   "Fechas": {
+    "FechaPublicacion": "2026-12-15T09:00:00",
+    "FechaCierre": "2026-12-24T15:00:00"
+   },
+   "Items": {
+    "Cantidad": 1,
+    "Listado": [
+     {
+      "NombreProducto": "Servicios de producción de eventos",
+      "Descripcion": "Sonido e iluminación"
+     }
+    ]
+   }
+  }
+ ]
+}
