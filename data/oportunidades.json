@@ -1,31 +1,5 @@
 [
  {
-  "codigo": "1057491-2271-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "PANO A BASE DE AMONIO CUATERNARIO LIMPIEZA ANGIOGRAFO",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 350000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T07:55:00-03:00",
-  "cierre": "2026-12-15T08:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
   "codigo": "2663-484-COT26",
   "tipo": "Compra Ágil",
   "nombre": "SERVICIO DE PRODUCCION DE EVENTOS NAVIDAD 2026 18.12.2026 (PROVENIENTE 2663-479-COT26)",
@@ -52,32 +26,6 @@
   },
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
- },
- {
-  "codigo": "1057491-2273-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "CEPILLO PARA LIMPIEZA DE ENDOSCOPIO(Cepillo Para Limpieza De Endoscopio 6 MM corresponde A 6 MM para tamaño canal de 4 a 5m)",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 1300000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T08:53:00-03:00",
-  "cierre": "2026-12-15T09:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
   "codigo": "2696-103-COT26",
@@ -483,33 +431,6 @@
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
-  "codigo": "4429-149-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQUISICION DE DULCES FIESTA DE NAVIDAD SERVICIO DE BIENESTAR APS",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "MUNICIPALIDAD DE HUALPEN",
-  "region": "Región del Biobío",
-  "comuna": "",
-  "monto": 1600000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T11:34:00-03:00",
-  "cierre": "2026-12-15T12:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "fiesta",
-     "navidad"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
   "codigo": "2256-116-COT26",
   "tipo": "Compra Ágil",
   "nombre": "SERVICIO DE MANTENCIÓN Y LIMPIEZA DE CANALETAS - EDIFICIO DEPROV. CURICÓ.",
@@ -561,32 +482,6 @@
   },
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
- },
- {
-  "codigo": "1079454-773-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "CONTRATACIÓN DEL SERVICIO DE LIMPIEZA Y EXTRACCIÓN DE AGUAS SERVIDAS DE FOSA SÉPTICA DEL RETÉN SOCOMPA (F). DOE 265232486",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "SECCIÓN COMPRAS II ZONA",
-  "region": "Región de Antofagasta",
-  "comuna": "",
-  "monto": 1400000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T12:18:00-03:00",
-  "cierre": "2026-12-15T13:30:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
   "codigo": "1165648-313-COT26",
@@ -767,32 +662,6 @@
     "puntaje": 4,
     "terminos": [
      "amplificacion"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
-  "codigo": "1422824-2173-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "(BMH) SISTEMA DE LIMPIEZA DE TEJIDO OSEO (REF. SURGILAV) (adjuntar ficha tecnica)",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL CARLOS VAN BUR",
-  "region": "Región de Valparaíso",
-  "comuna": "",
-  "monto": 1000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T14:21:00-03:00",
-  "cierre": "2026-12-15T15:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
     ]
    }
   },
@@ -1122,33 +991,6 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
-  "codigo": "3756-851-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "CONFITES Y BEBESTIBLES FIESTA DE NAVIDAD MUNICIPAL 2026",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE PELARCO",
-  "region": "Región del Maule",
-  "comuna": "",
-  "monto": 5729850,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T16:03:00-03:00",
-  "cierre": "2026-12-15T16:05:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "fiesta",
-     "navidad"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
   "codigo": "4328-1441-COT26",
   "tipo": "Compra Ágil",
   "nombre": "LA MUNICIPALIDAD DE ÑIQUEN REQUIERE SISTEMA DE CONTROL DE ILUMINACION PARA EVENTOS MUNICIPALES",
@@ -1214,32 +1056,6 @@
   "monto": 1100000,
   "moneda": "CLP",
   "publicada": "2026-12-14T16:26:00-03:00",
-  "cierre": "2026-12-15T16:30:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
-  "codigo": "1233613-587-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIOS DE LIMPIEZA DE FOSA PARA ESCUELA DE SENO OBSTRUCCIÓN",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "Servicio Local de Educación Pública Magallanes",
-  "region": "Región de Magallanes y de la Antártica",
-  "comuna": "",
-  "monto": 1500000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T16:19:00-03:00",
   "cierre": "2026-12-15T16:30:00-03:00",
   "ofertas": 0,
   "url": "",
@@ -1845,32 +1661,6 @@
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
-  "codigo": "2403-1113-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Servicio de Mantención y Limpieza de máquinas enfardadoras.",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE PENALOLEN",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 3000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T17:38:00-03:00",
-  "cierre": "2026-12-15T18:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
   "codigo": "4179-329-COT26",
   "tipo": "Compra Ágil",
   "nombre": "CENA CELEBRACION DE NAVIDAD PERSONAS MAYORES.",
@@ -2023,32 +1813,6 @@
     "puntaje": 4,
     "terminos": [
      "fumigacion"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
-  "codigo": "1208066-600-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE SERVICIO DE INSPECCIÓN AUDIOVISUAL, DIAGNÓSTICO, LIMPIEZA Y CATASTRO DE CÁMARAS DE ALCANTARILLADO Y DUCTOS SANITARIOS, UNIVERSIDAD DE TALCA",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "UNIVERSIDAD DE TALCA",
-  "region": "Región del Maule",
-  "comuna": "",
-  "monto": 3500000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T09:16:00-03:00",
-  "cierre": "2026-12-16T09:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
     ]
    }
   },
