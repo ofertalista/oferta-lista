@@ -1,2 +1,2 @@
 Aquí el proceso diario guarda un resumen en texto por rubro (AAAA-MM-DD-rubro.txt).
-Claude los usa para redactar el correo semanal gratis. No aparecen en el sitio web, que publica solo la carpeta docs.
+Sirven para armar el correo semanal gratis. No aparecen en el sitio web, que publica solo la carpeta docs.
