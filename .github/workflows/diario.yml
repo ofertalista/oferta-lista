@@ -4,6 +4,8 @@ on:
   schedule:
     # 10:17 UTC = 07:17 en Chile con horario de verano (06:17 en invierno)
     - cron: "17 10 * * *"
+    # Segunda pasada, por si GitHub se salta la primera: 15:43 UTC = 12:43 en Chile (verano)
+    - cron: "43 15 * * *"
   workflow_dispatch:
 
 permissions:
