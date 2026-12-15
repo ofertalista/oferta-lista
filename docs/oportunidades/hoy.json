@@ -1,146 +1,14 @@
 {
- "actualizado": "2026-12-14T20:35:28-03:00",
+ "actualizado": "2026-12-15T13:43:57-03:00",
  "fuente": "Dirección ChileCompra",
  "rubros": [
   {
    "id": "produccion-eventos",
    "nombre": "Producción de eventos",
    "publico": "productoras de eventos",
-   "abiertas": 54,
+   "abiertas": 65,
    "pagina": "oportunidades/produccion-eventos.html",
    "items": [
-    {
-     "nombre": "SERVICIO DE PRODUCCION DE EVENTOS NAVIDAD 2026 18.12.2026 (PROVENIENTE 2663-479-COT26)",
-     "organismo": "ILUSTRE MUNICIPALIDAD DE NATALES",
-     "region": "Región de Magallanes y de la Antártica",
-     "monto": 3000000,
-     "cierre": "2026-12-15T08:30:00-03:00",
-     "tipo": "Compra Ágil",
-     "codigo": "2663-484-COT26",
-     "url": "",
-     "recomendacion": "Postular"
-    },
-    {
-     "nombre": "ESCENARIO LO ZARATE",
-     "organismo": "I MUNICIPALIDAD DE CARTAGENA",
-     "region": "Región de Valparaíso",
-     "monto": 7000000,
-     "cierre": "2026-12-15T09:00:00-03:00",
-     "tipo": "Compra Ágil",
-     "codigo": "2696-103-COT26",
-     "url": "",
-     "recomendacion": "Revisar"
-    },
-    {
-     "nombre": "Toldos 3x3 plegable azul programa GET, carpa azul filtro, UV e impermeable con logo estampado en  la cenefa",
-     "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE SAN ANTONIO",
-     "region": "Región de Valparaíso",
-     "monto": 500000,
-     "cierre": "2026-12-15T10:00:00-03:00",
-     "tipo": "Compra Ágil",
-     "codigo": "2932-175-COT26",
-     "url": "",
-     "recomendacion": "Revisar"
-    },
-    {
-     "nombre": "PRODUCCIÓN CELEBRACIÓN NAVIDAD SERVICIO BIENESTAR",
-     "organismo": "UNIVERSIDAD DE LOS LAGOS",
-     "region": "Región de los Lagos",
-     "monto": 4236400,
-     "cierre": "2026-12-15T10:30:00-03:00",
-     "tipo": "Compra Ágil",
-     "codigo": "1071775-99-COT26",
-     "url": "",
-     "recomendacion": "Revisar"
-    },
-    {
-     "nombre": "ADQUISICION DE INSUMOS PARA FIESTA DE NAVIDAD ESFOCAR GRUPO TEMUCO AÑO 2026",
-     "organismo": "Carabineros de Chile - IX Zona Araucania",
-     "region": "Región de la Araucanía",
-     "monto": 326916,
-     "cierre": "2026-12-15T10:30:00-03:00",
-     "tipo": "Compra Ágil",
-     "codigo": "3434-57-COT26",
-     "url": "",
-     "recomendacion": "Revisar"
-    },
-    {
-     "nombre": "SERVICIO DE COCTEL PARA 120 PERSONAS  ACTIVIDAD “CEREMONIA DE FINALIZACION 2º SEMESTRE PROGRAMA EQUINOTERAPIA” – DIDECO.",
-     "organismo": "I MUNICIPALIDAD DE ARAUCO",
-     "region": "Región del Biobío",
-     "monto": 400000,
-     "cierre": "2026-12-15T10:30:00-03:00",
-     "tipo": "Compra Ágil",
-     "codigo": "4414-930-COT26",
-     "url": "",
-     "recomendacion": "Revisar"
-    },
-    {
-     "nombre": "Arriendo, traslado, montaje, operación y desmontaje de sistemas de sonido, iluminación y energía eléctrica para las presentaciones artísticas de la Feria Navideña Marchigue 2026. Según TDR adjunto.",
-     "organismo": "I MUNICIPALIDAD DE MARCHIGUE",
-     "region": "Región del Libertador General Bernardo O´Higgins",
-     "monto": 1900000,
-     "cierre": "2026-12-15T11:00:00-03:00",
-     "tipo": "Compra Ágil",
-     "codigo": "3598-308-COT26",
-     "url": "",
-     "recomendacion": "Postular"
-    },
-    {
-     "nombre": "SERVICIO DE AMPLIFICACION E ILUMINACION FERIA NAVIDEÑA",
-     "organismo": "I MUNICIPALIDAD DE MAFIL",
-     "region": "Región de Los Ríos",
-     "monto": 300000,
-     "cierre": "2026-12-15T11:00:00-03:00",
-     "tipo": "Compra Ágil",
-     "codigo": "3623-314-COT26",
-     "url": "",
-     "recomendacion": "Postular"
-    },
-    {
-     "nombre": "Almuerzos para la coordinación Seminario internacional ¡IA Estamos!",
-     "organismo": "UNIVERSIDAD DE CHILE",
-     "region": "Región Metropolitana de Santiago",
-     "monto": 205000,
-     "cierre": "2026-12-15T11:00:00-03:00",
-     "tipo": "Compra Ágil",
-     "codigo": "5519-221-COT26",
-     "url": "",
-     "recomendacion": "Revisar"
-    },
-    {
-     "nombre": "CONTRATACIÓN DE GRUPO MUSICAL DE CUECA MAS AMPLIFICACION PARA LANZAMIENTO RUTA PATRIMONIAL",
-     "organismo": "I MUNICIPALIDAD PAIHUANO",
-     "region": "Región de Coquimbo",
-     "monto": 400000,
-     "cierre": "2026-12-15T11:20:00-03:00",
-     "tipo": "Compra Ágil",
-     "codigo": "3884-706-COT26",
-     "url": "",
-     "recomendacion": "Postular"
-    },
-    {
-     "nombre": "SERVICIO INTEGRAL DE CÓCTEL – CEREMONIA DE CIERRE DE LA FORMULACIÓN DEL PLAN DE ZONAS EN DESARROLLO MAULE PRECORDILLERA",
-     "organismo": "GOBIERNO REGIONAL VII REGION",
-     "region": "Región del Maule",
-     "monto": 2400000,
-     "cierre": "2026-12-15T11:30:00-03:00",
-     "tipo": "Compra Ágil",
-     "codigo": "1596-110-COT26",
-     "url": "",
-     "recomendacion": "Revisar"
-    },
-    {
-     "nombre": "GABMIN. Servicio de arriendo, montaje y desmontaje de toldo y cubrepiso para actividad ministerial – Plan de Inversiones 2026-2030.",
-     "organismo": "SUBSECRETARIA DE SALUD PUBLICA",
-     "region": "Región Metropolitana de Santiago",
-     "monto": 4000000,
-     "cierre": "2026-12-15T11:30:00-03:00",
-     "tipo": "Compra Ágil",
-     "codigo": "757-603-COT26",
-     "url": "",
-     "recomendacion": "Revisar"
-    },
     {
      "nombre": "TARIMA DESMONTABLE MAS SALUD EN COMUNIDAD SOL N°748",
      "organismo": "I MUNICIPALIDAD DE LIMACHE",
@@ -150,7 +18,7 @@
      "tipo": "Compra Ágil",
      "codigo": "1165648-313-COT26",
      "url": "",
-     "recomendacion": "Revisar"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "PRESENTACIÓN ARTÍSTICA Y SERVICIO DE ANIMACIÓN PARA CEREMONIA DE CIERRE Y CERTIFICACIÓN DE TALLERES DE ORGANIZACIONES COMUNITARIAS",
@@ -161,7 +29,7 @@
      "tipo": "Compra Ágil",
      "codigo": "3594-1256-COT26",
      "url": "",
-     "recomendacion": "Postular"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "CONTRATACIÓN DE SERVICIO DE ENCARPADO CEREMONIA DE ENTREGA FONDO MODO EMPLEO PMJH 2026",
@@ -172,7 +40,7 @@
      "tipo": "Compra Ágil",
      "codigo": "4201-830-COT26",
      "url": "",
-     "recomendacion": "Revisar"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "Servicios de café para la actividad denominada “Seminario Un Siglo de Control”, organizada conjuntamente por la Contraloría General de la República y el Instituto Chileno de Derecho Administrativo, qu",
@@ -183,7 +51,7 @@
      "tipo": "Compra Ágil",
      "codigo": "885-1027-COT26",
      "url": "",
-     "recomendacion": "Revisar"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "ARRIENDO AMPLIFICACION, FORMULARIO N 200 DIDECO",
@@ -194,7 +62,7 @@
      "tipo": "Compra Ágil",
      "codigo": "434-852-COT26",
      "url": "",
-     "recomendacion": "Revisar"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "Servicio de micrófonos ambientales , Parlantes, Consolas y técnico u operador a cargo de la amplificación , ORQUESTA JUVENIL CONGRESO EN VALPARAISO   Día 16 de  diciembre a las 10:30",
@@ -205,7 +73,7 @@
      "tipo": "Compra Ágil",
      "codigo": "1367960-214-COT26",
      "url": "",
-     "recomendacion": "Revisar"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "SERVICIO DE PRODUCCIÓN SHOW ARTÍSTICO  AÑO NUEVO EN DICHATO",
@@ -216,7 +84,7 @@
      "tipo": "Compra Ágil",
      "codigo": "2656-1517-COT26",
      "url": "",
-     "recomendacion": "Revisar"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "SERVICIO PRODUCCION INTEGRAL ACTIVIDADES NAVIDEÑAS 2026",
@@ -227,7 +95,7 @@
      "tipo": "Compra Ágil",
      "codigo": "730736-231-COT26",
      "url": "",
-     "recomendacion": "Revisar"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "\"ADQUISICIÓN DE ALIMENTACIÓN PARA CELEBRACIÓN CUMPLEAÑOS Y NAVIDAD USUARIOS CENTROS DIURNOS DIDECO MUNICIPALIDAD DE LONQUIMAY\"",
@@ -238,7 +106,7 @@
      "tipo": "Compra Ágil",
      "codigo": "4050-1022-COT26",
      "url": "",
-     "recomendacion": "Revisar"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "EVENTO FIESTA DE NAVIDAD DEL SERVICIO DE BIENESTAR",
@@ -249,7 +117,7 @@
      "tipo": "Compra Ágil",
      "codigo": "2429-1532-COT26",
      "url": "",
-     "recomendacion": "Postular"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "Servicio de Amplificación, Iluminación y Artistas Actividad Fiesta Navideña",
@@ -260,7 +128,7 @@
      "tipo": "Compra Ágil",
      "codigo": "2564-206-COT26",
      "url": "",
-     "recomendacion": "Postular"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "SERVICIO DE BANQUETERIA ACTIVIDAD CELEBRACION NAVIDAD POR SERVICIO BIENESTAR SALUD MUNICIPAL AÑO 2026.",
@@ -271,7 +139,7 @@
      "tipo": "Compra Ágil",
      "codigo": "4075-199-COT26",
      "url": "",
-     "recomendacion": "Postular"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "ARRIENDO DE AMPLIFICACION E ILUMINACION",
@@ -282,7 +150,139 @@
      "tipo": "Compra Ágil",
      "codigo": "3624-543-COT26",
      "url": "",
-     "recomendacion": "Postular"
+     "recomendacion": "No postular"
+    },
+    {
+     "nombre": "AQUISICION DE SERVICIO SHOW ARTISTICO MUNICIPALIDAD PUQUELDON",
+     "organismo": "I MUNICIPALIDAD DE PUQUELDON",
+     "region": "Región de los Lagos",
+     "monto": 5500000,
+     "cierre": "2026-12-15T16:00:00-03:00",
+     "tipo": "Compra Ágil",
+     "codigo": "3723-133-COT26",
+     "url": "",
+     "recomendacion": "No postular"
+    },
+    {
+     "nombre": "ADQUISICIÓN DE AMPLIFICACIÓN E ILUMINACIÓN",
+     "organismo": "I MUNICIPALIDAD DE TENO",
+     "region": "Región del Maule",
+     "monto": 2000000,
+     "cierre": "2026-12-15T16:00:00-03:00",
+     "tipo": "Compra Ágil",
+     "codigo": "872535-616-COT26",
+     "url": "",
+     "recomendacion": "No postular"
+    },
+    {
+     "nombre": "LA MUNICIPALIDAD DE ÑIQUEN REQUIERE SISTEMA DE CONTROL DE ILUMINACION PARA EVENTOS MUNICIPALES",
+     "organismo": "I MUNICIPALIDAD DE NIQUEN",
+     "region": "Región del Ñuble",
+     "monto": 999900,
+     "cierre": "2026-12-15T16:10:00-03:00",
+     "tipo": "Compra Ágil",
+     "codigo": "4328-1441-COT26",
+     "url": "",
+     "recomendacion": "No postular"
+    },
+    {
+     "nombre": "SERVICIO DE AMPLIFICACIÓN, ILUMINACIÓN,PRESENTACIÓN GRUPO FOLCLÓRICO Y COCTEL PARA EXPOSICIÓN DE TALLERES LABORALES, DIDECO SP 23325",
+     "organismo": "I MUNICIPALIDAD DE LOS SAUCES",
+     "region": "Región de la Araucanía",
+     "monto": 1500000,
+     "cierre": "2026-12-15T16:15:00-03:00",
+     "tipo": "Compra Ágil",
+     "codigo": "3705-555-COT26",
+     "url": "",
+     "recomendacion": "No postular"
+    },
+    {
+     "nombre": "ADQUISICIÓN DE UNA CARPA INFLABLE, UN TOLDO PREMIUM, SEGUN SOLICITUD N° 1688 URGENTE",
+     "organismo": "I MUNICIPALIDAD DE ANTOFAGASTA",
+     "region": "Región de Antofagasta",
+     "monto": 7080500,
+     "cierre": "2026-12-15T16:30:00-03:00",
+     "tipo": "Compra Ágil",
+     "codigo": "2429-1541-COT26",
+     "url": "",
+     "recomendacion": "No postular"
+    },
+    {
+     "nombre": "SERVICIO DE PRODUCCION DE EVENTOS PARA ACTIVIDAD \"NUESTRA NAVIDAD EN BELLAVISTA 2026\"",
+     "organismo": "I MUNICIPALIDAD DE CABILDO",
+     "region": "Región de Valparaíso",
+     "monto": 3000000,
+     "cierre": "2026-12-15T16:30:00-03:00",
+     "tipo": "Compra Ágil",
+     "codigo": "3621-508-COT26",
+     "url": "",
+     "recomendacion": "No postular"
+    },
+    {
+     "nombre": "SERVICIO COMPLETO PARA CEREMONIA, DENTRO DEL CONVENIO DE FASE III DEL PROGRAMA QUIERO MI BARRIO",
+     "organismo": "I MUNICIPALIDAD DE PUNITAQUI",
+     "region": "Región de Coquimbo",
+     "monto": 1190000,
+     "cierre": "2026-12-15T16:30:00-03:00",
+     "tipo": "Compra Ágil",
+     "codigo": "4247-798-COT26",
+     "url": "",
+     "recomendacion": "No postular"
+    },
+    {
+     "nombre": "FERIA ARTESANAL, MANUALIDADES Y EMPRENDEDORES NAVIDAD 2026",
+     "organismo": "MUNICIPALIDAD DE HUALPEN",
+     "region": "Región del Biobío",
+     "monto": 5500000,
+     "cierre": "2026-12-15T17:00:00-03:00",
+     "tipo": "Compra Ágil",
+     "codigo": "4152-933-COT26",
+     "url": "",
+     "recomendacion": "No postular"
+    },
+    {
+     "nombre": "SERVICIO DE ILUMINACION Y SONIDO",
+     "organismo": "UNIVERSIDAD DE TARAPACA",
+     "region": "Región de Tarapacá",
+     "monto": 700000,
+     "cierre": "2026-12-15T17:00:00-03:00",
+     "tipo": "Compra Ágil",
+     "codigo": "5512-83-COT26",
+     "url": "",
+     "recomendacion": "No postular"
+    },
+    {
+     "nombre": "Servicios de Amplificación para Escuela Brisas del Mar de Tubul(SEP)",
+     "organismo": "I MUNICIPALIDAD DE ARAUCO",
+     "region": "Región del Biobío",
+     "monto": 700000,
+     "cierre": "2026-12-15T17:20:00-03:00",
+     "tipo": "Compra Ágil",
+     "codigo": "4455-395-COT26",
+     "url": "",
+     "recomendacion": "No postular"
+    },
+    {
+     "nombre": "ADQUISION DE SERVICIO DE ATENCIÓN A PARTICIPANTES EN ACTO DE ENTREGA DE INCENTIVOS DEL PROGRAMA FERTILIZACIÓN RACIONAL EN MAÍZ; Y MONTAJE DE LA CEREMONIA",
+     "organismo": "INSTITUTO DE DESARROLLO AGROPECUARIO",
+     "region": "Región del Libertador General Bernardo O´Higgins",
+     "monto": 2600000,
+     "cierre": "2026-12-15T18:00:00-03:00",
+     "tipo": "Compra Ágil",
+     "codigo": "1125-25-COT26",
+     "url": "",
+     "recomendacion": "No postular"
+    },
+    {
+     "nombre": "ESPECIFICACIONES TÉCNICAS PARA CONTRATACIÓN DE SERVICIO DE REGISTRO FOTOGRÁFICO, MONTAJE Y CÓCTEL DE INAUGURACIÓN",
+     "organismo": "SERVICIO NACIONAL DEL PATRIMONIO CULTURAL",
+     "region": "Región de Atacama",
+     "monto": 2800000,
+     "cierre": "2026-12-15T18:00:00-03:00",
+     "tipo": "Compra Ágil",
+     "codigo": "1373324-71-COT26",
+     "url": "",
+     "recomendacion": "No postular"
     }
    ]
   },
@@ -290,75 +290,9 @@
    "id": "aseo",
    "nombre": "Aseo y limpieza",
    "publico": "empresas de aseo",
-   "abiertas": 49,
+   "abiertas": 84,
    "pagina": "oportunidades/aseo.html",
    "items": [
-    {
-     "nombre": "ARTICULOS DE ASEO PROGRAMA LAZOS SP FE-163 IDDOC 275715",
-     "organismo": "I MUNICIPALIDAD DE RENCA",
-     "region": "Región Metropolitana de Santiago",
-     "monto": 882778,
-     "cierre": "2026-12-15T11:50:00-03:00",
-     "tipo": "Compra Ágil",
-     "codigo": "2407-772-COT26",
-     "url": "",
-     "recomendacion": "Postular"
-    },
-    {
-     "nombre": "INSUMOS DE ASEO Y MANTENCIÓN VEHICULAR",
-     "organismo": "LO BARNECHEA SERVICIOS",
-     "region": "Región Metropolitana de Santiago",
-     "monto": 1000000,
-     "cierre": "2026-12-15T12:00:00-03:00",
-     "tipo": "Compra Ágil",
-     "codigo": "1377068-108-COT26",
-     "url": "",
-     "recomendacion": "Postular"
-    },
-    {
-     "nombre": "SSP – Adquisición de artículos de limpieza para la Secretaría Regional Ministerial de La Araucanía.",
-     "organismo": "SUBSECRETARIA DE SEGURIDAD PUBLICA",
-     "region": "Región de la Araucanía",
-     "monto": 130000,
-     "cierre": "2026-12-15T12:00:00-03:00",
-     "tipo": "Compra Ágil",
-     "codigo": "1447930-721-COT26",
-     "url": "",
-     "recomendacion": "Revisar"
-    },
-    {
-     "nombre": "ADQUISICIÓN DE ARTÍCULOS DE HIGIENE PERSONAL Y PRODUCTOS DE ASEO, PARA EL PROGRAMA DE DERECHOS SEXUALES Y REPRODUCTIVOS",
-     "organismo": "I MUNICIPALIDAD DE ANTOFAGASTA",
-     "region": "Región de Antofagasta",
-     "monto": 72294,
-     "cierre": "2026-12-15T12:00:00-03:00",
-     "tipo": "Compra Ágil",
-     "codigo": "2430-305-COT26",
-     "url": "",
-     "recomendacion": "Revisar"
-    },
-    {
-     "nombre": "SERVICIO DE MANTENCIÓN Y LIMPIEZA DE CANALETAS - EDIFICIO DEPROV. CURICÓ.",
-     "organismo": "DEPTO. PROVINCIAL DE CURICO",
-     "region": "Región del Maule",
-     "monto": 300000,
-     "cierre": "2026-12-15T13:00:00-03:00",
-     "tipo": "Compra Ágil",
-     "codigo": "2256-116-COT26",
-     "url": "",
-     "recomendacion": "Revisar"
-    },
-    {
-     "nombre": "ADQUISICIÓN DE ARTICULOS DE ASEO PARA SEREMI REGION DE MAGALLANES",
-     "organismo": "SUBSECRETARIA DEL MINISTERIO DE JUSTICIA",
-     "region": "Región de Magallanes y de la Antártica",
-     "monto": 1000000,
-     "cierre": "2026-12-15T13:00:00-03:00",
-     "tipo": "Compra Ágil",
-     "codigo": "759-454-COT26",
-     "url": "",
-     "recomendacion": "Postular"
-    },
     {
      "nombre": "S/P 585, EXPEDIENTE 21316, DEPARTAMENTO DE OPERACIONES, ADQUISICIÓN BOLSAS PARA LA BASURA Y BIDONES DE JABÓN",
      "organismo": "ILUSTRE MUNICIPALIDAD DE CERRO NAVIA",
@@ -368,7 +302,7 @@
      "tipo": "Compra Ágil",
      "codigo": "2371-533-COT26",
      "url": "",
-     "recomendacion": "Revisar"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "PRODUCTOS DE LIMPIEZA  - JARDIN INFANTIL GIRASOL",
@@ -379,7 +313,7 @@
      "tipo": "Compra Ágil",
      "codigo": "3952-338-COT26",
      "url": "",
-     "recomendacion": "Revisar"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "ESPONJA ABRASIVA PARA LIMPIEZA",
@@ -390,7 +324,7 @@
      "tipo": "Compra Ágil",
      "codigo": "1002772-3227-COT26",
      "url": "",
-     "recomendacion": "Revisar"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "ADQUISICION  DE MATERIALES E INSUMOS DE ASEO.",
@@ -401,7 +335,7 @@
      "tipo": "Compra Ágil",
      "codigo": "2619-17-COT26",
      "url": "",
-     "recomendacion": "Postular"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "INSUMOS LIMPIEZA Y MANTENCION PISCINA CBCV sol N°747",
@@ -412,7 +346,7 @@
      "tipo": "Compra Ágil",
      "codigo": "1165648-315-COT26",
      "url": "",
-     "recomendacion": "Revisar"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "ACQ - Servicio de sanitización y desratización del Parque Acuático de Calama",
@@ -423,7 +357,7 @@
      "tipo": "Compra Ágil",
      "codigo": "1216060-367-COT26",
      "url": "",
-     "recomendacion": "Postular"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "ARTÍCULOS DE ASEO DESTINADOS A LOS DISTINTOS RECINTOS DEPORTIVOS SP 676 - IDDOC 279821",
@@ -434,7 +368,7 @@
      "tipo": "Compra Ágil",
      "codigo": "2407-776-COT26",
      "url": "",
-     "recomendacion": "Postular"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "E89709/2026 Servicios de Sanitización y Desratización FONASA DZN",
@@ -445,7 +379,7 @@
      "tipo": "Compra Ágil",
      "codigo": "1613-51-COT26",
      "url": "",
-     "recomendacion": "Postular"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "ARTICULOS DE ASEO PARA STOCK",
@@ -456,7 +390,7 @@
      "tipo": "Compra Ágil",
      "codigo": "1681-256-COT26",
      "url": "",
-     "recomendacion": "Postular"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "ADQUISICIÓN DE ARTICULOS DE ASEO PARA SEREMI REGION DE LA ARAUCANIA",
@@ -467,7 +401,7 @@
      "tipo": "Compra Ágil",
      "codigo": "759-458-COT26",
      "url": "",
-     "recomendacion": "Postular"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "SERVICIO DE REPARACIÓN Y LIMPIEZA DE CANALETAS DE AGUAS LLUVIAS DE LA DIRECCIÓN REGIONAL DE AYSÉN",
@@ -478,7 +412,7 @@
      "tipo": "Compra Ágil",
      "codigo": "1403-598-COT26",
      "url": "",
-     "recomendacion": "Revisar"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "ADQUISICIÓN DE ARTICULOS DE ASEO PARA SEREMI REGION DE LOS LAGOS",
@@ -489,7 +423,7 @@
      "tipo": "Compra Ágil",
      "codigo": "759-459-COT26",
      "url": "",
-     "recomendacion": "Postular"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "ADQUISICIÓN DE ARTICULOS DE ASEO PARA SEREMI REGION DE LOS RIOS",
@@ -500,7 +434,7 @@
      "tipo": "Compra Ágil",
      "codigo": "759-460-COT26",
      "url": "",
-     "recomendacion": "Postular"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "servicio de aseo por 1 mes uu.cc matucana",
@@ -511,7 +445,7 @@
      "tipo": "Compra Ágil",
      "codigo": "5100-3-COT26",
      "url": "",
-     "recomendacion": "Postular"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "ADQUISICIÓN DE ARTICULOS DE ASEO PARA SEREMI REGION DE AYSÉN",
@@ -522,7 +456,7 @@
      "tipo": "Compra Ágil",
      "codigo": "759-461-COT26",
      "url": "",
-     "recomendacion": "Postular"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "INSUMOS DE ASEO PARA CENTRO IP-IRC DEL SERVICIO DE REINSERCION JUVENIL COQUIMBO",
@@ -533,7 +467,7 @@
      "tipo": "Compra Ágil",
      "codigo": "1346282-205-COT26",
      "url": "",
-     "recomendacion": "Postular"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "C.C.P. COLINA I; ADQUISICION DE ARTICULOS DE ASEO PARA CENTRAL DE ALIMENTACION",
@@ -544,7 +478,7 @@
      "tipo": "Compra Ágil",
      "codigo": "1411-1786-COT26",
      "url": "",
-     "recomendacion": "Postular"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "E89822/2026 Servicios de Limpieza y Empavonado de Cristales Edificio FONASA DZN",
@@ -555,7 +489,7 @@
      "tipo": "Compra Ágil",
      "codigo": "1613-52-COT26",
      "url": "",
-     "recomendacion": "Revisar"
+     "recomendacion": "No postular"
     },
     {
      "nombre": "Servicio de Limpieza del Exterior del Parque La Castrina producto de los desechos (Cartón en su mayoría) que deja la instalación de feria navideña.",
@@ -565,6 +499,72 @@
      "cierre": "2026-12-15T18:00:00-03:00",
      "tipo": "Compra Ágil",
      "codigo": "218-658-COT26",
+     "url": "",
+     "recomendacion": "No postular"
+    },
+    {
+     "nombre": "501 / ADQUISICIÓN DE ARTÍCULOS DE ASEO PARA LA FLOTA VEHICULAR DE LA REGIÓN // E1O2RT8",
+     "organismo": "Dirección Regional de Gendarmeria - Valparaiso",
+     "region": "Región de Valparaíso",
+     "monto": 6000000,
+     "cierre": "2026-12-15T19:00:00-03:00",
+     "tipo": "Compra Ágil",
+     "codigo": "1953-546-COT26",
+     "url": "",
+     "recomendacion": "No postular"
+    },
+    {
+     "nombre": "SAN68 ARTÍCULOS DE ASEO",
+     "organismo": "IIª Brigada Aérea",
+     "region": "Región Metropolitana de Santiago",
+     "monto": 1122884,
+     "cierre": "2026-12-16T08:00:00-03:00",
+     "tipo": "Compra Ágil",
+     "codigo": "5196-872-COT26",
+     "url": "",
+     "recomendacion": "Postular"
+    },
+    {
+     "nombre": "SOLUCION PARA LIMPIEZA Y TRATAMIENTO DE HERIDAS DE 500 ML TIPO SILVERSTREAM.",
+     "organismo": "SERVICIO DE SALUD HOSPITAL DE SAN VICENTE DE TAGUA TAGUA",
+     "region": "Región del Libertador General Bernardo O´Higgins",
+     "monto": 1900000,
+     "cierre": "2026-12-16T08:40:00-03:00",
+     "tipo": "Compra Ágil",
+     "codigo": "1622-830-COT26",
+     "url": "",
+     "recomendacion": "Revisar"
+    },
+    {
+     "nombre": "GBS-146-RU-SERVICIO DE LIMPIEZA Y DESPEJE DE VEGETACIÓN.",
+     "organismo": "Division de Bienestar Social",
+     "region": "Región de los Lagos",
+     "monto": 1500000,
+     "cierre": "2026-12-16T08:43:00-03:00",
+     "tipo": "Compra Ágil",
+     "codigo": "796290-113-COT26",
+     "url": "",
+     "recomendacion": "Revisar"
+    },
+    {
+     "nombre": "Servicios de Fumigación Casa Programa AIDIA, Hospital Quirihue.",
+     "organismo": "SERVICIO DE SALUD NUBLE HOSPITAL DE QUIRIHUE",
+     "region": "Región del Ñuble",
+     "monto": 200000,
+     "cierre": "2026-12-16T09:00:00-03:00",
+     "tipo": "Compra Ágil",
+     "codigo": "1057513-311-COT26",
+     "url": "",
+     "recomendacion": "Revisar"
+    },
+    {
+     "nombre": "SERVICIO DE EXTRACCIÓN, LIMPIEZA, RETIRO Y DISPOSICIÓN FINAL DE RESIDUOS Y LODOS DE CÁMARAS DESGRASADORAS INDIVIDUALES Y GENERALES DEL MERCADO MUNICIPAL CENTRAL DE OSORNO",
+     "organismo": "I MUNICIPALIDAD DE OSORNO",
+     "region": "Región de los Lagos",
+     "monto": 2380000,
+     "cierre": "2026-12-16T09:00:00-03:00",
+     "tipo": "Compra Ágil",
+     "codigo": "2297-1671-COT26",
      "url": "",
      "recomendacion": "Revisar"
     }
