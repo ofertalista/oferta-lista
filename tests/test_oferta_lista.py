@@ -86,6 +86,22 @@ class TestProcesoCompleto(unittest.TestCase):
         resumen = (self.tmp / "resumenes" / "2026-12-15-aseo.txt").read_text("utf-8")
         self.assertIn("PRUEBA-12-COT26", resumen)
 
+    def test_datos_de_la_portada(self):
+        hoy = json.loads((self.tmp / "docs" / "oportunidades" / "hoy.json").read_text("utf-8"))
+        self.assertEqual([r["id"] for r in hoy["rubros"]], ["produccion-eventos", "aseo"])
+        eventos = hoy["rubros"][0]
+        self.assertEqual(eventos["publico"], "productoras de eventos")
+        self.assertEqual(eventos["abiertas"], len(eventos["items"]))
+        self.assertTrue(all(i["cierre"] and i["nombre"] for i in eventos["items"]))
+        cierres = [i["cierre"] for i in eventos["items"]]
+        self.assertEqual(cierres, sorted(cierres))
+
+    def test_excluye_insumos_medicos_de_aseo(self):
+        cfg = cargar_json(RAIZ / "config" / "rubros.json", None)
+        aseo = Rubro("aseo", cfg["rubros"]["aseo"])
+        op = {"nombre": "Cepillo para limpieza de endoscopio", "descripcion": "", "productos": []}
+        self.assertIsNone(aseo.evaluar(op))
+
     def test_segunda_corrida_conserva_y_limpia(self):
         # Al día siguiente, sin datos nuevos: siguen las abiertas y salen las cerradas.
         manana = datetime.fromisoformat("2026-12-16T13:00:00-03:00").astimezone(ZoneInfo("America/Santiago"))
