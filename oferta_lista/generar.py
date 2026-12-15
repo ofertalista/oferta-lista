@@ -1,11 +1,11 @@
 """Genera las páginas públicas por rubro y los resúmenes en texto."""
 import html
+from zoneinfo import ZoneInfo
 
 from .oportunidades import leer_fecha
 
 DIAS = ["lun", "mar", "mié", "jue", "vie", "sáb", "dom"]
 MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
-CLASE = {"Postular": "go", "Revisar": "wait", "No postular": "no"}
 
 FUENTE = "Fuente de los datos: Dirección ChileCompra (Mercado Público). Oferta Lista es un servicio independiente."
 AVISO = "La recomendación es automática: revisa siempre el detalle en Mercado Público antes de ofertar."
@@ -40,107 +40,154 @@ def ordenar(ops):
     return sorted(ops, key=lambda o: (o.get("cierre") or "9999", o.get("codigo") or ""))
 
 
-ESTILO = """:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--slate:light-dark(#4a5563,#aab4c0);--line:light-dark(#dfe3e8,#2b333d);--yellow:#ffd84a;--go:light-dark(#1f6b45,#7fd3a6);--wait:light-dark(#7a5a00,#ffd84a);--no:light-dark(#5b6470,#9aa4b0)}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif}
-.wrap{max-width:980px;margin:0 auto;padding:0 20px}
-header{border-bottom:1px solid var(--line)}header .wrap{display:flex;gap:16px;align-items:center;min-height:60px;flex-wrap:wrap}
-.brand{font-weight:800;font-size:19px;text-decoration:none;color:inherit}.brand b{background:var(--yellow);color:#101418;padding:0 6px;border-radius:4px;margin-left:2px}
-nav{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap}nav a{color:var(--slate);font-weight:600;text-decoration:none}nav a[aria-current]{color:var(--ink);text-decoration:underline}
-h1{font-size:clamp(28px,4vw,40px);line-height:1.1;margin:36px 0 8px}
-.sub{color:var(--slate);margin:0 0 24px}
-.opp{display:grid;gap:4px;padding:16px 0;border-bottom:1px solid var(--line)}
-.tag{justify-self:start;font-size:13px;font-weight:800;padding:2px 10px;border-radius:999px;border:1.5px solid currentColor}
-.tag.go{color:var(--go)}.tag.wait{color:var(--wait)}.tag.no{color:var(--no)}
-.opp h2{font-size:18px;line-height:1.3;margin:0}.opp h2 a{color:inherit}
-.meta{font-size:14px;color:var(--slate)}.why{font-size:15px}
-.empty{padding:28px 0;color:var(--slate)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:inherit}.card strong{font-size:34px;display:block}
-footer{margin:40px 0;font-size:14px;color:var(--slate)}footer p{margin:4px 0}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}"""
+ZONA = ZoneInfo("America/Santiago")
 
 
-def _pagina(titulo, cuerpo, nav_html, descripcion):
+def fecha_corta(fecha):
+    fecha = fecha.astimezone(ZONA)
+    return f"{DIAS[fecha.weekday()]} {fecha.day} {MESES[fecha.month - 1]}, {fecha:%H:%M}"
+
+
+def region_corta(region):
+    r = str(region or "")
+    for prefijo in ("Región de la ", "Región del ", "Región de ", "Región "):
+        if r.startswith(prefijo):
+            r = r[len(prefijo):]
+            break
+    for sufijo in (" de Santiago", " y de la Antártica Chilena", " y de la Antártica"):
+        if r.endswith(sufijo):
+            r = r[: -len(sufijo)]
+    return r[:1].upper() + r[1:]
+
+
+def _pagina(titulo, cuerpo, actual, rubros, descripcion):
+    enlaces = ['<a href="./"' + (' aria-current="page"' if actual is None else "") + ">Todos los rubros</a>"]
+    for r in rubros:
+        marca = ' aria-current="page"' if actual == r.id else ""
+        enlaces.append(f'<a href="{e(r.id)}.html"{marca}>{e(r.nombre)}</a>')
     return f"""<!DOCTYPE html>
-<html lang="es">
+<html lang="es-CL">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(titulo)}</title>
 <meta name="description" content="{e(descripcion)}">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap">
-<style>{ESTILO}</style>
+<meta name="theme-color" content="#143a31">
+<link rel="preload" href="../fuentes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilo.css">
 </head>
 <body>
-<header><div class="wrap"><a class="brand" href="../">Oferta<b>Lista</b></a><nav aria-label="Rubros">{nav_html}</nav></div></header>
-<main class="wrap">
+<header class="cabecera"><div class="contenedor"><a class="marca" href="../">Oferta Lista</a><nav class="menu" aria-label="Rubros">{"".join(enlaces)}<a class="boton chico" href="../#contacto">Pedir el resumen gratis</a></nav></div></header>
+<main class="pagina contenedor">
 {cuerpo}
 </main>
-<footer class="wrap"><p>{e(AVISO)}</p><p>{e(FUENTE)}</p><p><a href="../#contacto">Recibe gratis el resumen semanal de tu rubro</a></p></footer>
+<footer class="pie contenedor"><p>{e(AVISO)}</p><p>{e(FUENTE)}</p></footer>
+<script src="../lista.js" defer></script>
 </body>
 </html>
 """
 
 
-def _nav(rubros, actual):
-    inicio = ' aria-current="page"' if actual is None else ""
-    partes = [f'<a href="./"{inicio}>Todos los rubros</a>']
-    for r in rubros:
-        marca = ' aria-current="page"' if actual == r.id else ""
-        partes.append(f'<a href="{e(r.id)}.html"{marca}>{e(r.nombre)}</a>')
-    return "".join(partes)
-
-
-def articulo(op, ahora):
-    etiqueta = op.get("recomendacion") or "Revisar"
-    titulo = e(op.get("nombre"))
+def fila(op):
+    rec = op.get("recomendacion") or "Revisar"
+    clase = {"Postular": "postular", "No postular": "no"}.get(rec, "revisar")
+    nombre = e(op.get("nombre"))
     if op.get("url"):
-        titulo = f'<a href="{e(op["url"])}" rel="noopener">{titulo}</a>'
-    lugar = " · ".join(x for x in (op.get("organismo"), op.get("region")) if x)
-    meta = " · ".join(x for x in (op.get("tipo"), lugar, cierre_texto(op, ahora), monto_texto(op), f"Código {op.get('codigo')}") if x)
+        nombre = f'<a href="{e(op["url"])}" rel="noopener">{nombre}</a>'
+    c = leer_fecha(op.get("cierre"))
+    cierre = f"<b>{e(fecha_corta(c))}</b>" if c else "<b>No informado</b>"
+    quien = e(op.get("organismo") or "Organismo no informado")
+    if op.get("region"):
+        quien += f"<small>{e(region_corta(op['region']))}</small>"
+    atributo = f' data-cierre="{e(op.get("cierre"))}"' if c else ""
     return (
-        f'<article class="opp"><span class="tag {CLASE.get(etiqueta, "wait")}">{e(etiqueta)}</span>'
-        f"<h2>{titulo}</h2><div class=\"meta\">{e(meta)}</div><div class=\"why\">{e(op.get('motivo'))}</div></article>"
+        f"<tr{atributo}>"
+        f'<td class="cierra" data-campo="Cierra">{cierre}</td>'
+        f'<td class="que">{nombre}<span class="detalle">{e(op.get("tipo"))} {e(op.get("codigo"))}</span></td>'
+        f'<td class="quien" data-campo="Compra">{quien}</td>'
+        f'<td class="num" data-campo="Monto">{e(monto_texto(op).replace("Monto no informado", "No informado"))}</td>'
+        f'<td class="lectura"><span class="sello {clase}" title="{e(op.get("motivo"))}">{e(rec)}</span></td>'
+        "</tr>"
     )
 
 
 def pagina_rubro(rubro, ops, rubros, ahora):
     lista = ordenar(ops)
-    actualizado = f"{DIAS[ahora.weekday()]} {ahora.day} {MESES[ahora.month - 1]} {ahora:%Y}, {ahora:%H:%M}"
+    actualizado = f"{DIAS[ahora.weekday()]} {ahora.day} {MESES[ahora.month - 1]} {ahora:%Y} a las {ahora:%H:%M}"
     if lista:
-        cuerpo_lista = "\n".join(articulo(op, ahora) for op in lista)
+        filas = "\n".join(fila(op) for op in lista)
     else:
-        cuerpo_lista = '<p class="empty">Hoy no hay oportunidades abiertas de este rubro. La lista se actualiza cada mañana.</p>'
+        filas = '<tr class="vacio"><td colspan="5">Hoy no hay compras abiertas de este rubro. La lista se renueva cada mañana.</td></tr>'
     cuerpo = (
-        f"<h1>{e(rubro.nombre)}: oportunidades abiertas</h1>"
-        f'<p class="sub">{len(lista)} Compras Ágiles y licitaciones abiertas, ordenadas por fecha de cierre. Actualizado el {e(actualizado)}.</p>'
-        f"{cuerpo_lista}"
+        f'<h1>{e(rubro.nombre)}: <span data-cuenta-pagina>{len(lista)}</span> compras abiertas</h1>'
+        f'<p class="entrada">Compras Ágiles y licitaciones de Mercado Público que siguen abiertas, ordenadas por cierre. '
+        f"Actualizado el {e(actualizado)}.</p>"
+        '<div class="invitacion"><a class="boton" href="../#contacto">Recibir estas compras en mi correo</a>'
+        '<span class="nota">El resumen de los lunes es gratis.</span></div>'
+        '<div class="listado" style="margin-top:36px"><div class="hoja"><table class="lista" data-vivo>'
+        f"<caption>Compras abiertas de {e(rubro.nombre.lower())}, de la que cierra primero a la última.</caption>"
+        '<thead><tr><th scope="col">Cierra</th><th scope="col">Qué piden</th><th scope="col">Quién compra</th>'
+        '<th scope="col" class="num">Monto disponible</th><th scope="col">Nuestra lectura</th></tr></thead>'
+        f"<tbody>{filas}</tbody></table></div></div>"
     )
     return _pagina(
-        f"{rubro.nombre}: oportunidades abiertas · Oferta Lista",
+        f"{rubro.nombre}: compras abiertas del Estado | Oferta Lista",
         cuerpo,
-        _nav(rubros, rubro.id),
+        rubro.id,
+        rubros,
         f"Compras Ágiles y licitaciones abiertas de {rubro.nombre.lower()} en Mercado Público, actualizadas cada mañana.",
     )
 
 
 def pagina_indice(rubros, conteos, ahora):
-    actualizado = f"{DIAS[ahora.weekday()]} {ahora.day} {MESES[ahora.month - 1]} {ahora:%Y}, {ahora:%H:%M}"
-    tarjetas = "".join(
-        f'<a class="card" href="{e(r.id)}.html"><strong>{conteos.get(r.id, 0)}</strong>{e(r.nombre)}</a>' for r in rubros
+    actualizado = f"{DIAS[ahora.weekday()]} {ahora.day} {MESES[ahora.month - 1]} {ahora:%Y} a las {ahora:%H:%M}"
+    filas = "".join(
+        f'<li><a href="{e(r.id)}.html"><strong>{e(r.nombre)}</strong><span>{conteos.get(r.id, 0)} abiertas</span></a></li>'
+        for r in rubros
     )
     cuerpo = (
-        "<h1>Oportunidades abiertas por rubro</h1>"
-        f'<p class="sub">Compras Ágiles y licitaciones de Mercado Público que siguen abiertas. Actualizado el {e(actualizado)}.</p>'
-        f'<div class="cards">{tarjetas}</div>'
+        "<h1>Compras del Estado abiertas, por rubro</h1>"
+        f'<p class="entrada">Compras Ágiles y licitaciones de Mercado Público que siguen abiertas. Actualizado el {e(actualizado)}.</p>'
+        f'<ul class="rubros">{filas}</ul>'
+        '<div class="invitacion"><a class="boton" href="../#contacto">Pedir el resumen gratis</a>'
+        '<span class="nota">Te mandamos las de tu rubro cada lunes, sin costo.</span></div>'
     )
     return _pagina(
-        "Oportunidades abiertas · Oferta Lista",
+        "Compras del Estado abiertas por rubro | Oferta Lista",
         cuerpo,
-        _nav(rubros, None),
+        None,
+        rubros,
         "Compras Ágiles y licitaciones abiertas de Mercado Público, ordenadas por rubro y actualizadas cada mañana.",
     )
+
+
+def datos_portada(rubros, por_rubro, ahora, maximo=25):
+    """Lo que la portada necesita para mostrar la lista de hoy (datos públicos de Mercado Público)."""
+    salida = {"actualizado": ahora.isoformat(timespec="seconds"), "fuente": "Dirección ChileCompra", "rubros": []}
+    for r in rubros:
+        ops = ordenar(por_rubro.get(r.id, []))
+        salida["rubros"].append({
+            "id": r.id,
+            "nombre": r.nombre,
+            "publico": r.publico,
+            "abiertas": len(ops),
+            "pagina": f"oportunidades/{r.id}.html",
+            "items": [
+                {
+                    "nombre": op.get("nombre"),
+                    "organismo": op.get("organismo"),
+                    "region": op.get("region"),
+                    "monto": op.get("monto") if isinstance(op.get("monto"), (int, float)) and op.get("monto") > 0 else None,
+                    "cierre": op.get("cierre"),
+                    "tipo": op.get("tipo"),
+                    "codigo": op.get("codigo"),
+                    "url": op.get("url") or "",
+                    "recomendacion": op.get("recomendacion"),
+                }
+                for op in ops[:maximo]
+            ],
+        })
+    return salida
 
 
 def resumen_texto(rubro, ops, ahora, maximo):

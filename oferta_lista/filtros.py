@@ -1,7 +1,7 @@
 """Decide a qué rubro calza cada oportunidad y qué recomendar.
 
 La recomendación es automática y por reglas simples: ayuda a ordenar, pero no
-reemplaza leer el detalle. El agente de Claude agrega después un resumen escrito.
+reemplaza leer el detalle de cada compra.
 """
 import re
 
@@ -17,6 +17,7 @@ class Rubro:
     def __init__(self, ident, datos):
         self.id = ident
         self.nombre = datos["nombre"]
+        self.publico = datos.get("publico") or f"empresas de {self.nombre.lower()}"
         self.fuertes = [_patron(t) for t in datos.get("fuertes", [])]
         self.incluir = [_patron(t) for t in datos.get("incluir", [])]
         self.excluir = [_patron(t) for t in datos.get("excluir", [])]

@@ -103,10 +103,12 @@ def procesar(raiz, fuente, ahora, cfg):
     guardar(raiz / "data" / "oportunidades.json", abiertas)
 
     conteos = {}
+    por_rubro = {}
     carpeta = raiz / "docs" / "oportunidades"
     for r in rubros:
         del_rubro = [op for op in abiertas if r.id in op["rubros"]]
         conteos[r.id] = len(del_rubro)
+        por_rubro[r.id] = del_rubro
         guardar(carpeta / f"{r.id}.html", generar.pagina_rubro(r, del_rubro, rubros, ahora))
         recientes = [
             op for op in del_rubro
@@ -117,6 +119,7 @@ def procesar(raiz, fuente, ahora, cfg):
             generar.resumen_texto(r, recientes, ahora, int(cfg.get("resumen_max_items", 15))),
         )
     guardar(carpeta / "index.html", generar.pagina_indice(rubros, conteos, ahora))
+    guardar(carpeta / "hoy.json", generar.datos_portada(rubros, por_rubro, ahora))
 
     estado = {
         "ejecutado": ahora.isoformat(),
