@@ -18,7 +18,7 @@ Programa que cada mañana revisa las Compras Ágiles y licitaciones de Mercado P
 6. **Guarda el ticket como secreto.** En el repositorio: **Settings** → **Secrets and variables** → **Actions** → **New repository secret**. Name: `MP_TICKET`. Secret: pega tu ticket. Botón **Add secret**.
 7. **Activa la página pública.** **Settings** → **Pages**. En *Build and deployment*, Source: **Deploy from a branch**. Branch: **main** y carpeta **/docs**. Botón **Save**. En uno o dos minutos la página queda en `https://TU-USUARIO.github.io/oferta-lista/`.
 8. **Corre la primera actualización.** Pestaña **Actions**. Si aparece un aviso, acepta activar los flujos. Elige **Oportunidades diarias** → **Run workflow** → **Run workflow**. Espera el visto verde (unos minutos). Luego abre `https://TU-USUARIO.github.io/oferta-lista/oportunidades/`.
-9. **Avísale a Claude** con un mensaje así: «Listo, mi usuario de GitHub es ___». Solo el usuario, nunca el ticket.
+9. **Anota tu usuario de GitHub** donde lleves el seguimiento del proyecto. Solo el usuario, nunca el ticket.
 
 Desde ahí corre solo todos los días a las 07:17 (hora de verano de Chile).
 
