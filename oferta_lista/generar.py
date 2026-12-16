@@ -74,10 +74,11 @@ def _pagina(titulo, cuerpo, actual, rubros, descripcion):
 <meta name="description" content="{e(descripcion)}">
 <meta name="theme-color" content="#143a31">
 <link rel="preload" href="../fuentes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="../marca/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../estilo.css">
 </head>
 <body>
-<header class="cabecera"><div class="contenedor"><a class="marca" href="../">Oferta Lista</a><nav class="menu" aria-label="Rubros">{"".join(enlaces)}<a class="boton chico" href="../#contacto">Pedir el resumen gratis</a></nav></div></header>
+<header class="cabecera"><div class="contenedor"><a class="marca" href="../"><svg class="simbolo" aria-hidden="true" viewBox="0 0 82 69" width="31" height="26"><rect width="66" height="17" rx="3.2" fill="#143a31"/><rect x="16" y="26" width="66" height="17" rx="3.2" fill="#5a2d8c"/><rect y="52" width="44" height="17" rx="3.2" fill="#143a31"/><circle cx="6.5" cy="34.5" r="5.2" fill="none" stroke="#143a31" stroke-width="2.6"/></svg>Oferta Lista</a><nav class="menu" aria-label="Rubros">{"".join(enlaces)}<a class="boton chico" href="../#contacto">Pedir el resumen gratis</a></nav></div></header>
 <main class="pagina contenedor">
 {cuerpo}
 </main>
