@@ -3,6 +3,7 @@
 Uso:
     python -m oferta_lista.main                  # con la API real (necesita MP_TICKET)
     python -m oferta_lista.main --archivos tests/datos --ahora 2026-12-15T09:00:00-03:00
+    python -m oferta_lista.main --solo-paginas   # rehace las páginas con data/, sin consultar la API
 """
 import argparse
 import json
@@ -72,6 +73,30 @@ def recoger(fuente, cfg, rubros, ahora, errores):
     return nuevas
 
 
+def publicar(raiz, rubros, abiertas, ahora, cfg):
+    """Escribe docs/oportunidades/: una página por rubro, el índice y los datos de la portada."""
+    carpeta = raiz / "docs" / "oportunidades"
+    minimas = cfg.get("horas_minimas") or {}
+    por_rubro = {r.id: [op for op in abiertas if r.id in op["rubros"]] for r in rubros}
+    for r in rubros:
+        guardar(carpeta / f"{r.id}.html", generar.pagina_rubro(r, por_rubro[r.id], rubros, ahora, minimas))
+    conteos = {k: len(v) for k, v in por_rubro.items()}
+    guardar(carpeta / "index.html", generar.pagina_indice(rubros, conteos, ahora))
+    datos = generar.datos_portada(rubros, por_rubro, ahora, horas_minimas=minimas)
+    guardar(carpeta / "hoy.json", json.dumps(datos, ensure_ascii=False, separators=(",", ":")))
+    return por_rubro
+
+
+def solo_paginas(raiz, cfg, ahora=None):
+    """Rehace las páginas con lo último guardado en data/. La fecha que muestran es la de esos datos."""
+    estado = cargar_json(raiz / "data" / "estado.json", {})
+    ahora = ahora or leer_fecha(estado.get("ejecutado"))
+    if not ahora:
+        return None
+    rubros = [Rubro(k, v) for k, v in cfg["rubros"].items()]
+    return publicar(raiz, rubros, cargar_json(raiz / "data" / "oportunidades.json", []), ahora, cfg)
+
+
 def procesar(raiz, fuente, ahora, cfg):
     rubros = [Rubro(k, v) for k, v in cfg["rubros"].items()]
     errores = []
@@ -102,24 +127,17 @@ def procesar(raiz, fuente, ahora, cfg):
     abiertas.sort(key=lambda o: (o.get("cierre") or "9999", o["codigo"]))
     guardar(raiz / "data" / "oportunidades.json", abiertas)
 
-    conteos = {}
-    por_rubro = {}
-    carpeta = raiz / "docs" / "oportunidades"
+    por_rubro = publicar(raiz, rubros, abiertas, ahora, cfg)
+    conteos = {k: len(v) for k, v in por_rubro.items()}
     for r in rubros:
-        del_rubro = [op for op in abiertas if r.id in op["rubros"]]
-        conteos[r.id] = len(del_rubro)
-        por_rubro[r.id] = del_rubro
-        guardar(carpeta / f"{r.id}.html", generar.pagina_rubro(r, del_rubro, rubros, ahora))
         recientes = [
-            op for op in del_rubro
+            op for op in por_rubro[r.id]
             if (leer_fecha(op.get("publicada")) or ahora) >= ahora - timedelta(days=7)
         ]
         guardar(
             raiz / "resumenes" / f"{ahora:%Y-%m-%d}-{r.id}.txt",
             generar.resumen_texto(r, recientes, ahora, int(cfg.get("resumen_max_items", 15))),
         )
-    guardar(carpeta / "index.html", generar.pagina_indice(rubros, conteos, ahora))
-    guardar(carpeta / "hoy.json", generar.datos_portada(rubros, por_rubro, ahora))
 
     estado = {
         "ejecutado": ahora.isoformat(),
@@ -137,6 +155,7 @@ def main(argv=None):
     p.add_argument("--raiz", default=str(RAIZ), help="carpeta del proyecto")
     p.add_argument("--archivos", help="carpeta con respuestas guardadas (sin conexión)")
     p.add_argument("--ahora", help="fecha y hora ISO, para pruebas")
+    p.add_argument("--solo-paginas", action="store_true", help="rehace las páginas con data/, sin consultar la API")
     a = p.parse_args(argv)
 
     raiz = Path(a.raiz)
@@ -146,6 +165,14 @@ def main(argv=None):
         return 2
     tz = ZoneInfo(cfg.get("zona_horaria", "America/Santiago"))
     ahora = datetime.fromisoformat(a.ahora).astimezone(tz) if a.ahora else datetime.now(tz)
+
+    if a.solo_paginas:
+        por_rubro = solo_paginas(raiz, cfg, ahora if a.ahora else None)
+        if por_rubro is None:
+            print("Falta data/estado.json: no se sabe de cuándo son los datos", file=sys.stderr)
+            return 2
+        print(json.dumps({k: len(v) for k, v in por_rubro.items()}, ensure_ascii=False))
+        return 0
 
     try:
         fuente = FuenteArchivos(a.archivos) if a.archivos else Cliente()

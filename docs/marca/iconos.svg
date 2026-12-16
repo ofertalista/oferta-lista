@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.75">
+  <symbol id="buscar" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></symbol>
+  <symbol id="abrir" viewBox="0 0 24 24"><path d="m6 9.5 6 6 6-6"/></symbol>
+  <symbol id="externo" viewBox="0 0 24 24"><path d="M10 5H4v15h15v-6M14 4h6v6M20 4l-9 9"/></symbol>
+  <symbol id="copiar" viewBox="0 0 24 24"><path d="M9 9h11v11H9zM5 15H4V4h11v1"/></symbol>
+  <symbol id="listo" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5L20 7"/></symbol>
+  <symbol id="rubro" viewBox="0 0 24 24"><path d="M3 6h18M3 12h11M3 18h7"/><circle cx="18.5" cy="16.5" r="3.5"/></symbol>
+  <symbol id="plazo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6h6"/></symbol>
+  <symbol id="lectura" viewBox="0 0 24 24"><path d="M14 3H5v18h14V8zM14 3v5h5M8.5 14l2.5 2.5 4.5-4.5"/></symbol>
+  <symbol id="escrito" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></symbol>
+</svg>

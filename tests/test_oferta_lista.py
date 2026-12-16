@@ -1,5 +1,6 @@
 """Pruebas sin conexión. Ejecutar con: python -m unittest discover -s tests"""
 import json
+import re
 import shutil
 import tempfile
 import unittest
@@ -7,9 +8,10 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from oferta_lista import generar
 from oferta_lista.api import FuenteArchivos
 from oferta_lista.filtros import Rubro
-from oferta_lista.main import cargar_json, procesar
+from oferta_lista.main import cargar_json, procesar, solo_paginas
 from oferta_lista.oportunidades import normalizar
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -20,6 +22,30 @@ AHORA = datetime.fromisoformat("2026-12-15T09:00:00-03:00").astimezone(ZoneInfo(
 class TestTexto(unittest.TestCase):
     def test_normalizar(self):
         self.assertEqual(normalizar("  Producción   de EVENTOS "), "produccion de eventos")
+
+
+class TestNombresLegibles(unittest.TestCase):
+    def test_solo_cambian_las_mayusculas(self):
+        op = {
+            "nombre": "SERV. DE ARRIENDO DE PANTALLA LED Nº135, CESFAM SAN PEDRO, NAVIDAD EN PUCÓN. INCLUYE MONTAJE",
+            "organismo": "I MUNICIPALIDAD DE PUCON",
+            "region": "Región de la Araucanía",
+        }
+        self.assertEqual(
+            generar.nombre_legible(op),
+            "Serv. de arriendo de pantalla LED Nº135, CESFAM San Pedro, Navidad en Pucón. Incluye montaje",
+        )
+        self.assertEqual(normalizar(generar.nombre_legible(op)), normalizar(op["nombre"]))
+        self.assertEqual(generar.organismo_legible(op), "I Municipalidad de Pucon")
+        self.assertEqual(generar.organismo_legible({"organismo": "I MUNICIPALIDAD DE EL QUISCO"}), "I Municipalidad de El Quisco")
+
+    def test_no_toca_los_que_ya_vienen_bien(self):
+        self.assertEqual(generar.legible("Servicio de Aseo INE Valparaíso"), "Servicio de Aseo INE Valparaíso")
+
+    def test_region_corta(self):
+        self.assertEqual(generar.region_corta("Región Metropolitana de Santiago"), "Metropolitana")
+        self.assertEqual(generar.region_corta("Región Aysén del General Carlos Ibáñez del Campo"), "Aysén")
+        self.assertEqual(generar.region_corta("Región del Libertador General Bernardo O´Higgins"), "O'Higgins")
 
 
 class TestRubros(unittest.TestCase):
@@ -83,8 +109,49 @@ class TestProcesoCompleto(unittest.TestCase):
         eventos = (self.tmp / "docs" / "oportunidades" / "produccion-eventos.html").read_text("utf-8")
         self.assertIn("Dirección ChileCompra", eventos)
         self.assertIn("DetailsAcquisition.aspx?idlicitacion=PRUEBA-1-LE26", eventos)
+        for texto in (eventos, (self.tmp / "docs" / "oportunidades" / "index.html").read_text("utf-8")):
+            self.assertIn("Fuente: Dirección ChileCompra", texto)
+            self.assertIn("No es parte de ChileCompra ni de Mercado Público", texto)
+            self.assertIn('rel="canonical"', texto)
+            self.assertIn("docs.google.com/forms", texto)
+            self.assertNotRegex(texto, r'(?:href|src)="/')  # el sitio vive en /oferta-lista/: solo rutas relativas
         resumen = (self.tmp / "resumenes" / "2026-12-15-aseo.txt").read_text("utf-8")
         self.assertIn("PRUEBA-12-COT26", resumen)
+
+    def test_filas_con_filtros_y_detalle(self):
+        eventos = (self.tmp / "docs" / "oportunidades" / "produccion-eventos.html").read_text("utf-8")
+        filas = re.findall(r'<li class="op".*?</li>', eventos, re.S)
+        self.assertEqual(len(filas), sum("produccion-eventos" in o["rubros"] for o in self.ops.values()))
+        for f in filas:
+            for atributo in ("data-tipo=", "data-region=", "data-lectura=", "data-cierre="):
+                self.assertIn(atributo, f)
+            for dato in ("Por qué", "Estado", "Publicada", "Código", "Rubro"):
+                self.assertIn(f"<dt>{dato}</dt>", f)
+        self.assertIn("data-filtros", eventos)
+        self.assertIn('data-minimas="{&quot;Compra Ágil&quot;: 6, &quot;Licitación&quot;: 48}"', eventos)
+
+    def test_textos_de_la_api_van_escapados(self):
+        op = {"nombre": "<script>alert(1)</script>", "descripcion": '"><img src=x>', "codigo": "X-1", "cierre": "2026-12-20T10:00:00-03:00"}
+        fila = generar.fila(op, "Aseo")
+        self.assertNotIn("<script>", fila)
+        self.assertNotIn("<img", fila)
+
+    def test_rubro_sin_compras(self):
+        rubros = [Rubro(k, v) for k, v in self.cfg["rubros"].items()]
+        pagina = generar.pagina_rubro(rubros[0], [], rubros, AHORA)
+        self.assertIn("Ahora no hay compras abiertas de este rubro", pagina)
+        self.assertNotIn('data-vacio hidden', pagina)
+        self.assertNotIn("data-filtros", pagina)
+
+    def test_solo_paginas_no_toca_los_datos(self):
+        carpeta = self.tmp / "docs" / "oportunidades"
+        antes = {p.name: p.read_text("utf-8") for p in carpeta.iterdir()}
+        datos = (self.tmp / "data" / "oportunidades.json").read_text("utf-8")
+        for p in carpeta.iterdir():
+            p.unlink()
+        solo_paginas(self.tmp, self.cfg)
+        self.assertEqual(antes, {p.name: p.read_text("utf-8") for p in carpeta.iterdir()})
+        self.assertEqual(datos, (self.tmp / "data" / "oportunidades.json").read_text("utf-8"))
 
     def test_datos_de_la_portada(self):
         hoy = json.loads((self.tmp / "docs" / "oportunidades" / "hoy.json").read_text("utf-8"))
@@ -95,6 +162,8 @@ class TestProcesoCompleto(unittest.TestCase):
         self.assertTrue(all(i["cierre"] and i["nombre"] for i in eventos["items"]))
         cierres = [i["cierre"] for i in eventos["items"]]
         self.assertEqual(cierres, sorted(cierres))
+        self.assertTrue(all(i["motivo"] and i["publicada"] and i["codigo"] for i in eventos["items"]))
+        self.assertEqual(hoy["horas_minimas"], {"Compra Ágil": 6, "Licitación": 48})
 
     def test_excluye_insumos_medicos_de_aseo(self):
         cfg = cargar_json(RAIZ / "config" / "rubros.json", None)

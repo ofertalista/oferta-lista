@@ -35,6 +35,7 @@ Desde ahí corre solo todos los días a las 07:17 (hora de verano de Chile).
 | `oferta_lista/` | El programa en Python, sin dependencias externas |
 | `config/rubros.json` | Rubros y palabras clave: aquí se agrega o ajusta un rubro |
 | `docs/` | La página pública: portada (`index.html`) y listas por rubro (`oportunidades/`) |
+| `docs/marca/` | Logos, colores, íconos y piezas; la guía está en `index.html` |
 | `data/` | Oportunidades abiertas en JSON y estado de la última corrida |
 | `resumenes/` | Un resumen en texto por rubro y día, para el correo semanal; no aparece en el sitio |
 | `tests/` | Pruebas con datos inventados marcados como PRUEBA |
@@ -46,6 +47,8 @@ Desde ahí corre solo todos los días a las 07:17 (hora de verano de Chile).
 python -m unittest discover -s tests
 python -m oferta_lista.main --raiz /tmp/prueba --archivos tests/datos --ahora 2026-12-15T09:00:00-03:00
 ```
+
+Para rehacer las páginas con los datos que ya están en `data/`, sin ticket: `python -m oferta_lista.main --solo-paginas`.
 
 La segunda línea usa datos de prueba y no necesita el ticket; antes copia `config/` dentro de `/tmp/prueba`.
 
