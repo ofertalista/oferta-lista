@@ -1,1262 +1,5 @@
 [
  {
-  "codigo": "1165648-313-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "TARIMA DESMONTABLE MAS SALUD EN COMUNIDAD SOL N°748",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE LIMACHE",
-  "region": "Región de Valparaíso",
-  "comuna": "",
-  "monto": 2000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T12:42:00-03:00",
-  "cierre": "2026-12-15T14:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "tarima"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "2371-533-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "S/P 585, EXPEDIENTE 21316, DEPARTAMENTO DE OPERACIONES, ADQUISICIÓN BOLSAS PARA LA BASURA Y BIDONES DE JABÓN",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "ILUSTRE MUNICIPALIDAD DE CERRO NAVIA",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 700000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T12:59:00-03:00",
-  "cierre": "2026-12-15T14:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "jabon",
-     "basura"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "3594-1256-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "PRESENTACIÓN ARTÍSTICA Y SERVICIO DE ANIMACIÓN PARA CEREMONIA DE CIERRE Y CERTIFICACIÓN DE TALLERES DE ORGANIZACIONES COMUNITARIAS",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE PORTEZUELO",
-  "region": "Región del Ñuble",
-  "comuna": "",
-  "monto": 1000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T13:20:00-03:00",
-  "cierre": "2026-12-15T14:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 10,
-    "terminos": [
-     "ceremonia",
-     "animacion",
-     "presentacion artistica"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "4201-830-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "CONTRATACIÓN DE SERVICIO DE ENCARPADO CEREMONIA DE ENTREGA FONDO MODO EMPLEO PMJH 2026",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE CURACAVI",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 430000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T13:02:00-03:00",
-  "cierre": "2026-12-15T14:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "ceremonia"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "885-1027-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Servicios de café para la actividad denominada “Seminario Un Siglo de Control”, organizada conjuntamente por la Contraloría General de la República y el Instituto Chileno de Derecho Administrativo, qu",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "CONTRALORIA GENERAL DE LA REPUBLICA",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 787500,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T12:07:00-03:00",
-  "cierre": "2026-12-15T14:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "seminario"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "434-852-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ARRIENDO AMPLIFICACION, FORMULARIO N 200 DIDECO",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE CAUQUENES",
-  "region": "Región del Maule",
-  "comuna": "",
-  "monto": 150000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T14:14:00-03:00",
-  "cierre": "2026-12-15T14:30:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "amplificacion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "1367960-214-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Servicio de micrófonos ambientales , Parlantes, Consolas y técnico u operador a cargo de la amplificación , ORQUESTA JUVENIL CONGRESO EN VALPARAISO   Día 16 de  diciembre a las 10:30",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "CORPORACION CULTURAL Y DE TURISMO MUNICIPAL DE PELARCO",
-  "region": "Región de Valparaíso",
-  "comuna": "",
-  "monto": 450000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T14:57:00-03:00",
-  "cierre": "2026-12-15T15:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "amplificacion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "2656-1517-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE PRODUCCIÓN SHOW ARTÍSTICO  AÑO NUEVO EN DICHATO",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE TOME",
-  "region": "Región del Biobío",
-  "comuna": "",
-  "monto": 4800000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T12:08:00-03:00",
-  "cierre": "2026-12-15T15:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "show artistico"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "3952-338-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "PRODUCTOS DE LIMPIEZA  - JARDIN INFANTIL GIRASOL",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE PERALILLO",
-  "region": "Región del Libertador General Bernardo O´Higgins",
-  "comuna": "",
-  "monto": 515925,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T11:02:00-03:00",
-  "cierre": "2026-12-15T15:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "730736-231-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO PRODUCCION INTEGRAL ACTIVIDADES NAVIDEÑAS 2026",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE PAREDONES",
-  "region": "Región del Libertador General Bernardo O´Higgins",
-  "comuna": "",
-  "monto": 2199999,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T14:37:00-03:00",
-  "cierre": "2026-12-15T15:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "produccion integral"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "4050-1022-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "\"ADQUISICIÓN DE ALIMENTACIÓN PARA CELEBRACIÓN CUMPLEAÑOS Y NAVIDAD USUARIOS CENTROS DIURNOS DIDECO MUNICIPALIDAD DE LONQUIMAY\"",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE LONQUIMAY",
-  "region": "Región de la Araucanía",
-  "comuna": "",
-  "monto": 150020,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T15:01:00-03:00",
-  "cierre": "2026-12-15T15:15:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "celebracion",
-     "navidad"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "1002772-3227-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ESPONJA ABRASIVA PARA LIMPIEZA",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "SERVICIO SALUD OCCIDENTE HOSPITAL DR FELIX BULNES CERDA",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 407000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T14:28:00-03:00",
-  "cierre": "2026-12-15T15:30:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "2429-1532-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "EVENTO FIESTA DE NAVIDAD DEL SERVICIO DE BIENESTAR",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE ANTOFAGASTA",
-  "region": "Región de Antofagasta",
-  "comuna": "",
-  "monto": 7280000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T14:21:00-03:00",
-  "cierre": "2026-12-15T15:30:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 6,
-    "terminos": [
-     "evento",
-     "fiesta",
-     "navidad"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "2564-206-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Servicio de Amplificación, Iluminación y Artistas Actividad Fiesta Navideña",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE CHEPICA",
-  "region": "Región del Libertador General Bernardo O´Higgins",
-  "comuna": "",
-  "monto": 3500000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T15:26:00-03:00",
-  "cierre": "2026-12-15T15:30:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 8,
-    "terminos": [
-     "amplificacion",
-     "iluminacion",
-     "fiesta"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "2619-17-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQUISICION  DE MATERIALES E INSUMOS DE ASEO.",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "SECRETARIA GENERAL DE GOBIERNO",
-  "region": "Región de los Lagos",
-  "comuna": "",
-  "monto": 556315,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T15:42:00-03:00",
-  "cierre": "2026-12-15T15:45:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "insumos de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "4075-199-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE BANQUETERIA ACTIVIDAD CELEBRACION NAVIDAD POR SERVICIO BIENESTAR SALUD MUNICIPAL AÑO 2026.",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "Ilustre Municipalidad de Yumbel - Depto. Salud",
-  "region": "Región del Biobío",
-  "comuna": "",
-  "monto": 2400000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T15:46:00-03:00",
-  "cierre": "2026-12-15T15:50:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 6,
-    "terminos": [
-     "celebracion",
-     "banqueteria",
-     "navidad"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "3624-543-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ARRIENDO DE AMPLIFICACION E ILUMINACION",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE NOGALES",
-  "region": "Región de Valparaíso",
-  "comuna": "",
-  "monto": 2300000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T15:21:00-03:00",
-  "cierre": "2026-12-15T16:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 6,
-    "terminos": [
-     "amplificacion",
-     "iluminacion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "3723-133-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "AQUISICION DE SERVICIO SHOW ARTISTICO MUNICIPALIDAD PUQUELDON",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE PUQUELDON",
-  "region": "Región de los Lagos",
-  "comuna": "",
-  "monto": 5500000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T15:54:00-03:00",
-  "cierre": "2026-12-15T16:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "show artistico"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "872535-616-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQUISICIÓN DE AMPLIFICACIÓN E ILUMINACIÓN",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE TENO",
-  "region": "Región del Maule",
-  "comuna": "",
-  "monto": 2000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T15:47:00-03:00",
-  "cierre": "2026-12-15T16:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 6,
-    "terminos": [
-     "amplificacion",
-     "iluminacion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "4328-1441-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "LA MUNICIPALIDAD DE ÑIQUEN REQUIERE SISTEMA DE CONTROL DE ILUMINACION PARA EVENTOS MUNICIPALES",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE NIQUEN",
-  "region": "Región del Ñuble",
-  "comuna": "",
-  "monto": 999900,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T16:04:00-03:00",
-  "cierre": "2026-12-15T16:10:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "eventos",
-     "iluminacion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "3705-555-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE AMPLIFICACIÓN, ILUMINACIÓN,PRESENTACIÓN GRUPO FOLCLÓRICO Y COCTEL PARA EXPOSICIÓN DE TALLERES LABORALES, DIDECO SP 23325",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE LOS SAUCES",
-  "region": "Región de la Araucanía",
-  "comuna": "",
-  "monto": 1500000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T15:57:00-03:00",
-  "cierre": "2026-12-15T16:15:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 6,
-    "terminos": [
-     "amplificacion",
-     "iluminacion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "1165648-315-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "INSUMOS LIMPIEZA Y MANTENCION PISCINA CBCV sol N°747",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE LIMACHE",
-  "region": "Región de Valparaíso",
-  "comuna": "",
-  "monto": 1100000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T16:26:00-03:00",
-  "cierre": "2026-12-15T16:30:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "2429-1541-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQUISICIÓN DE UNA CARPA INFLABLE, UN TOLDO PREMIUM, SEGUN SOLICITUD N° 1688 URGENTE",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE ANTOFAGASTA",
-  "region": "Región de Antofagasta",
-  "comuna": "",
-  "monto": 7080500,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T16:23:00-03:00",
-  "cierre": "2026-12-15T16:30:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "carpa",
-     "toldo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "3621-508-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE PRODUCCION DE EVENTOS PARA ACTIVIDAD \"NUESTRA NAVIDAD EN BELLAVISTA 2026\"",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE CABILDO",
-  "region": "Región de Valparaíso",
-  "comuna": "",
-  "monto": 3000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T16:08:00-03:00",
-  "cierre": "2026-12-15T16:30:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 8,
-    "terminos": [
-     "produccion de eventos",
-     "eventos",
-     "navidad"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "4247-798-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO COMPLETO PARA CEREMONIA, DENTRO DEL CONVENIO DE FASE III DEL PROGRAMA QUIERO MI BARRIO",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE PUNITAQUI",
-  "region": "Región de Coquimbo",
-  "comuna": "",
-  "monto": 1190000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T16:10:00-03:00",
-  "cierre": "2026-12-15T16:30:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "ceremonia"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "1216060-367-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ACQ - Servicio de sanitización y desratización del Parque Acuático de Calama",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "Corporación Municipal de Deportes y Recreación Calama",
-  "region": "Región de Antofagasta",
-  "comuna": "",
-  "monto": 1000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T16:36:00-03:00",
-  "cierre": "2026-12-15T16:40:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 8,
-    "terminos": [
-     "sanitizacion",
-     "desratizacion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "2407-776-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ARTÍCULOS DE ASEO DESTINADOS A LOS DISTINTOS RECINTOS DEPORTIVOS SP 676 - IDDOC 279821",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE RENCA",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 809498,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T16:47:00-03:00",
-  "cierre": "2026-12-15T17:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "articulos de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "4152-933-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "FERIA ARTESANAL, MANUALIDADES Y EMPRENDEDORES NAVIDAD 2026",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "MUNICIPALIDAD DE HUALPEN",
-  "region": "Región del Biobío",
-  "comuna": "",
-  "monto": 5500000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T15:52:00-03:00",
-  "cierre": "2026-12-15T17:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "feria",
-     "navidad"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "5512-83-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE ILUMINACION Y SONIDO",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "UNIVERSIDAD DE TARAPACA",
-  "region": "Región de Tarapacá",
-  "comuna": "",
-  "monto": 700000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T16:40:00-03:00",
-  "cierre": "2026-12-15T17:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "sonido",
-     "iluminacion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "1613-51-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "E89709/2026 Servicios de Sanitización y Desratización FONASA DZN",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "FONDO NACIONAL DE SALUD",
-  "region": "Región de Antofagasta",
-  "comuna": "",
-  "monto": 1500000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T17:10:00-03:00",
-  "cierre": "2026-12-15T17:20:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 8,
-    "terminos": [
-     "sanitizacion",
-     "desratizacion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "1681-256-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ARTICULOS DE ASEO PARA STOCK",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "SERVICIO DE SALUD DEL MAULE HOSPITAL DE LINARES",
-  "region": "Región del Maule",
-  "comuna": "",
-  "monto": 1600000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T17:07:00-03:00",
-  "cierre": "2026-12-15T17:20:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "articulos de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "4455-395-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Servicios de Amplificación para Escuela Brisas del Mar de Tubul(SEP)",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE ARAUCO",
-  "region": "Región del Biobío",
-  "comuna": "",
-  "monto": 700000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T17:01:00-03:00",
-  "cierre": "2026-12-15T17:20:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "amplificacion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "759-458-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQUISICIÓN DE ARTICULOS DE ASEO PARA SEREMI REGION DE LA ARAUCANIA",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "SUBSECRETARIA DEL MINISTERIO DE JUSTICIA",
-  "region": "Región de la Araucanía",
-  "comuna": "",
-  "monto": 1000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T17:15:00-03:00",
-  "cierre": "2026-12-15T17:20:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "articulos de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "1403-598-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE REPARACIÓN Y LIMPIEZA DE CANALETAS DE AGUAS LLUVIAS DE LA DIRECCIÓN REGIONAL DE AYSÉN",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
-  "region": "Región Aysén del General Carlos Ibáñez del Campo",
-  "comuna": "",
-  "monto": 529550,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T16:11:00-03:00",
-  "cierre": "2026-12-15T17:30:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "759-459-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQUISICIÓN DE ARTICULOS DE ASEO PARA SEREMI REGION DE LOS LAGOS",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "SUBSECRETARIA DEL MINISTERIO DE JUSTICIA",
-  "region": "Región de los Lagos",
-  "comuna": "",
-  "monto": 1000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T17:23:00-03:00",
-  "cierre": "2026-12-15T17:30:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "articulos de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "759-460-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQUISICIÓN DE ARTICULOS DE ASEO PARA SEREMI REGION DE LOS RIOS",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "SUBSECRETARIA DEL MINISTERIO DE JUSTICIA",
-  "region": "Región de Los Ríos",
-  "comuna": "",
-  "monto": 1000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T17:28:00-03:00",
-  "cierre": "2026-12-15T17:30:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "articulos de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "5100-3-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "servicio de aseo por 1 mes uu.cc matucana",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "DIRECCION GENERAL DEL CREDITO PRENDARIO",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 2300000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T17:31:00-03:00",
-  "cierre": "2026-12-15T17:40:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "servicio de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "759-461-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQUISICIÓN DE ARTICULOS DE ASEO PARA SEREMI REGION DE AYSÉN",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "SUBSECRETARIA DEL MINISTERIO DE JUSTICIA",
-  "region": "Región Aysén del General Carlos Ibáñez del Campo",
-  "comuna": "",
-  "monto": 1000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T17:42:00-03:00",
-  "cierre": "2026-12-15T17:45:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "articulos de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "1125-25-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQUISION DE SERVICIO DE ATENCIÓN A PARTICIPANTES EN ACTO DE ENTREGA DE INCENTIVOS DEL PROGRAMA FERTILIZACIÓN RACIONAL EN MAÍZ; Y MONTAJE DE LA CEREMONIA",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "INSTITUTO DE DESARROLLO AGROPECUARIO",
-  "region": "Región del Libertador General Bernardo O´Higgins",
-  "comuna": "",
-  "monto": 2600000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T17:17:00-03:00",
-  "cierre": "2026-12-15T18:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 6,
-    "terminos": [
-     "ceremonia",
-     "montaje"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "1346282-205-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "INSUMOS DE ASEO PARA CENTRO IP-IRC DEL SERVICIO DE REINSERCION JUVENIL COQUIMBO",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "SERVICIO NACIONAL DE REINSERCION SOCIAL JUVENIL",
-  "region": "Región de Coquimbo",
-  "comuna": "",
-  "monto": 1400000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T12:06:00-03:00",
-  "cierre": "2026-12-15T18:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "insumos de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "1373324-71-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ESPECIFICACIONES TÉCNICAS PARA CONTRATACIÓN DE SERVICIO DE REGISTRO FOTOGRÁFICO, MONTAJE Y CÓCTEL DE INAUGURACIÓN",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "SERVICIO NACIONAL DEL PATRIMONIO CULTURAL",
-  "region": "Región de Atacama",
-  "comuna": "",
-  "monto": 2800000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T17:57:00-03:00",
-  "cierre": "2026-12-15T18:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "montaje",
-     "inauguracion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "1411-1786-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "C.C.P. COLINA I; ADQUISICION DE ARTICULOS DE ASEO PARA CENTRAL DE ALIMENTACION",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "Dirección Regional de Gendarmeria - Metropolitana",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 1390450,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T17:29:00-03:00",
-  "cierre": "2026-12-15T18:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "articulos de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "1613-52-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "E89822/2026 Servicios de Limpieza y Empavonado de Cristales Edificio FONASA DZN",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "FONDO NACIONAL DE SALUD",
-  "region": "Región de Antofagasta",
-  "comuna": "",
-  "monto": 850000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T17:56:00-03:00",
-  "cierre": "2026-12-15T18:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "218-658-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Servicio de Limpieza del Exterior del Parque La Castrina producto de los desechos (Cartón en su mayoría) que deja la instalación de feria navideña.",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD SAN JOAQUIN",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 2000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T17:40:00-03:00",
-  "cierre": "2026-12-15T18:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "4179-329-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "CENA CELEBRACION DE NAVIDAD PERSONAS MAYORES.",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE LAUTARO",
-  "region": "Región de la Araucanía",
-  "comuna": "",
-  "monto": 1200000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T18:13:00-03:00",
-  "cierre": "2026-12-15T18:15:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "celebracion",
-     "navidad"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "4703-349-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "COCTEL PARA CEREMONIA FINAL DE LOS CONSEJOS ESCOLARES, COLEGIOS MUNICIPALES, CON CARGO A EDUCACION",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE EL MONTE",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 1600000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T18:47:00-03:00",
-  "cierre": "2026-12-15T18:49:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "ceremonia"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "1953-546-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "501 / ADQUISICIÓN DE ARTÍCULOS DE ASEO PARA LA FLOTA VEHICULAR DE LA REGIÓN // E1O2RT8",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "Dirección Regional de Gendarmeria - Valparaiso",
-  "region": "Región de Valparaíso",
-  "comuna": "",
-  "monto": 6000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T18:15:00-03:00",
-  "cierre": "2026-12-15T19:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "articulos de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
   "codigo": "5196-872-COT26",
   "tipo": "Compra Ágil",
   "nombre": "SAN68 ARTÍCULOS DE ASEO",
@@ -2594,6 +1337,32 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
+  "codigo": "1238167-424-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQUISICIÓN DE ESCENARIO MODULAR",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "FUNDACION MUNICIPAL DE CULTURA DE PROVIDENCIA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 7000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T13:56:00-03:00",
+  "cierre": "2026-12-16T14:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "escenario"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
   "codigo": "1407-290-COT26",
   "tipo": "Compra Ágil",
   "nombre": "CDP DE POZO ALMONTE/ Limpieza de grafitis y pintura de muro perimetral exterior en el C.D.P. Pozo Almonte",
@@ -2753,6 +1522,169 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
+  "codigo": "1233836-17-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "AMPLIFICACION E ILUMINACION PARA EVENTO NAVIDEÑO",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "CORPORACION CULTURAL ILUSTRE MUNICIPALIDAD DE RAUCO",
+  "region": "Región del Maule",
+  "comuna": "",
+  "monto": 760000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T14:52:00-03:00",
+  "cierre": "2026-12-16T14:55:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 8,
+    "terminos": [
+     "amplificacion",
+     "evento",
+     "iluminacion"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "1233829-123-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DE ARRIENDO DE TOLDOS  EQUIPADOS",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "CORPORACION CULTURAL DE VITACURA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 7200000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T13:55:00-03:00",
+  "cierre": "2026-12-16T15:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "arriendo de toldos",
+     "toldos"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "2575-26-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIOS ESPECIALIZADOS DE SANITIZACIÓN, DESINSECTACIÓN Y DESRATIZACIÓN PARA GUARDERÍAS Y DEPENDENCIAS DEL PARQUE NACIONAL LAGUNA DEL LAJA, COMUNA DE ÁNTUCO, CONAF OFICINA PROVINCIAL BIOBIO.",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "CORP NACIONAL FORESTAL",
+  "region": "Región del Biobío",
+  "comuna": "",
+  "monto": 476000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T14:09:00-03:00",
+  "cierre": "2026-12-16T15:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 8,
+    "terminos": [
+     "sanitizacion",
+     "desratizacion"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "2594-1045-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DESRATIZACION EN CONTENEDOR DE 20 PIES. (OFICINA JUZGADO POCIA LOCAL).",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE CONCON",
+  "region": "Región de Valparaíso",
+  "comuna": "",
+  "monto": 250000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T13:55:00-03:00",
+  "cierre": "2026-12-16T15:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "desratizacion"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "3960-322-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIOS DE ARRIENDO DE PRODUCCIÓN TÉCNICA: AMPLIFICACIÓN, ILUMINACIÓN, PANTALLA Y MONTAJE",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE HUALANE",
+  "region": "Región del Maule",
+  "comuna": "",
+  "monto": 2800000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T14:07:00-03:00",
+  "cierre": "2026-12-16T15:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 8,
+    "terminos": [
+     "amplificacion",
+     "iluminacion",
+     "montaje"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "5615-890-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "TARJETA DE BENEFICIO PARA SOCIOS DEL COMITÉ DE BIENESTAR CON MOTIVO DE CELEBRACION DE NAVIDAD 2026, SEGÚN REQ N°26 DEL COMITÉ DE BIENESTAR",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I.Municipalidad de El Carmen",
+  "region": "Región del Ñuble",
+  "comuna": "",
+  "monto": 5640000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T14:50:00-03:00",
+  "cierre": "2026-12-16T15:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "celebracion",
+     "navidad"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
   "codigo": "605-248-COT26",
   "tipo": "Compra Ágil",
   "nombre": "LIMPIEZA DE VIDRIOS INTERIOR Y EXTERIOR PISO 2 Y 3 DE LA PROCURADURÍA FISCAL DE SAN MIGUEL DEL CDE”",
@@ -2779,6 +1711,33 @@
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
+  "codigo": "3320-633-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "TICA/SOL26 ARTÍCULOS DE ASEO",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "Escuadrilla de Abastecimiento del Edificio FF.AA.",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 1100000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T14:55:00-03:00",
+  "cierre": "2026-12-16T15:30:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "articulos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "4454-923-COT26",
   "tipo": "Compra Ágil",
   "nombre": "PRODUCCIÓN DE EVENTOS - PROGRAMA MUNICIPAL",
@@ -2799,6 +1758,112 @@
     "terminos": [
      "produccion de eventos",
      "eventos"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "1343644-126-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Labores de limpieza y gestión de materiales",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE O HIGGINS",
+  "region": "Región Aysén del General Carlos Ibáñez del Campo",
+  "comuna": "",
+  "monto": 400000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T15:32:00-03:00",
+  "cierre": "2026-12-16T15:34:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "1057417-5012-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "IC sam 303-1302\tSOLUCIÓN DE LIMPIEZA TRANSEPTIC® Frasco de espray transparente de 250 ml, 12 por caja",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "COMPLEJO ASISTENCIAL DR.VICTOR RIOS RUIZ",
+  "region": "Región del Biobío",
+  "comuna": "",
+  "monto": 660000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T15:54:00-03:00",
+  "cierre": "2026-12-16T16:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "1237404-119-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQUISICIÓN DE EQUIPAMIENTO AUDIOVISUAL E ILUMINACIÓN",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "CORPORACION CULTURAL MUNICIPAL DE ANCUD",
+  "region": "Región de los Lagos",
+  "comuna": "",
+  "monto": 1800000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T15:58:00-03:00",
+  "cierre": "2026-12-16T16:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "iluminacion",
+     "audiovisual"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "2393-1733-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQ. DE ARRIENDO DE TOLDOS, SILLAS Y MESAS, DIFERENTES PUNTOS-SP.2005",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD PEDRO AGUIRRE CERDA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 2200000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T15:47:00-03:00",
+  "cierre": "2026-12-16T16:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "arriendo de toldos",
+     "toldos"
     ]
    }
   },
@@ -2832,6 +1897,113 @@
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
+  "codigo": "658-80-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQUISICIÓN ARTÍCULOS DE ASEO DE OFICINA PARA FUNCIONARIOS DE LA SEREMI MINVU REGIÓN DE COQUIMBO",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "Ministerio de Vivienda y Urbanismo",
+  "region": "Región de Coquimbo",
+  "comuna": "",
+  "monto": 629000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T14:49:00-03:00",
+  "cierre": "2026-12-16T16:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "articulos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "1057669-15-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO BANQUETERÍA PARA CEREMONIA DE PREMIACIÓN FESTIVAL DE LA VOZ BIENESTAR 2026",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "SERVICIO DE SALUD METROPOLITANO NORTE",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 500000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T15:40:00-03:00",
+  "cierre": "2026-12-16T16:30:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "ceremonia",
+     "banqueteria"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "1422039-392-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SC136 SERVICIO DE ARRIENDO DE PANTALLA LED - MONTAÑA PARA TODOS",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "CORPORACION DE DESARROLLO TERRITORIAL Y TURISMO DE LA REGION METROPOLITANA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 1000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T16:05:00-03:00",
+  "cierre": "2026-12-16T16:30:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "pantalla led"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "2380-2723-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQUISICIÓN DE INSUMOS DE ASEO PARA USO DEL PERSONAL MUNICIPAL - DAF - OS 157100 - G.A.C",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE COPIAPO",
+  "region": "Región de Atacama",
+  "comuna": "",
+  "monto": 350000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T16:28:00-03:00",
+  "cierre": "2026-12-16T16:30:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "insumos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "2719-467-COT26",
   "tipo": "Compra Ágil",
   "nombre": "ARTÍCULOS DE ASEO PROG. SNAC",
@@ -2852,6 +2024,114 @@
     "terminos": [
      "articulos de aseo",
      "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "3232-455-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DE PRODUCCIÓN DE EVENTOS CONCIERTO DE NAVIDAD - SC N°85086 DIDECO",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE SANTO DOMINGO",
+  "region": "Región de Valparaíso",
+  "comuna": "",
+  "monto": 7200000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T16:24:00-03:00",
+  "cierre": "2026-12-16T16:30:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 8,
+    "terminos": [
+     "produccion de eventos",
+     "eventos",
+     "navidad"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "3334-353-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQUISICION DE COMPUTADORES Y ESPUMA DE LIMPIEZA PARA ESTABLECIMIENTOS DE SALUD.",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE LA UNION",
+  "region": "Región de Los Ríos",
+  "comuna": "",
+  "monto": 3800000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T15:59:00-03:00",
+  "cierre": "2026-12-16T16:30:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "4213-4-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Servicio de alimentación fiesta de navidad hijos de funcionarios Ad. La Araucanía",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "Dirección General de Aeronáutica Civil",
+  "region": "Región de la Araucanía",
+  "comuna": "",
+  "monto": 2277000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T15:19:00-03:00",
+  "cierre": "2026-12-16T16:30:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "fiesta",
+     "navidad"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "5482-193-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Contratación de Servicio (Producción integral de evento: mobiliario, cóctel y musicalización)",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE NUNOA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 1500000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T16:26:00-03:00",
+  "cierre": "2026-12-16T16:30:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "produccion integral",
+     "evento"
     ]
    }
   },
@@ -2886,6 +2166,84 @@
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
+  "codigo": "2424-2394-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "KIT DE MATERIALES DE TRABAJO, PROTECCION Y LIMPIEZA/ NFO/ 5473/ PED N°104",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE VINA DEL MAR",
+  "region": "Región de Valparaíso",
+  "comuna": "",
+  "monto": 650000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T16:42:00-03:00",
+  "cierre": "2026-12-16T16:45:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "3479-1599-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Servicio Animacion y Espectaculo Navideño",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE CALBUCO",
+  "region": "Región de los Lagos",
+  "comuna": "",
+  "monto": 1700000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T16:31:00-03:00",
+  "cierre": "2026-12-16T16:45:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "animacion"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "1230851-84-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DE PRODUCCIÓN INTEGRAL",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "CORPORACION MUNICIPAL DE CULTURA DE TALCA",
+  "region": "Región del Maule",
+  "comuna": "",
+  "monto": 3000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T16:45:00-03:00",
+  "cierre": "2026-12-16T17:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "produccion integral"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
   "codigo": "2719-472-COT26",
   "tipo": "Compra Ágil",
   "nombre": "ARTICULOS DE ASEO PROGRAMA RED LOCAL DE APOYOS Y CUIDADOS SNAC",
@@ -2913,6 +2271,169 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
+  "codigo": "3442-208-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQUIRIR SERVICIO DE PRODUCCIÓN DE EVENTOS NAVIDAD VICHUQUÉN 2026",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE VICHUQUEN",
+  "region": "Región del Maule",
+  "comuna": "",
+  "monto": 1000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T16:44:00-03:00",
+  "cierre": "2026-12-16T17:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 8,
+    "terminos": [
+     "produccion de eventos",
+     "eventos",
+     "navidad"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "5703-13-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Adquisición de artículos de aseo para la dirección de la dirección regional del SernamEG",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "SERVICIO NACIONAL DE LA MUJER Y LA EQUIDAD DE GENERO",
+  "region": "Región de Arica y Parinacota",
+  "comuna": "",
+  "monto": 151687,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T16:23:00-03:00",
+  "cierre": "2026-12-16T17:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "articulos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "2464-1863-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DE ARRIENDO DE AMPLIFICACIÓN, PANTALLA LED E INTERNET, SEGÚN OP 127/GABINETE.",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE QUILLOTA",
+  "region": "Región de Valparaíso",
+  "comuna": "",
+  "monto": 3500000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T17:03:00-03:00",
+  "cierre": "2026-12-16T17:05:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 8,
+    "terminos": [
+     "amplificacion",
+     "pantalla led"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "2483-629-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQUISICIÓN DE ARTÍCULOS DE ASEO PARA EL CEMENTERIO MUNICIPAL.",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE QUILICURA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 1000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T17:00:00-03:00",
+  "cierre": "2026-12-16T17:05:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "articulos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "1057708-2-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Celebración de Navidad Bienestar",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "SERVICIO DE SALUD NUBLE HOSPITAL DE QUIRIHUE",
+  "region": "Región del Ñuble",
+  "comuna": "",
+  "monto": 800000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T17:01:00-03:00",
+  "cierre": "2026-12-16T17:30:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "celebracion",
+     "navidad"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "2298-373-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DE PRODUCCIÓN TÉCNICA DE AMPLIFICACIÓN E ILUMINACIÓN PARA PRESENTACIÓN DE COROS Y ENSAMBLES VOCALES NAVIDEÑOS",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "IMunicipalidad de Molina",
+  "region": "Región del Maule",
+  "comuna": "",
+  "monto": 1700000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T17:24:00-03:00",
+  "cierre": "2026-12-16T17:30:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "amplificacion",
+     "iluminacion"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "2409-2166-COT26",
   "tipo": "Compra Ágil",
   "nombre": "ADQUISICION TOALLA DE PAPEL Y PAPEL HIGIENICO ESCUELA D-953",
@@ -2925,6 +2446,300 @@
   "moneda": "CLP",
   "publicada": "2026-12-15T10:31:00-03:00",
   "cierre": "2026-12-16T17:30:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "papel higienico",
+     "toalla de papel"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "1596-114-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DE ALIMENTACIÓN TIPO CÓCTEL CAMPESTRE – JORNADA DE CEREMONIA CIERRE DEL PLAN DE ZONAS EN DESARROLLO MAULE PRECORDILLERA EN LA LOCALIDAD DE VILCHES CENTRO, COMUNA DE SAN CLEMENTE",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "GOBIERNO REGIONAL VII REGION",
+  "region": "Región del Maule",
+  "comuna": "",
+  "monto": 1200000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T17:39:00-03:00",
+  "cierre": "2026-12-16T17:45:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "ceremonia"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "1232820-139-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Limpieza y habilitación en parque los pimientos",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "CORPORACION MUNICIPAL DE TURISMO VICUNA",
+  "region": "Región de Coquimbo",
+  "comuna": "",
+  "monto": 6462000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T17:45:00-03:00",
+  "cierre": "2026-12-16T17:48:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "1079454-775-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQUISICIÓN DE MERCADERÍA PARA CEREMONIA DE EGRESO DE LA ESCUELA DE SUBOFICIALES DE CARABINEROS, SEGÚN N.C.U.: 268840205.",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "SECCIÓN COMPRAS II ZONA",
+  "region": "Región de Antofagasta",
+  "comuna": "",
+  "monto": 134000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T17:54:00-03:00",
+  "cierre": "2026-12-16T17:56:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "ceremonia"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "1057498-2988-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "OA GEL PARA ECOGRAFIA 4 A 5 LT / TOALLA IMPREGNADA DE ALCOHOL 15 X 15 CM (IPA PAD) (LIMPIEZA DE SUPERFICIES)",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "SERVICIO DE SALUD SUR HOSPITAL SANATORIO EL PINO",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 311399,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T17:18:00-03:00",
+  "cierre": "2026-12-16T18:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "1403-613-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "COMPRA BOLSAS DE BASURA PARA CET CERRADO PUERTO AYSEN",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "Dirección Regional de Gendarmeria - Coyhaique",
+  "region": "Región Aysén del General Carlos Ibáñez del Campo",
+  "comuna": "",
+  "monto": 38354,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T17:47:00-03:00",
+  "cierre": "2026-12-16T18:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "bolsas de basura",
+     "basura"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "2905-791-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "LIMPIEZA RÍO CRUCE LANCO.",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE LANCO",
+  "region": "Región de Los Ríos",
+  "comuna": "",
+  "monto": 1300000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T17:13:00-03:00",
+  "cierre": "2026-12-16T19:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "2345-367-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQUISICIÓN DE BOMBAS PARA LIMPIEZA DE PISCINA ESTADIO MUNICIPAL.",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE LAS CONDES",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 350000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T18:22:00-03:00",
+  "cierre": "2026-12-16T19:30:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "3594-1262-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "PRESENTACIÓN ARTÍSTICA Y SERVICIO DE ANIMACIÓN PARA CEREMONIA DE CIERRE Y CERTIFICACIÓN DE TALLERES DE ORGANIZACIONES COMUNITARIAS",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE PORTEZUELO",
+  "region": "Región del Ñuble",
+  "comuna": "",
+  "monto": 1000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T20:43:00-03:00",
+  "cierre": "2026-12-16T21:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 10,
+    "terminos": [
+     "ceremonia",
+     "animacion",
+     "presentacion artistica"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "905-72-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Fiesta de Navidad para los hijos de los funcionarios/as año2026.",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "SERVICIO AGRICOLA Y GANADERO",
+  "region": "Región del Libertador General Bernardo O´Higgins",
+  "comuna": "",
+  "monto": 1190000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T16:31:00-03:00",
+  "cierre": "2026-12-16T21:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "fiesta",
+     "navidad"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "1367960-215-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Servicio de Amplificación Iluminación Pantalla y Sonido SHOW FERIA NAVIDEÑA DE  PELARCO d del 17 al 23 de Diciembre 2026",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "CORPORACION CULTURAL Y DE TURISMO MUNICIPAL DE PELARCO",
+  "region": "Región del Maule",
+  "comuna": "",
+  "monto": 4000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T21:10:00-03:00",
+  "cierre": "2026-12-16T21:30:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 10,
+    "terminos": [
+     "amplificacion",
+     "sonido",
+     "iluminacion",
+     "feria"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "1070329-276-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "JSR/PAPEL HIGIENICO Y TOALLA DE PAPEL PARA DISPENSADOR",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "CESFAM LIRQUEN",
+  "region": "Región del Biobío",
+  "comuna": "",
+  "monto": 1042580,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T17:22:00-03:00",
+  "cierre": "2026-12-17T08:00:00-03:00",
   "ofertas": 0,
   "url": "",
   "rubros": {
@@ -2965,6 +2780,87 @@
   },
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "608-7632-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "err/ Bolsas de basura",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "HOSPITAL DR GUSTAVO FRICKE DE VINA DEL MAR",
+  "region": "Región de Valparaíso",
+  "comuna": "",
+  "monto": 2000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T17:35:00-03:00",
+  "cierre": "2026-12-17T08:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "bolsas de basura",
+     "basura"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "4247-812-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "COMPRA DE ROLLOS DE BOLSAS DE BASURA  PARA EL PROGRAMA EMPLEABILIDAD",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE PUNITAQUI",
+  "region": "Región de Coquimbo",
+  "comuna": "",
+  "monto": 471240,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T16:19:00-03:00",
+  "cierre": "2026-12-17T08:40:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "bolsas de basura",
+     "basura"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "1250596-4-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "CET METROPOLITANO - INSUMOS CELEBRACION NAVIDAD USUARIOS CET",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "Centro de Educación y Trabajo de Gendarmería",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 600000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T14:46:00-03:00",
+  "cierre": "2026-12-17T10:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "celebracion",
+     "navidad"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
   "codigo": "1430-39-COT26",
@@ -3019,6 +2915,87 @@
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
+  "codigo": "2799-118-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Show artístico Navidad",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "MUNICIPALIDAD DE LOS ANDES",
+  "region": "Región de Valparaíso",
+  "comuna": "",
+  "monto": 4000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T18:14:00-03:00",
+  "cierre": "2026-12-17T10:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "show artistico",
+     "navidad"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "4414-944-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DE AUDIO, ILUMINACION Y ESCENARIO",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE ARAUCO",
+  "region": "Región del Biobío",
+  "comuna": "",
+  "monto": 1190000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T17:02:00-03:00",
+  "cierre": "2026-12-17T10:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "escenario",
+     "iluminacion"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "5416-1148-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Adquisición de Artículos de Aseo y Escritorio",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "UNIVERSIDAD DE LA SERENA",
+  "region": "Región de Coquimbo",
+  "comuna": "",
+  "monto": 450800,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T16:33:00-03:00",
+  "cierre": "2026-12-17T10:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "articulos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "918434-417-COT26",
   "tipo": "Compra Ágil",
   "nombre": "D7272 Adquisición de pódium y tarima modular antideslizante, Comunicaciones",
@@ -3065,6 +3042,60 @@
     "terminos": [
      "aseo",
      "higiene"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "4454-927-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "PRODUCCION DE EVENTOS-DIDECO",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE HUALQUI",
+  "region": "Región del Biobío",
+  "comuna": "",
+  "monto": 4000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T16:24:00-03:00",
+  "cierre": "2026-12-17T11:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "produccion de eventos",
+     "eventos"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "5434-600-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "BEBIDAS FIESTA NAVIDAD",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "UNIVERSIDAD DE CHILE",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 380000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T17:46:00-03:00",
+  "cierre": "2026-12-17T11:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "fiesta",
+     "navidad"
     ]
    }
   },
@@ -3179,6 +3210,33 @@
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
+  "codigo": "766411-28-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "TOALLA DE PAPEL Y JABON",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "Juzgado de Familia de Pudahuel",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 30000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T14:00:00-03:00",
+  "cierre": "2026-12-17T12:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "toalla de papel",
+     "jabon"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
   "codigo": "2467-903-COT26",
   "tipo": "Compra Ágil",
   "nombre": "ADQUISICIÓN DE ARTICULOS DE LIMPIEZA PARA EL SUBPROGRAMA DE TELEVIGILANCIA – CENCO",
@@ -3205,6 +3263,33 @@
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
+  "codigo": "1750-104-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Adquisición de productos de audio, iluminación escénica y estudio",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "DIRECCION NACIONAL DEL SERVICIO CIVIL",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 3040000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T16:00:00-03:00",
+  "cierre": "2026-12-17T15:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "iluminacion escenica",
+     "iluminacion"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "5590-513-COT26",
   "tipo": "Compra Ágil",
   "nombre": "Se requieren insumos de aseo",
@@ -3225,6 +3310,33 @@
     "terminos": [
      "insumos de aseo",
      "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "3740-260-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Limpieza desinfección y cloración de estanques Postas Rurales Huasco",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE HUASCO",
+  "region": "Región de Atacama",
+  "comuna": "",
+  "monto": 700000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T15:29:00-03:00",
+  "cierre": "2026-12-17T15:30:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 8,
+    "terminos": [
+     "limpieza",
+     "desinfeccion"
     ]
    }
   },
@@ -3287,6 +3399,33 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
+  "codigo": "1093-55-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DE ASEO OFICINAS",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+  "region": "Región de Antofagasta",
+  "comuna": "",
+  "monto": 160000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T22:49:00-03:00",
+  "cierre": "2026-12-18T08:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "servicio de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "1272-22-COT26",
   "tipo": "Compra Ágil",
   "nombre": "SERVICIO DE DESRATIZACIÓN, CORTE DE PASTO Y DESMALEZADO CASA FISCAL COYHAIQUE DOP-AYSÉN",
@@ -3313,6 +3452,33 @@
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
+  "codigo": "354-142-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Solicitud de contratación de servicio de sanitización, desinsectación y desratización",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE CHACABUCO",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 400000,
+  "moneda": "CLP",
+  "publicada": "2026-12-16T01:12:00-03:00",
+  "cierre": "2026-12-18T10:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 8,
+    "terminos": [
+     "sanitizacion",
+     "desratizacion"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "803-37-COT26",
   "tipo": "Compra Ágil",
   "nombre": "SPA limpieza vidrios de oficina",
@@ -3337,6 +3503,89 @@
   },
   "recomendacion": "Revisar",
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "625-422-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQUISICIÓN DE ARTÍCULOS DE ASEO PARA ESCUADRILLA BALCE",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "FUERZA AEREA DE CHILE COMANDO LOGISTICO",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 7200000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T15:55:00-03:00",
+  "cierre": "2026-12-18T15:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "articulos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "5761-144-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Servicio de hidrolavado y sanitización de estanques de agua potable.",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "UNIVERSIDAD DE CHILE",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 1800000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T16:25:00-03:00",
+  "cierre": "2026-12-21T12:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "sanitizacion"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "1729-52-LE26",
+  "tipo": "Licitación",
+  "nombre": "SERVICIO PRODUCCION PROGRAMA ANIVERSARIO Nº135 TIERRRA AMARILLA",
+  "descripcion": "SE NECESITA ADQUIRIR UN SERVICIO DE PRODUCCION PROGRAMA ANIVERSARIO Nº135 TIERRRA AMARILLA, SEGUN BASES TECNICAS Y ADMINISTRATIVAS.",
+  "productos": [
+   "Producción de eventos SE NECESITA ADQUIRIR UN SERVICIO DE PRODUCCION PROGRAMA ANIVERSARIO Nº135 TIERRRA AMARILLA, SEGUN BASES TECNICAS Y ADMINISTRATIVAS."
+  ],
+  "organismo": "I MUNICIPALIDAD DE TIERRA AMARILLA",
+  "region": "Región de Atacama",
+  "comuna": "Tierra Amarilla",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T17:29:03.823000-03:00",
+  "cierre": "2026-12-21T15:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1729-52-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "produccion de eventos",
+     "eventos",
+     "aniversario"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
   "codigo": "4247-15-LE26",
@@ -3430,6 +3679,65 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
+  "codigo": "3705-61-LE26",
+  "tipo": "Licitación",
+  "nombre": "SERVICIO DE PRODUCCIÓN Y DESARROLLO DE EVENTOS PARA FIESTA ANIVERSARIO DE LA COMUNA",
+  "descripcion": "SERVICIO DE PRODUCCIÓN Y DESARROLLO DE EVENTOS PARA FIESTA ANIVERSARIO DE LA COMUNA",
+  "productos": [
+   "Producción de eventos SERVICIO DE PRODUCIÓN Y DESARROLLO DE LA FIESTA DE ANIVERSARIO DE LA COMUNA "
+  ],
+  "organismo": "I MUNICIPALIDAD DE LOS SAUCES",
+  "region": "Región de la Araucanía",
+  "comuna": "Los Sauces",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T17:59:40.717000-03:00",
+  "cierre": "2026-12-21T16:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3705-61-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 9,
+    "terminos": [
+     "produccion de eventos",
+     "eventos",
+     "fiesta",
+     "aniversario"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "2389-20-L126",
+  "tipo": "Licitación",
+  "nombre": "SERVICIO DE LIMPIEZA Y VACIAMIENTO DE FOSAS SEPTICAS RED ESTABLECIEMNTOS DSM PUCON",
+  "descripcion": "SERVICIO DE LIMPIEZA Y VACIAMIENTO DE FOSAS SEPTICAS RED ESTABLECIEMNTOS DSM PUCON",
+  "productos": [
+   "Bombeo o drenaje SERVICIO DE LIMPIEZA Y VACIAMIENTO DE FOSAS SEPTICAS RED ESTABLECIEMNTOS DSM PUCON"
+  ],
+  "organismo": "I MUNICIPALIDAD DE PUCON",
+  "region": "Región de la Araucanía",
+  "comuna": "Pucón",
+  "monto": 2000000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T17:01:31.917000-03:00",
+  "cierre": "2026-12-21T17:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2389-20-L126",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
   "codigo": "4114-17-LE26",
   "tipo": "Licitación",
   "nombre": "MATERIALES DE ASEO JUNJI VTF",
@@ -3511,6 +3819,67 @@
      "produccion de eventos",
      "eventos",
      "banqueteria"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "1346279-16-L126",
+  "tipo": "Licitación",
+  "nombre": "P02 AHU SERVICIO DE “CONTROL DE PLAGAS (DESRATIZACION, DESINSECTACION Y DESOIFECCION) DEL CENTRO LAE-IP ARICA",
+  "descripcion": "Contratación del Servicio de Control de plagas (desratización,\ndesinsectación y desinfección), del Centro LAE-IP Arica, dependiente de\nla Dirección Regional de Arica y Parinacota del Servicio Nacional de\nReinserción Juvenil",
+  "productos": [
+   "Servicios de exterminación o fumigación SERVICIO DE CONTROL DE PLAGAS (DESRATIZACION,\nDESINSECTACION Y DESOIFECCION) DEL CENTRO LAE-IP ARICA"
+  ],
+  "organismo": "SERVICIO NACIONAL DE REINSERCION SOCIAL JUVENIL",
+  "region": "Región de Arica y Parinacota",
+  "comuna": "Arica",
+  "monto": 3600000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T14:30:46.057000-03:00",
+  "cierre": "2026-12-22T18:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1346279-16-L126",
+  "rubros": {
+   "aseo": {
+    "puntaje": 12,
+    "terminos": [
+     "desinfeccion",
+     "desratizacion",
+     "fumigacion",
+     "control de plagas"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "1746-48-LE26",
+  "tipo": "Licitación",
+  "nombre": "E1O2RT9 SERVICIO DE ASEO LABORATORIO AYSEN",
+  "descripcion": "E1O2RT9 SERVICIO DE ASEO PARA EL LABORATORIO DE SALUD PÚBLICA Y AMBIENTAL DE LA SECRETARÍA REGIONAL MINISTERIAL DE SALUD DE LA REGIÓN DE AYSÉN, UBICADO EN CALLE CIRO ARREDONDO N 40, PUERTO AYSÉN, POR 12 MESES",
+  "productos": [
+   "Servicios de limpieza de edificios SERVICIO DE ASEO PARA EL LABORATORIO DE SALUD PÚBLICA Y AMBIENTAL DE LA SEREMI DE SALUD AYSEN AÑO 2027, UBICADO EN CALLE CIRO ARREDONDO N° 40 PTO AYSEN."
+  ],
+  "organismo": "SUBSECRETARIA DE SALUD PUBLICA",
+  "region": "Región Aysén del General Carlos Ibáñez del Campo",
+  "comuna": "Coyhaique",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T16:09:30.543000-03:00",
+  "cierre": "2026-12-23T16:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1746-48-LE26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 9,
+    "terminos": [
+     "servicio de aseo",
+     "limpieza",
+     "aseo"
     ]
    }
   },
@@ -3702,6 +4071,36 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
+  "codigo": "552010-14-LE26",
+  "tipo": "Licitación",
+  "nombre": "SERVICIO DE ASEO MANTENCION Y SERVMENORES FUTALEU",
+  "descripcion": "Servicio de aseo, mantención y servicios menores  Complejo Fronterizo El Limite, comuna de Futaleufu.\r\nSERVICIO DE ASEO, MANTENCIÓN Y SERVICIOS MENORES COMPLEJO FRONTERIZO EL LÍMITE, PERIODO ENERO A DICIEMBRE DE 2027",
+  "productos": [
+   "Servicios de limpieza de edificios Servicio de aseo, mantención y servicios menores,   Complejo Fronterizo El Limite, comuna de Futaleufú"
+  ],
+  "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE PALENA",
+  "region": "Región de los Lagos",
+  "comuna": "Chaitén",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T17:01:15.013000-03:00",
+  "cierre": "2026-12-24T11:50:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=552010-14-LE26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 9,
+    "terminos": [
+     "servicio de aseo",
+     "limpieza",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "1011183-11-LE26",
   "tipo": "Licitación",
   "nombre": "17201 SERVICIOS DE ASEO OFICINA SAG Y OFICINA LOBESIA",
@@ -3726,6 +4125,37 @@
      "servicios de aseo",
      "limpieza",
      "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "1531341-7-CO26",
+  "tipo": "Licitación",
+  "nombre": "Sistema de Sonido – La Novicia Rebelde 2027",
+  "descripcion": "Contratar el servicio de arriendo, montaje, operación y desmontaje de un sistema integral de sonido para el musical “La Novicia Rebelde”, a realizarse en la Sala Principal del Teatro Municipal de Santiago entre el 13 y el 23 de enero de 2027. Incluye equipamiento, transporte, personal técnico, ensayos y funciones.",
+  "productos": [
+   "Producción de eventos"
+  ],
+  "organismo": "CORP CULTURAL DE LA ILUSTRE MUNICIPALIDAD DE SANTIAGO",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T23:46:59.440000-03:00",
+  "cierre": "2026-12-28T15:01:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1531341-7-CO26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 7,
+    "terminos": [
+     "produccion de eventos",
+     "eventos",
+     "sonido",
+     "montaje"
     ]
    }
   },
@@ -3888,6 +4318,67 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
+  "codigo": "2012-11-LE26",
+  "tipo": "Licitación",
+  "nombre": "SERVICIO DE ASEO DEPENDENCIA DELEGACION CHAITEN",
+  "descripcion": "SERVICIO DE ASEO Y SANITIZACIÓN DE DEPENDENCIAS Y VEHÍCULOS DE LA DELEGACIÓN PRESIDENCIAL PROVINCIAL DE PALENA, CHAITÉN - AÑO 2027",
+  "productos": [
+   "Servicios de limpieza de edificios SERVICIO DE ASEO Y SANITIZACIÓN DE DEPENDENCIAS Y VEHÍCULOS DE LA DELEGACIÓN PRESIDENCIAL PROVINCIAL DE PALENA, CHAITÉN - AÑO 2027"
+  ],
+  "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE PALENA",
+  "region": "Región de los Lagos",
+  "comuna": "Chaitén",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T15:19:08.180000-03:00",
+  "cierre": "2026-12-28T15:10:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2012-11-LE26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 12,
+    "terminos": [
+     "servicio de aseo",
+     "limpieza",
+     "sanitizacion",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "1047296-4-LE26",
+  "tipo": "Licitación",
+  "nombre": "SERVICIO DE ASEO DPP ITATA AÑO 2027",
+  "descripcion": "SERVICIO DE ASEO PARA DELEGACIÓN PRESIDENCIAL PROVINCIAL DE ITATA DE ACUERDO DE ACUERDO A BASES ADMINSITRATIVAS Y TÉCNCIAS ADJUNTAS PARA EL PERIODO DEL 01012027 AL 31122027",
+  "productos": [
+   "Servicios de limpieza de edificios SERVICIO DE ASEO DPP ITATA DESDE 01/01/2027 AL 31/12/2027 DE ACUERDO A BASES ADMINISTRATIVAS Y TECNICAS ADJUNTAS"
+  ],
+  "organismo": "Delegación Presidencial Provincial de Itata",
+  "region": "Región del Ñuble",
+  "comuna": "Quirihue",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T15:55:09.807000-03:00",
+  "cierre": "2026-12-28T15:30:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1047296-4-LE26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 9,
+    "terminos": [
+     "servicio de aseo",
+     "limpieza",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "2564-46-LE26",
   "tipo": "Licitación",
   "nombre": "Aseo y Mantención Estadio",
@@ -3976,6 +4467,37 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
+  "codigo": "1715-12-LE26",
+  "tipo": "Licitación",
+  "nombre": "ASEO ODL y ACC. JUSTICIA CAJ BIOBÍO",
+  "descripcion": "La Corporación de Asistencia Judicial de la Región del Biobío requiere de los servicios de aseo y mensajería en las dependencias pertenecientes a las Oficinas de Defensa Laboral en Concepción, Los Ángeles y Chillán y en la Oficina de Familia de Concepción, con la finalidad de mantener por un período de 12 meses las instalaciones en buenas condiciones para los funcionarios y usuarios de la CAJ.",
+  "productos": [
+   "Servicios de limpieza de edificios Servicio de aseo para oficinas ODL y Acceso a la Justicia"
+  ],
+  "organismo": "CORPORACION DE ASISTENCIA JUDICIAL DE LA REGION DEL BIO BIO",
+  "region": "Región del Biobío",
+  "comuna": "Concepción",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T15:24:53.913000-03:00",
+  "cierre": "2026-12-30T15:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1715-12-LE26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 11,
+    "terminos": [
+     "servicio de aseo",
+     "servicios de aseo",
+     "limpieza",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "4584-14-LP26",
   "tipo": "Licitación",
   "nombre": "suministro de abarrotes y utiles de aseo 2027",
@@ -4038,6 +4560,38 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
+  "codigo": "1462-35-LP26",
+  "tipo": "Licitación",
+  "nombre": "SERVICIO DE ASEO Y LIMPIEZA DE CONSULTORIO ADOSADO Y UNIDADES DE APOYO DEL HOSPITAL DE HUALAÑÉ",
+  "descripcion": "Esta licitación tiene por objeto la contratación de los servicios de aseo para Hospital Hualañé, considerando una cobertura acorde a las necesidades operativas y horarios de cada instalación. Lo anterior, con el propósito de asegurar condiciones adecuadas de higiene en las distintas unidades de la institución, garantizando así un entorno limpio, seguro y salubre tanto para el correcto desempeño de las labores de los funcionarios como para la atención de los usuarios en la red asistencial",
+  "productos": [
+   "Servicios de limpieza de edificios El Hospital de Hualañé requiere el servicio de aseo en todas las instalaciones del Hospital de Hualañé por el periodo de 24 meses.(Ingresar monto NETO mensual)"
+  ],
+  "organismo": "SERVICIO DE SALUD DEL MAULE HOSPITAL DE HUALANE",
+  "region": "Región del Maule",
+  "comuna": "Hualañé",
+  "monto": 164934000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T15:57:38.983000-03:00",
+  "cierre": "2027-01-12T18:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1462-35-LP26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 14,
+    "terminos": [
+     "servicio de aseo",
+     "servicios de aseo",
+     "limpieza",
+     "aseo",
+     "higiene"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "1057494-85-LR26",
   "tipo": "Licitación",
   "nombre": "SERVICIO DE ASEO GENERAL Y LIMPIEZA",
@@ -4060,6 +4614,35 @@
     "terminos": [
      "servicio de aseo",
      "limpieza",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "3935-144-LR26",
+  "tipo": "Licitación",
+  "nombre": "PROVISION DE MANO DE OBRA PARA SERVICIO DE ASEO MANTENIMIENTO DE AREAS VERDES Y OTROS SERVICIOS COMUNITARIOS EN LA COMUNA DE FREIRE",
+  "descripcion": "PROVISIÓN DE MANO DE OBRA PARA SERVICIO DE ASEO, MANTENCIÓN DE ÁREAS VERDES Y OTROS SERVICIOS COMUNITARIOS EN LA COMUNA DE FREIRE",
+  "productos": [
+   "Servicios de saneamiento de aseos PROVISION DE MANO DE OBRA PARA SERVICIO DE ASEO, MANTENIMIENTO DE AREAS VERDES Y OTROS SERVICIOS COMUNITARIOS EN LA COMUNA DE FREIRE, SEGUN BASES ADMINISTRATIVAS GENERALES Y ESPECIALES ADJUNTAS."
+  ],
+  "organismo": "I MUNICIPALIDAD DE FREIRE",
+  "region": "Región de la Araucanía",
+  "comuna": "Freire",
+  "monto": 3749999976.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T18:08:28.297000-03:00",
+  "cierre": "2027-01-15T13:20:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3935-144-LR26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "servicio de aseo",
      "aseo"
     ]
    }
