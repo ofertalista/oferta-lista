@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Portada de PDF, tamaño carta | Oferta Lista</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="colores.css">
+<style>
+@font-face { font-family: "Instrument Sans"; src: url("../fuentes/instrument-sans.woff2") format("woff2"); font-weight: 400 700; font-stretch: 75% 100%; }
+@page { size: letter; margin: 0; }
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; background: #C9CFC6; color: var(--grafito); font: 400 12pt/1.4 "Instrument Sans", system-ui, sans-serif; }
+h1, p, dl, dd { margin: 0; }
+.ayuda { max-width: 8.5in; margin: 0 auto; padding: 16px 0; }
+.hoja { position: relative; overflow: hidden; width: 8.5in; height: 11in; margin: 0 auto; padding: .75in; background: var(--marfil); }
+.hoja > h1, .hoja > .nombre, .hoja > .logo { position: relative; }
+.hoja .simbolo { position: absolute; left: 3.05in; top: 5.35in; width: 7.6in; height: 7.6in; fill: var(--verde-profundo); }
+.logo { display: block; width: 2.1in; }
+h1 { margin-top: 1.1in; max-width: 6.6in; font-size: 54pt; line-height: .96; letter-spacing: -.045em; font-weight: 600; color: var(--verde-profundo); }
+.nombre { margin-top: .25in; max-width: 5.6in; font-size: 17pt; line-height: 1.3; }
+dl { position: absolute; left: .75in; bottom: 1.45in; width: 2.35in; display: grid; gap: .15in; }
+dt { font-size: 9.5pt; color: var(--gris); }
+dd { font-weight: 600; color: var(--verde-profundo); }
+.fuente { position: absolute; left: .75in; bottom: .6in; width: 2.35in; font-size: 8pt; line-height: 1.35; color: var(--gris); }
+[contenteditable]:focus { outline: 2px solid var(--verde-medio); outline-offset: 4px; }
+@media print { .ayuda { display: none; } body { background: none; } }
+</style>
+</head>
+<body>
+<p class="ayuda">Haz clic en el título o en los textos entre corchetes para cambiarlos. Después imprime y elige «Guardar como PDF», tamaño carta y sin márgenes.</p>
+<main class="hoja">
+  <svg class="simbolo" viewBox="0 0 64 64" aria-hidden="true"><path d="M21 1.95A32 32 0 1 0 62.05 43H21zM31 .02A32 32 0 0 1 63.98 33H31z"/></svg>
+  <img class="logo" src="logo-principal.svg" alt="Oferta Lista">
+  <h1 contenteditable="plaintext-only">Paquete de licitación</h1>
+  <p class="nombre" contenteditable="plaintext-only">[Nombre de la licitación]</p>
+  <dl>
+    <div><dt>Preparado para</dt><dd contenteditable="plaintext-only">[Empresa]</dd></div>
+    <div><dt>Organismo</dt><dd contenteditable="plaintext-only">[Organismo]</dd></div>
+    <div><dt>Código</dt><dd contenteditable="plaintext-only">[Código]</dd></div>
+    <div><dt>Cierre</dt><dd contenteditable="plaintext-only">[Fecha y hora]</dd></div>
+  </dl>
+  <p class="fuente">Fuente de los datos: Dirección ChileCompra. Oferta Lista es un servicio independiente; no es parte de ChileCompra ni de Mercado Público.</p>
+</main>
+</body>
+</html>

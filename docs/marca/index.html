@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Guía de marca | Oferta Lista</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="colores.css">
+<link rel="stylesheet" href="../estilo.css">
+<style>
+main h1 { max-width: 12ch; padding-top: clamp(28px, 4.4vw, 64px); }
+main > section > h2 { border-top: 2px solid var(--verde-profundo); padding-top: var(--e4); }
+.texto { max-width: 64ch; margin-top: var(--e4); }
+.logos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--e5); margin-top: var(--e6); }
+.logos div { display: grid; place-items: center; height: 220px; padding: var(--e6); background: var(--blanco); }
+.logos img { max-width: 100%; max-height: 64px; }
+.logos .osc div { background: var(--verde-profundo); }
+figcaption { margin-top: var(--e2); font-size: var(--dato); }
+.margen { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e6) var(--e7); margin-top: var(--e6); }
+.margen .libre { padding: 32px; background: var(--blanco); box-shadow: inset 0 0 0 32px var(--verde-claro); }
+.margen img { display: block; }
+.colores { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: var(--e6); }
+.colores li { display: flex; flex-direction: column; min-height: 220px; padding: var(--e4); font-size: var(--dato); }
+.colores p { margin-top: auto; font-size: var(--etiqueta); line-height: 1.4; }
+table { width: 100%; max-width: 720px; margin-top: var(--e6); border-collapse: collapse; font-size: var(--dato); }
+td { padding: var(--e2) var(--e4) var(--e2) 0; border-bottom: 1px solid var(--linea); }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+.par { display: inline-block; padding: 6px 12px; font-weight: 600; white-space: nowrap; }
+.letra { display: grid; gap: var(--e5); margin-top: var(--e6); }
+.letra small { display: block; font-size: var(--etiqueta); color: var(--gris); }
+.relojes { display: flex; flex-wrap: wrap; gap: var(--e5) var(--e6); margin-top: var(--e5); }
+.relojes li { display: flex; align-items: center; gap: 10px; }
+.iconos { display: flex; flex-wrap: wrap; gap: var(--e5) var(--e6); margin-top: var(--e6); }
+.iconos li { display: grid; justify-items: center; gap: var(--e2); font-size: var(--etiqueta); }
+.iconos .icono { width: 32px; height: 32px; color: var(--verde-profundo); }
+.piezas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--e6) var(--e5); align-items: start; margin-top: var(--e6); }
+.piezas img { display: block; width: 100%; height: auto; }
+.piezas .linkedin-portada { grid-column: 1 / -1; }
+@media (max-width: 700px) { .logos, .piezas { grid-template-columns: 1fr; } .logos div { height: 160px; padding: var(--e5); } .colores { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>
+</head>
+<body>
+<header class="cabecera"><div class="contenedor"><a class="marca" href="../"><img src="logo-principal.svg" alt="Oferta Lista" width="170" height="26"></a><nav class="menu" aria-label="Principal"><a href="../">Volver al sitio</a></nav></div></header>
+<main class="contenedor">
+<h1>Guía de marca</h1>
+
+<section class="seccion"><h2>Logo</h2>
+<p class="texto">Un disco macizo, la O, con una L recortada. El recorte también se lee como las agujas de un reloj: el plazo que queda para cotizar. Siempre va en un solo color.</p>
+<div class="logos"><figure class="claro"><div><img src="logo-principal.svg" alt="Principal"></div><figcaption><a href="logo-principal.svg">Principal</a></figcaption></figure><figure class="osc"><div><img src="logo-fondo-oscuro.svg" alt="Para fondo oscuro"></div><figcaption><a href="logo-fondo-oscuro.svg">Para fondo oscuro</a></figcaption></figure><figure class="claro ancho"><div><img src="logo-horizontal.svg" alt="Horizontal, con descripción"></div><figcaption><a href="logo-horizontal.svg">Horizontal, con descripción</a></figcaption></figure><figure class="claro"><div><img src="logo-compacto.svg" alt="Compacto"></div><figcaption><a href="logo-compacto.svg">Compacto</a></figcaption></figure><figure class="claro"><div><img src="simbolo.svg" alt="Símbolo solo"></div><figcaption><a href="simbolo.svg">Símbolo solo</a></figcaption></figure><figure class="bl"><div><img src="logo-monocromo.svg" alt="Monocromo"></div><figcaption><a href="logo-monocromo.svg">Monocromo</a></figcaption></figure></div>
+<div class="margen"><div class="libre"><img src="logo-principal.svg" alt="Logo con su margen libre" width="419" height="64" style="max-width:100%;height:auto"></div>
+<div><p class="texto"><b>Margen libre:</b> medio símbolo por cada lado.</p><p class="texto"><b>Tamaño mínimo:</b> 16 px el símbolo, 96 px de ancho el logo. Más chico, usa solo el símbolo.</p></div>
+<div class="margen"><img src="simbolo.svg" alt="" width="64"><img src="simbolo.svg" alt="" width="32"><img src="simbolo.svg" alt="" width="16"></div></div>
+</section>
+
+<section class="seccion"><h2>Color</h2>
+<p class="texto">El verde claro marca una sola cosa: sobre fondo claro, la compra que conviene postular. Sobre verde profundo también va en el botón y en el texto secundario.</p>
+<ul class="colores"><li style="background:#102F28;color:#F5F6F0"><b>Verde profundo</b><span>#102F28</span><p>Titulares, botones, fondos oscuros y logo</p></li><li style="background:#245744;color:#F5F6F0"><b>Verde medio</b><span>#245744</span><p>Enlaces, estados al pasar el mouse y gráfica sobre verde profundo</p></li><li style="background:#B8DCC4;color:#102F28"><b>Verde claro</b><span>#B8DCC4</span><p>Marca la oportunidad (Postular). Sobre verde profundo, el botón y el texto secundario</p></li><li style="background:#F5F6F0;color:#102F28"><b>Marfil</b><span>#F5F6F0</span><p>Fondo del sitio y texto sobre verde</p></li><li style="background:#252D2A;color:#F5F6F0"><b>Grafito</b><span>#252D2A</span><p>Texto corrido</p></li><li style="background:#55615B;color:#F5F6F0"><b>Gris</b><span>#55615B</span><p>Texto secundario</p></li><li style="background:#D3D9CF;color:#102F28"><b>Línea</b><span>#D3D9CF</span><p>Separadores</p></li><li style="background:#FFFFFF;color:#102F28"><b>Blanco</b><span>#FFFFFF</span><p>Fondo de las listas</p></li></ul>
+<table><caption class="solo-lector">Contraste de los pares de texto</caption><tbody><tr><td><span class="par" style="background:#F5F6F0;color:#252D2A">Cierra hoy 17:00</span></td><td>Grafito sobre marfil</td><td class="num">13,0 : 1</td></tr><tr><td><span class="par" style="background:#F5F6F0;color:#102F28">Cierra hoy 17:00</span></td><td>Verde profundo sobre marfil</td><td class="num">13,2 : 1</td></tr><tr><td><span class="par" style="background:#F5F6F0;color:#245744">Cierra hoy 17:00</span></td><td>Verde medio sobre marfil</td><td class="num">7,7 : 1</td></tr><tr><td><span class="par" style="background:#F5F6F0;color:#55615B">Cierra hoy 17:00</span></td><td>Gris sobre marfil</td><td class="num">6,0 : 1</td></tr><tr><td><span class="par" style="background:#FFFFFF;color:#55615B">Cierra hoy 17:00</span></td><td>Gris sobre blanco</td><td class="num">6,5 : 1</td></tr><tr><td><span class="par" style="background:#102F28;color:#F5F6F0">Cierra hoy 17:00</span></td><td>Marfil sobre verde profundo</td><td class="num">13,2 : 1</td></tr><tr><td><span class="par" style="background:#102F28;color:#B8DCC4">Cierra hoy 17:00</span></td><td>Verde claro sobre verde profundo</td><td class="num">9,6 : 1</td></tr><tr><td><span class="par" style="background:#B8DCC4;color:#102F28">Cierra hoy 17:00</span></td><td>Verde profundo sobre verde claro</td><td class="num">9,6 : 1</td></tr><tr><td><span class="par" style="background:#245744;color:#F5F6F0">Cierra hoy 17:00</span></td><td>Marfil sobre verde medio</td><td class="num">7,7 : 1</td></tr></tbody></table>
+<p class="nota" style="margin-top:12px">La norma AA pide 4,5 : 1 para texto normal. Todos los pares del sitio la cumplen.</p>
+</section>
+
+<section class="seccion"><h2>Letra</h2>
+<p class="texto">Instrument Sans es la única familia. Su licencia OFL permite usarla gratis y alojarla en el sitio. La jerarquía sale del tamaño y del peso.</p>
+<div class="letra">
+<div><small>Titular de portada, peso 600, interlínea 0,96, espaciado −0,045</small><span style="font-size:var(--titular);font-weight:600;line-height:1;letter-spacing:-.045em;color:var(--verde-profundo)">Las oportunidades</span></div>
+<div><small>Título de sección, peso 600, espaciado −0,035</small><span style="font-size:var(--titulo);font-weight:600;line-height:1.1;letter-spacing:-.035em;color:var(--verde-profundo)">Oportunidades recientes</span></div>
+<div><small>Bajada, 20 px, peso 400</small><span class="entrada">Inteligencia comercial para empresas que quieren venderle al Estado.</span></div>
+<div><small>Texto, 17 px, peso 400</small>Cada mañana revisamos lo que se publica en Mercado Público y separamos lo de tu rubro.</div>
+<div><small>Datos, 15 px, peso 600, cifras tabulares</small><span style="font-weight:600;font-variant-numeric:tabular-nums">$14.990<br>$39.990</span></div>
+<div><small>Etiquetas, 13 px, peso 400 en gris</small><span class="nota" style="font-size:var(--etiqueta)">Quién compra</span></div>
+</div></section>
+
+<section class="seccion"><h2>Formas</h2>
+<p class="texto">Del logo salen dos reglas. Lo redondo se toca: botones, buscador y filtros. Lo recto se lee: listas, paneles y etiquetas.</p>
+<p class="texto">El reloj de plazo acompaña cada compra. Va lleno si queda un día o más y se vacía en las últimas 24 horas.</p>
+<ul class="relojes"><li><span class="reloj"></span>24 h o más</li><li><span class="reloj" style="--parte:75%"></span>18 h</li><li><span class="reloj" style="--parte:50%"></span>12 h</li><li><span class="reloj" style="--parte:25%"></span>6 h</li><li><span class="reloj" style="--parte:4%"></span>Menos de 1 h</li></ul>
+<p class="texto"><span class="lectura postular">Postular</span> <span class="lectura">Revisar</span> <span class="lectura no-postular">No postular</span></p>
+</section>
+
+<section class="seccion"><h2>Íconos</h2>
+<p class="texto">Trazo de 1,75 sobre una grilla de 24, esquinas rectas. Están todos en <a href="iconos.svg">iconos.svg</a>.</p>
+<ul class="iconos"><li><svg class="icono" aria-hidden="true"><use href="iconos.svg#buscar"/></svg>buscar</li><li><svg class="icono" aria-hidden="true"><use href="iconos.svg#abrir"/></svg>abrir</li><li><svg class="icono" aria-hidden="true"><use href="iconos.svg#externo"/></svg>externo</li><li><svg class="icono" aria-hidden="true"><use href="iconos.svg#copiar"/></svg>copiar</li><li><svg class="icono" aria-hidden="true"><use href="iconos.svg#listo"/></svg>listo</li><li><svg class="icono" aria-hidden="true"><use href="iconos.svg#rubro"/></svg>rubro</li><li><svg class="icono" aria-hidden="true"><use href="iconos.svg#plazo"/></svg>plazo</li><li><svg class="icono" aria-hidden="true"><use href="iconos.svg#lectura"/></svg>lectura</li><li><svg class="icono" aria-hidden="true"><use href="iconos.svg#escrito"/></svg>escrito</li></ul></section>
+
+<section class="seccion"><h2>Piezas</h2>
+<div class="piezas"><figure class="linkedin-portada"><img src="linkedin-portada.svg" alt="Portada de LinkedIn, 1128 × 191"><figcaption><b>Portada de LinkedIn, 1128 × 191</b> La esquina inferior izquierda queda libre para la foto de perfil. <a href="linkedin-portada.svg">SVG</a> <a href="linkedin-portada.png">PNG</a></figcaption></figure><figure class="compartir"><img src="compartir.svg" alt="Imagen para compartir, 1200 × 630"><figcaption><b>Imagen para compartir, 1200 × 630</b> Aparece al pegar el enlace del sitio. <a href="compartir.svg">SVG</a> <a href="compartir.png">PNG</a></figcaption></figure><figure class="post-cuadrado"><img src="post-cuadrado.svg" alt="Post cuadrado, 1080 × 1080"><figcaption><b>Post cuadrado, 1080 × 1080</b> Para Instagram y LinkedIn. <a href="post-cuadrado.svg">SVG</a> <a href="post-cuadrado.png">PNG</a></figcaption></figure><figure class="correo-encabezado"><img src="correo-encabezado.svg" alt="Encabezado de correo, 600 × 200"><figcaption><b>Encabezado de correo, 600 × 200</b> Hay una versión al doble de tamaño para pantallas finas. <a href="correo-encabezado.svg">SVG</a> <a href="correo-encabezado.png">PNG</a> <a href="correo-encabezado@2x.png">PNG doble</a></figcaption></figure></div>
+<p class="texto"><a href="portada-pdf.html">Portada de PDF, tamaño carta</a>. Se edita en el navegador haciendo clic en los textos y se guarda desde Imprimir.</p>
+</section>
+
+<section class="seccion"><h2>Archivos</h2>
+<p class="texto">Colores para el sitio: <a href="colores.css">colores.css</a>. Los mismos datos, con letras y tamaños: <a href="marca.json">marca.json</a>. Foto de perfil: <a href="avatar.png">avatar.png</a>. Firma de correo: <a href="firma.png">firma.png</a>. Íconos del navegador: <a href="favicon.svg">favicon.svg</a>, <a href="favicon-32.png">32 px</a> y <a href="favicon-180.png">180 px</a>. Los otros conceptos que se evaluaron: <a href="conceptos.html">conceptos.html</a>.</p>
+</section>
+</main>
+<footer class="pie"><div class="contenedor"><a class="marca" href="../"><img src="logo-fondo-oscuro.svg" alt="Oferta Lista" width="170" height="26"></a><div class="pie-texto"><p>Oferta Lista es un servicio independiente. No es parte de ChileCompra ni de Mercado Público.</p></div></div></footer>
+</body>
+</html>

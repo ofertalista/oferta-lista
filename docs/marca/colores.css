@@ -1,0 +1,11 @@
+/* Oferta Lista: variables de marca. Ver la guía en marca/index.html y los mismos datos en marca.json */
+:root {
+  --verde-profundo: #102F28; /* titulares, botones, fondos oscuros */
+  --verde-medio: #245744;    /* enlaces y estados al pasar el mouse */
+  --verde-claro: #B8DCC4;    /* la oportunidad (Postular); sobre verde profundo, el botón y el texto secundario */
+  --marfil: #F5F6F0;         /* fondo del sitio */
+  --grafito: #252D2A;        /* texto corrido */
+  --gris: #55615B;           /* texto secundario */
+  --linea: #D3D9CF;          /* separadores */
+  --blanco: #FFFFFF;         /* fondo de las listas */
+}

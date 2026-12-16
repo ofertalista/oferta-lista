@@ -4,150 +4,211 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Oferta Lista: compras del Estado para pymes de eventos y de aseo</title>
-<meta name="description" content="Cada mañana revisamos Mercado Público y te mandamos las Compras Ágiles y licitaciones de tu rubro, con el monto, el plazo y la cotización en borrador.">
-<meta name="theme-color" content="#143a31">
+<meta name="description" content="Cada mañana revisamos Mercado Público y te mostramos las Compras Ágiles y licitaciones de tu rubro, con el monto y el plazo. El resumen semanal es gratis.">
+<meta name="theme-color" content="#102F28">
 <link rel="canonical" href="https://dmotles95-png.github.io/oferta-lista/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Oferta Lista: compras del Estado para tu rubro, cada mañana">
+<meta property="og:site_name" content="Oferta Lista">
+<meta property="og:locale" content="es_CL">
+<meta property="og:title" content="Oferta Lista: las oportunidades públicas, antes que nadie">
 <meta property="og:description" content="Compras Ágiles y licitaciones de producción de eventos y de aseo, filtradas desde Mercado Público. El resumen semanal es gratis.">
 <meta property="og:url" content="https://dmotles95-png.github.io/oferta-lista/">
 <meta property="og:image" content="https://dmotles95-png.github.io/oferta-lista/marca/compartir.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Oferta Lista: las compras del Estado de tu rubro, cada mañana.">
+<meta property="og:image:alt" content="Oferta Lista: las oportunidades públicas, antes que nadie.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="marca/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fuentes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="marca/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="marca/favicon-180.png">
+<link rel="preload" href="fuentes/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="marca/colores.css">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
 <header class="cabecera">
   <div class="contenedor">
-    <a class="marca" href="./"><svg class="simbolo" aria-hidden="true" viewBox="0 0 82 69" width="31" height="26"><rect width="66" height="17" rx="3.2" fill="#143a31"/><rect x="16" y="26" width="66" height="17" rx="3.2" fill="#5a2d8c"/><rect y="52" width="44" height="17" rx="3.2" fill="#143a31"/><circle cx="6.5" cy="34.5" r="5.2" fill="none" stroke="#143a31" stroke-width="2.6"/></svg>Oferta Lista</a>
+    <a class="marca" href="./"><img src="marca/logo-principal.svg" alt="Oferta Lista" width="170" height="26"></a>
     <nav class="menu" aria-label="Principal">
-      <a href="oportunidades/">Oportunidades de hoy</a>
+      <a href="oportunidades/">Oportunidades</a>
+      <a href="#como">Cómo funciona</a>
       <a href="#precios">Precios</a>
       <a href="#preguntas">Preguntas</a>
-      <a class="boton chico" href="https://docs.google.com/forms/d/e/1FAIpQLScutPZaN6u9BPjESEaiCnEQ6wfg-EMu_vJ6bNJPMdN9sow_LQ/viewform">Pedir el resumen gratis</a>
     </nav>
+    <a class="boton chico" href="https://docs.google.com/forms/d/e/1FAIpQLScutPZaN6u9BPjESEaiCnEQ6wfg-EMu_vJ6bNJPMdN9sow_LQ/viewform">Recibe el resumen gratis</a>
   </div>
 </header>
 
-<main>
+<main id="contenido">
   <section class="portada contenedor" aria-labelledby="titular">
-    <h1 id="titular">
-      <span class="con-datos" hidden>Ahora mismo hay <span class="cuenta" data-cuenta></span>compras del Estado abiertas para <span data-publico>productoras de eventos</span>.</span>
-      <span class="sin-datos">El Estado abre compras para productoras de eventos y empresas de aseo todos los días.</span>
-    </h1>
-    <p class="entrada">Cada mañana revisamos lo que se publica en Mercado Público y te mandamos lo de tu rubro: qué piden, quién compra, el monto y cuánto queda para cotizar. Si una te interesa, te dejamos la cotización en borrador.</p>
-    <div class="acciones">
-      <a class="boton" href="https://docs.google.com/forms/d/e/1FAIpQLScutPZaN6u9BPjESEaiCnEQ6wfg-EMu_vJ6bNJPMdN9sow_LQ/viewform">Pedir el resumen gratis</a>
-      <a href="oportunidades/" data-enlace-rubro>Ver la lista completa</a>
-    </div>
-
-    <div class="selector con-datos" role="group" aria-label="Elige un rubro" hidden>
-      <button type="button" data-rubro="produccion-eventos" aria-pressed="true">Producción de eventos</button>
-      <button type="button" data-rubro="aseo" aria-pressed="false">Aseo y limpieza</button>
-    </div>
-    <div id="lista-hoy" class="listado" hidden>
-      <div class="hoja">
-        <table class="lista">
-          <caption></caption>
-          <thead>
-            <tr>
-              <th scope="col">Cierra</th>
-              <th scope="col">Qué piden</th>
-              <th scope="col">Quién compra</th>
-              <th scope="col" class="num">Monto disponible</th>
-              <th scope="col">Nuestra lectura</th>
-            </tr>
-          </thead>
-          <tbody></tbody>
-        </table>
+    <h1 id="titular">Las oportunidades públicas, antes que nadie.</h1>
+    <div class="portada-cabeza">
+      <div>
+        <p class="entrada">Inteligencia comercial para empresas que quieren venderle al Estado.</p>
+        <p class="nota">Cada mañana revisamos Mercado Público y te mostramos las compras de tu rubro.</p>
+      </div>
+      <div class="acciones">
+        <a class="boton" href="https://docs.google.com/forms/d/e/1FAIpQLScutPZaN6u9BPjESEaiCnEQ6wfg-EMu_vJ6bNJPMdN9sow_LQ/viewform">Recibe el resumen gratis</a>
       </div>
     </div>
-    <div class="pie-lista con-datos" hidden>
-      <span id="actualizado"></span>
-      <span>Datos de Mercado Público. Fuente: Dirección ChileCompra.</span>
+
+    <div class="lista-barra">
+      <div class="selector con-datos" role="group" aria-label="Elige un rubro" hidden>
+        <button type="button" data-rubro="produccion-eventos" aria-pressed="true">Producción de eventos <span data-cuenta></span></button>
+        <button type="button" data-rubro="aseo" aria-pressed="false">Aseo y limpieza <span data-cuenta></span></button>
+      </div>
+      <p class="nota con-datos" hidden>Las próximas en cerrar con tiempo para cotizar. <span id="actualizado"></span></p>
+    </div>
+    <div id="lista-hoy" class="panel" aria-busy="true">
+      <div class="lista-cabezal" aria-hidden="true"><span>Cierra</span><span>Qué piden</span><span>Quién compra</span><span>Monto</span><span>Nuestra lectura</span></div>
+      <ul class="lista" aria-label="Próximas compras en cerrar"></ul>
+      <div class="estado sin-datos"><p>Cargando las compras abiertas de hoy…</p></div>
+    </div>
+    <div class="pie-lista">
+      <p>Fuente: Dirección ChileCompra. <span class="con-datos" hidden>El círculo se vacía durante las últimas 24 horas.</span></p>
+      <p class="con-datos" hidden><a href="oportunidades/" data-enlace-rubro>Ver la lista del rubro</a></p>
     </div>
     <p class="solo-lector" id="aviso-rubro" aria-live="polite"></p>
-    <noscript><p class="nota" style="margin-top:24px">Las compras abiertas de hoy están en <a href="oportunidades/">Oportunidades de hoy</a>.</p></noscript>
+    <noscript><p class="entrada">Las compras abiertas de hoy están en <a href="oportunidades/">Oportunidades por rubro</a>.</p></noscript>
+  </section>
+
+  <section class="seccion propuesta contenedor" id="servicio" aria-labelledby="t-servicio">
+    <div class="rejilla">
+      <div class="seccion-cabeza"><h2 id="t-servicio">Nosotros buscamos. Tú cotizas.</h2></div>
+      <div>
+        <p class="grande">Cada mañana revisamos lo que se publica en Mercado Público y separamos lo de tu rubro: qué piden, quién compra, el monto y cuánto queda para cotizar. Si una te interesa, te dejamos la cotización en borrador.</p>
+        <p class="nota">En 2025 se compraron US$1.166 millones por Compra Ágil, y el 82,9% lo ganaron empresas de menor tamaño. <a href="https://www.chilecompra.gob.cl/2026/07/chilecompra-destaca-avances-en-integridad-y-nuevas-oportunidades-para-las-empresas-de-menor-tamano-en-expo-compras-publicas/">Fuente: ChileCompra</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="resumen oscuro" id="contacto" aria-labelledby="t-contacto">
+    <svg class="gran-simbolo" viewBox="0 0 64 64" aria-hidden="true"><path d="M21 1.95A32 32 0 1 0 62.05 43H21zM31 .02A32 32 0 0 1 63.98 33H31z"/></svg>
+    <div class="contenedor">
+      <h2 id="t-contacto">Recibe el resumen gratis</h2>
+      <p class="entrada">Déjanos el nombre de tu empresa, tu rubro y el correo donde quieres recibirlo. Toma un minuto y el primer resumen te llega el próximo lunes.</p>
+      <a class="boton" href="https://docs.google.com/forms/d/e/1FAIpQLScutPZaN6u9BPjESEaiCnEQ6wfg-EMu_vJ6bNJPMdN9sow_LQ/viewform">Recibe el resumen gratis</a>
+      <p class="nota">Sin llamadas ni reuniones. Para dejar de recibirlo, responde «no» a cualquiera de nuestros correos.</p>
+    </div>
+  </section>
+
+  <section class="seccion contenedor" id="recientes" aria-labelledby="t-recientes">
+    <div class="seccion-cabeza">
+      <h2 id="t-recientes">Oportunidades recientes</h2>
+      <p class="entrada">Las últimas publicadas que siguen abiertas. Abre una para ver el detalle.</p>
+    </div>
+    <form class="filtros con-rubro" data-filtros hidden role="search" aria-label="Filtrar compras">
+      <label class="campo busca"><span>Buscar</span><svg class="icono" aria-hidden="true"><use href="marca/iconos.svg#buscar"/></svg><input type="search" name="texto" placeholder="Nombre, organismo o código" autocomplete="off"></label>
+      <label class="campo"><span>Rubro</span><select name="rubro"><option value="">Todos</option></select></label>
+      <label class="campo"><span>Tipo</span><select name="tipo"><option value="">Todos</option><option value="Compra Ágil">Compra Ágil</option><option value="Licitación">Licitación</option></select></label>
+      <label class="campo"><span>Región</span><select name="region"><option value="">Todas</option></select></label>
+      <label class="campo"><span>Cierra en</span><select name="plazo"><option value="">Cualquier plazo</option><option value="0">Hoy</option><option value="3">3 días</option><option value="7">7 días</option></select></label>
+      <label class="campo"><span>Nuestra lectura</span><select name="lectura"><option value="">Todas</option><option value="Postular">Postular</option><option value="Revisar">Revisar</option></select></label>
+    </form>
+    <div class="panel">
+      <div class="lista-cabezal" aria-hidden="true"><span>Cierra</span><span>Qué piden</span><span>Quién compra</span><span>Monto</span><span>Nuestra lectura</span></div>
+      <ul class="lista" id="lista-recientes" data-limite="10" aria-label="Oportunidades recientes"></ul>
+    </div>
+    <div class="pie-lista">
+      <p>Fuente: Dirección ChileCompra. La lectura es automática: revisa siempre el detalle en Mercado Público antes de ofertar. <span id="tope"></span></p>
+    </div>
+    <noscript><p class="entrada">Para verlas sin JavaScript, entra a <a href="oportunidades/">Oportunidades por rubro</a>.</p></noscript>
   </section>
 
   <section class="seccion contenedor" id="como" aria-labelledby="t-como">
-    <div class="dos-columnas">
-      <div>
+    <div class="rejilla">
+      <div class="seccion-cabeza">
         <h2 id="t-como">Tú sigues siendo quien postula</h2>
         <p class="entrada">Nosotros hacemos la parte lenta: buscar, leer las bases y dejar el borrador listo.</p>
-        <p class="nota">En 2025 se compraron US$1.166 millones por Compra Ágil, y el 82,9% lo ganaron empresas de menor tamaño. <a href="https://www.chilecompra.gob.cl/2026/07/chilecompra-destaca-avances-en-integridad-y-nuevas-oportunidades-para-las-empresas-de-menor-tamano-en-expo-compras-publicas/">Fuente: ChileCompra</a>.</p>
       </div>
-      <ol class="pasos">
-        <li><div><h3>Nos cuentas qué vendes</h3><p>Tu rubro, las regiones donde trabajas y el nombre de tu empresa. Es un formulario de un minuto.</p></div></li>
-        <li><div><h3>Cada mañana recibes lo que calza</h3><p>Las compras nuevas de tu rubro con el monto, el plazo y nuestra lectura: postular, revisar o dejar pasar.</p></div></li>
-        <li><div><h3>Te mandamos el borrador</h3><p>Si una te interesa, recibes la cotización o el paquete de licitación listo. Lo revisas y lo envías desde tu cuenta de Mercado Público.</p></div></li>
-      </ol>
+      <div>
+        <ol class="pasos">
+          <li><div><h3>Nos cuentas qué vendes</h3><p>Tu rubro, las regiones donde trabajas y el nombre de tu empresa. Es un formulario de un minuto.</p></div></li>
+          <li><div><h3>Cada mañana recibes lo que calza</h3><p>Las compras nuevas de tu rubro con el monto, el plazo y nuestra lectura: postular, revisar o dejar pasar.</p></div></li>
+          <li><div><h3>Te mandamos el borrador</h3><p>Si una te interesa, recibes la cotización o el paquete de licitación listo. Lo revisas y lo envías desde tu cuenta de Mercado Público.</p></div></li>
+        </ol>
+        <div class="no-hacemos">
+          <h3>Lo que no hacemos</h3>
+          <p>No enviamos ofertas en tu nombre, no prometemos adjudicaciones y no te pedimos reuniones. Todo es por correo y por escrito.</p>
+        </div>
+      </div>
     </div>
-    <div class="no-hacemos">
-      <p><strong>Lo que no hacemos:</strong> no enviamos ofertas en tu nombre, no prometemos adjudicaciones y no te pedimos reuniones. Todo es por correo y por escrito.</p>
+  </section>
+
+  <section class="seccion contenedor" id="beneficios" aria-labelledby="t-beneficios">
+    <div class="rejilla">
+      <div class="seccion-cabeza"><h2 id="t-beneficios">Menos tiempo buscando, más tiempo cotizando</h2></div>
+      <ul class="beneficios">
+        <li><svg class="icono" aria-hidden="true"><use href="marca/iconos.svg#rubro"/></svg><h3>Solo lo de tu rubro</h3><p>Dejamos fuera lo que no calza con lo que vendes, para que no tengas que leer la lista completa.</p></li>
+        <li><svg class="icono" aria-hidden="true"><use href="marca/iconos.svg#plazo"/></svg><h3>El plazo siempre a la vista</h3><p>Cada compra muestra cuándo cierra y cuánto queda. Las que ya cerraron salen de la lista.</p></li>
+        <li><svg class="icono" aria-hidden="true"><use href="marca/iconos.svg#lectura"/></svg><h3>Una lectura para partir</h3><p>Te decimos si conviene postular o revisar primero, y por qué. La decisión es tuya.</p></li>
+        <li><svg class="icono" aria-hidden="true"><use href="marca/iconos.svg#escrito"/></svg><h3>Todo por escrito</h3><p>Funciona por correo y documentos, a la hora que te acomode. Sin llamadas ni reuniones.</p></li>
+      </ul>
     </div>
   </section>
 
   <section class="seccion contenedor" id="precios" aria-labelledby="t-precios">
-    <h2 id="t-precios">Precios</h2>
-    <p class="entrada" style="margin-top:12px">En pesos, con IVA incluido y sin permanencia: cancelas cuando quieras.</p>
-    <table class="precios">
-      <caption class="solo-lector">Planes y precios de Oferta Lista</caption>
-      <thead>
-        <tr><th scope="col">Plan</th><th scope="col">Qué recibes</th><th scope="col" class="num">Precio</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Resumen gratis</td><td>Un correo los lunes con las compras abiertas de tu rubro.</td><td class="num"><b>$0</b></td></tr>
-        <tr><td>Básico</td><td>Avisos cada mañana por rubro y región, con la recomendación de postular o no.</td><td class="num"><b>$14.990</b><small>al mes</small></td></tr>
-        <tr><td>Pro</td><td>Todo lo del Básico, más borradores de cotización para Compra Ágil y 2 paquetes de licitación al mes.</td><td class="num"><b>$39.990</b><small>al mes</small></td></tr>
-        <tr><td>Paquete de licitación</td><td>Requisitos, plazos, documentos que faltan, riesgos de las bases y borrador de la oferta técnica.</td><td class="num"><b>$49.990</b><small>por licitación</small></td></tr>
-      </tbody>
-    </table>
-    <div class="precios-pie">
-      <p><strong>Lanzamiento:</strong> los primeros 10 clientes pagan $9.990 el primer mes, en cualquier plan.</p>
-      <p class="nota">Cuando decidas contratar, te enviamos por correo los datos de pago y el documento tributario que corresponda.</p>
+    <div class="rejilla">
+      <div class="seccion-cabeza">
+        <h2 id="t-precios">Precios</h2>
+        <p class="entrada">En pesos, con IVA incluido y sin permanencia: cancelas cuando quieras.</p>
+      </div>
+      <div>
+        <table class="precios">
+          <caption class="solo-lector">Planes y precios de Oferta Lista</caption>
+          <thead><tr><th scope="col">Plan</th><th scope="col">Qué recibes</th><th scope="col" class="num">Precio</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Resumen gratis</th><td>Un correo los lunes con las compras abiertas de tu rubro.</td><td class="num"><b>$0</b></td></tr>
+            <tr><th scope="row">Básico</th><td>Avisos cada mañana por rubro y región, con la recomendación de postular o no.</td><td class="num"><b>$14.990</b><small>al mes</small></td></tr>
+            <tr><th scope="row">Pro</th><td>Todo lo del Básico, más borradores de cotización para Compra Ágil y 2 paquetes de licitación al mes.</td><td class="num"><b>$39.990</b><small>al mes</small></td></tr>
+            <tr><th scope="row">Paquete de licitación</th><td>Requisitos, plazos, documentos que faltan, riesgos de las bases y borrador de la oferta técnica.</td><td class="num"><b>$49.990</b><small>por licitación</small></td></tr>
+          </tbody>
+        </table>
+        <div class="precios-pie">
+          <p><strong>Lanzamiento:</strong> los primeros 10 clientes pagan $9.990 el primer mes, en cualquier plan.</p>
+          <p class="nota">Cuando decidas contratar, te enviamos por correo los datos de pago y el documento tributario que corresponda.</p>
+        </div>
+        <div class="acciones"><a class="boton" href="https://docs.google.com/forms/d/e/1FAIpQLScutPZaN6u9BPjESEaiCnEQ6wfg-EMu_vJ6bNJPMdN9sow_LQ/viewform">Recibe el resumen gratis</a></div>
+      </div>
     </div>
   </section>
 
   <section class="seccion contenedor" id="preguntas" aria-labelledby="t-preguntas">
-    <div class="dos-columnas">
-      <div>
+    <div class="rejilla">
+      <div class="seccion-cabeza">
         <h2 id="t-preguntas">Preguntas frecuentes</h2>
-        <p class="entrada">Si tu pregunta no está aquí, déjala en el formulario y te respondemos por correo.</p>
+        <p class="entrada">Si tu pregunta no está aquí, déjala en el <a href="https://docs.google.com/forms/d/e/1FAIpQLScutPZaN6u9BPjESEaiCnEQ6wfg-EMu_vJ6bNJPMdN9sow_LQ/viewform">formulario</a> y te respondemos por correo.</p>
       </div>
       <div class="preguntas">
-        <details><summary>¿Ustedes envían la oferta por mí?</summary><p>No. Tú la revisas y la envías desde tu cuenta de Mercado Público. Así la oferta sigue siendo tuya y tú decides el precio final.</p></details>
-        <details><summary>¿Necesito estar inscrito en Mercado Público?</summary><p>Sí. Para ofertar tienes que estar inscrito y hábil en el Registro de Proveedores. Si todavía no lo estás, te mandamos los pasos por escrito.</p></details>
-        <details><summary>¿Tengo que tener reuniones o llamadas?</summary><p>No. Todo funciona por correo y documentos. Si algo no queda claro, lo resolvemos por escrito.</p></details>
-        <details><summary>¿Garantizan que voy a ganar?</summary><p>No. Nadie puede garantizar una adjudicación. Lo que hacemos es que postules a más compras, a tiempo y con ofertas mejor armadas.</p></details>
-        <details><summary>¿Y si vendo otra cosa?</summary><p>Inscríbete igual y marca «Otro» en el formulario. Partimos con producción de eventos y aseo, y sumamos rubros según lo que nos piden.</p></details>
-        <details><summary>¿Cómo pago?</summary><p>Cuando contratas, te enviamos por correo los datos de pago y el documento tributario que corresponda.</p></details>
-        <details><summary>¿Puedo cancelar?</summary><p>Sí, cuando quieras y sin multa. No hay permanencia mínima.</p></details>
-        <details><summary>¿Qué hacen con los datos de mi empresa?</summary><p>Usamos solo lo necesario para el servicio, no los vendemos y los borramos si nos lo pides.</p></details>
-        <details><summary>¿Son parte de ChileCompra?</summary><p>No. Oferta Lista es un servicio independiente que trabaja con los datos públicos de Mercado Público.</p></details>
+        <details><summary>¿Ustedes envían la oferta por mí?<svg class="icono" aria-hidden="true"><use href="marca/iconos.svg#abrir"/></svg></summary><p>No. Tú la revisas y la envías desde tu cuenta de Mercado Público. Así la oferta sigue siendo tuya y tú decides el precio final.</p></details>
+        <details><summary>¿Necesito estar inscrito en Mercado Público?<svg class="icono" aria-hidden="true"><use href="marca/iconos.svg#abrir"/></svg></summary><p>Sí. Para ofertar tienes que estar inscrito y hábil en el Registro de Proveedores. Si todavía no lo estás, te mandamos los pasos por escrito.</p></details>
+        <details><summary>¿Tengo que tener reuniones o llamadas?<svg class="icono" aria-hidden="true"><use href="marca/iconos.svg#abrir"/></svg></summary><p>No. Todo funciona por correo y documentos. Si algo no queda claro, lo resolvemos por escrito.</p></details>
+        <details><summary>¿Garantizan que voy a ganar?<svg class="icono" aria-hidden="true"><use href="marca/iconos.svg#abrir"/></svg></summary><p>No. Nadie puede garantizar una adjudicación. Lo que hacemos es que postules a más compras, a tiempo y con ofertas mejor armadas.</p></details>
+        <details><summary>¿Y si vendo otra cosa?<svg class="icono" aria-hidden="true"><use href="marca/iconos.svg#abrir"/></svg></summary><p>Inscríbete igual y marca «Otro» en el formulario. Partimos con producción de eventos y aseo, y sumamos rubros según lo que nos piden.</p></details>
+        <details><summary>¿Cómo pago?<svg class="icono" aria-hidden="true"><use href="marca/iconos.svg#abrir"/></svg></summary><p>Cuando contratas, te enviamos por correo los datos de pago y el documento tributario que corresponda.</p></details>
+        <details><summary>¿Puedo cancelar?<svg class="icono" aria-hidden="true"><use href="marca/iconos.svg#abrir"/></svg></summary><p>Sí, cuando quieras y sin multa. No hay permanencia mínima.</p></details>
+        <details><summary>¿Qué hacen con los datos de mi empresa?<svg class="icono" aria-hidden="true"><use href="marca/iconos.svg#abrir"/></svg></summary><p>Usamos solo lo necesario para el servicio, no los vendemos y los borramos si nos lo pides.</p></details>
+        <details><summary>¿Son parte de ChileCompra?<svg class="icono" aria-hidden="true"><use href="marca/iconos.svg#abrir"/></svg></summary><p>No. Oferta Lista es un servicio independiente que trabaja con los datos públicos de Mercado Público.</p></details>
       </div>
-    </div>
-  </section>
-
-  <section class="contacto" id="contacto" aria-labelledby="t-contacto">
-    <div class="contenedor">
-      <h2 id="t-contacto">Pide el resumen gratis</h2>
-      <p>Déjanos el nombre de tu empresa, tu rubro y el correo donde quieres recibirlo. Toma un minuto y el primer resumen te llega el próximo lunes.</p>
-      <div class="acciones">
-        <a class="boton" href="https://docs.google.com/forms/d/e/1FAIpQLScutPZaN6u9BPjESEaiCnEQ6wfg-EMu_vJ6bNJPMdN9sow_LQ/viewform">Pedir el resumen gratis</a>
-      </div>
-      <p class="aviso">Sin llamadas ni reuniones. Para dejar de recibirlo, responde «no» a cualquiera de nuestros correos.</p>
     </div>
   </section>
 </main>
 
-<footer class="pie contenedor">
-  <p>Oferta Lista es un servicio independiente. No es parte de ChileCompra ni de Mercado Público.</p>
-  <p>Los datos de las compras vienen de la API pública de Mercado Público. Fuente: Dirección ChileCompra.</p>
+<footer class="pie">
+  <div class="contenedor">
+    <a class="marca" href="./"><img src="marca/logo-fondo-oscuro.svg" alt="Oferta Lista" width="170" height="26"></a>
+    <div class="pie-texto">
+      <nav class="pie-enlaces" aria-label="Pie de página">
+        <a href="oportunidades/produccion-eventos.html">Producción de eventos</a>
+        <a href="oportunidades/aseo.html">Aseo y limpieza</a>
+        <a href="#precios">Precios</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScutPZaN6u9BPjESEaiCnEQ6wfg-EMu_vJ6bNJPMdN9sow_LQ/viewform">Recibe el resumen gratis</a>
+      </nav>
+      <p>Oferta Lista es un servicio independiente. No es parte de ChileCompra ni de Mercado Público.</p>
+      <p>Los datos de las compras vienen de la API pública de Mercado Público. Fuente: Dirección ChileCompra.</p>
+    </div>
+  </div>
 </footer>
 
 <script src="lista.js" defer></script>
