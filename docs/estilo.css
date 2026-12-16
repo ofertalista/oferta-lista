@@ -41,7 +41,8 @@ a:hover { text-decoration-thickness: 2px; }
 /* Encabezado */
 .cabecera { border-bottom: 1px solid var(--perforacion); }
 .cabecera .contenedor { display: flex; align-items: center; gap: 12px 28px; min-height: 68px; flex-wrap: wrap; padding-block: 10px; }
-.marca { font-weight: 800; font-stretch: 125%; font-size: 1.2rem; letter-spacing: -.01em; text-decoration: none; }
+.marca { display: inline-flex; align-items: center; gap: .55em; font-weight: 720; font-stretch: 112%; font-size: 1.25rem; letter-spacing: -.012em; text-decoration: none; }
+.marca .simbolo { width: 1.3em; height: auto; flex-shrink: 0; }
 .menu { display: flex; align-items: center; gap: 8px 24px; margin-left: auto; flex-wrap: wrap; font-size: .97rem; }
 .menu a { text-decoration: none; color: var(--grafito); font-weight: 550; }
 .menu a:hover, .menu a[aria-current] { color: var(--tinta); text-decoration: underline; }
