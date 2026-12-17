@@ -85,12 +85,14 @@
     const rec = op.recomendacion || "Revisar";
     const cierre = fechaCorta(op.cierre) || "No informado";
     const datos = [
-      ["Por qué", op.motivo], ["Estado", "Abierta"], ["Cierre", cierre], ["Publicada", fechaCorta(op.publicada)],
+      ["Por qué", op.motivo], ["Estado", "Abierta"],
+      ["Llamado", op.llamado === "segundo_llamado" ? "Segundo llamado: revisa el cierre en la ficha de Mercado Público" : ""],
+      ["Cierre", cierre], ["Publicada", fechaCorta(op.publicada)],
       ["Monto", textoMonto(op)], ["Tipo", op.tipo], ["Rubro", rubro.nombre], ["Comuna", op.comuna], ["Código", op.codigo]
     ].filter((x) => x[1]).map(([t, v]) => el("div", { "data-codigo": t === "Código" }, el("dt", null, t), el("dd", null, v)));
     const ficha = op.url
       ? el("a", { class: "oscuro-boton ficha", href: op.url, rel: "noopener" }, "Ver la ficha en Mercado Público", icono("externo"))
-      : el("p", { class: "ficha" }, "Las Compras Ágiles no traen enlace en los datos públicos: copia el código y búscalo en Mercado Público.");
+      : el("p", { class: "ficha" }, "Esta compra no trae enlace en los datos públicos: copia el código y búscalo en Mercado Público.");
     return el("li", {
       class: "op", "data-tipo": op.tipo || "", "data-region": op.region || "", "data-lectura": rec,
       "data-rubro": rubro.id, "data-cierre": op.cierre, "data-codigo-op": op.codigo

@@ -13,6 +13,7 @@ import argparse
 import json
 import os
 import sys
+import urllib.parse
 from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -91,6 +92,15 @@ def publicar(raiz, rubros, abiertas, ahora, cfg, revisadas=None):
     return por_rubro
 
 
+def con_enlace(ops, cfg):
+    """Pone el enlace a la ficha a las Compras Ágiles que no lo traen (las de corridas anteriores)."""
+    plantilla = cfg.get("url_compra_agil", "")
+    for op in ops:
+        if plantilla and op.get("tipo") == "Compra Ágil" and op.get("codigo") and not op.get("url"):
+            op["url"] = plantilla.format(codigo=urllib.parse.quote(op["codigo"]))
+    return ops
+
+
 def solo_paginas(raiz, cfg, ahora=None):
     """Rehace las páginas con lo último guardado en data/. La fecha que muestran es la de esos datos."""
     estado = cargar_json(raiz / "data" / "estado.json", {})
@@ -98,7 +108,7 @@ def solo_paginas(raiz, cfg, ahora=None):
     if not ahora:
         return None
     rubros = [Rubro(k, v) for k, v in cfg["rubros"].items()]
-    return publicar(raiz, rubros, cargar_json(raiz / "data" / "oportunidades.json", []), ahora, cfg,
+    return publicar(raiz, rubros, con_enlace(cargar_json(raiz / "data" / "oportunidades.json", []), cfg), ahora, cfg,
                     estado.get("nuevas_revisadas"))
 
 
@@ -130,6 +140,7 @@ def procesar(raiz, fuente, ahora, cfg):
         if op.get("codigo"):
             todas[op["codigo"]] = op
 
+    con_enlace(todas.values(), cfg)
     abiertas = []
     for op in todas.values():
         cierre = leer_fecha(op.get("cierre"))
