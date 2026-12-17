@@ -303,7 +303,8 @@ class TestRediseno(unittest.TestCase):
     def test_portada_con_fotos_y_letras_que_existen(self):
         portada = (RAIZ / "docs" / "index.html").read_text("utf-8")
         estilo = (RAIZ / "docs" / "estilo.css").read_text("utf-8")
-        for ruta in re.findall(r'src="(fotos/[^"]+)"', portada) + re.findall(r'url\("(fuentes/[^"]+)"\)', estilo):
+        srcset = [r for grupo in re.findall(r'srcset="([^"]+)"', portada) for r in re.findall(r"(fotos/\S+)", grupo)]
+        for ruta in re.findall(r'src="(fotos/[^"]+)"', portada) + srcset + re.findall(r'url\("(fuentes/[^"]+)"\)', estilo):
             self.assertTrue((RAIZ / "docs" / ruta).exists(), ruta)
         self.assertEqual(len(re.findall(r'src="fotos/', portada)), 3)
         for pieza in ('id="pestanas"', 'id="filtros"', 'id="lista"', 'id="regiones"', 'id="destacada"', "Fuente: Dirección ChileCompra",

@@ -1,3 +1,26 @@
+# Sitio más liviano y fotos en alta resolución
+
+Rama `sitio-mas-ligero`, 17 de diciembre de 2026. Pedido de Daniel (02:31): «está todo muy grande; centrarlo para que sea más ligero», cambiar el reloj del hero y que las fotos se vean en muy alta calidad.
+
+## Qué cambió
+
+| Qué | Dónde |
+|---|---|
+| Contenido más angosto y centrado: ancho máximo de 1240 a 1120 px | `--ancho` en `docs/estilo.css` |
+| Letra de titulares y cifras más chica: titular de la portada de 92 a 64 px como máximo, títulos de sección de 84 a 56 px, cifras del mapa, de las pestañas, de «Cómo funciona», de los planes y del cierre entre 25 y 35 % más chicas | `docs/estilo.css` |
+| El símbolo de la portada y la foto de «Por qué Oferta Lista» pasan de 540 y 480 px a 400 px | `docs/estilo.css` |
+| Foto del hero: pasillo con carro de aseo, en duotono nítido (1600 px, y 800 px para pantallas normales) en vez del reloj | `docs/fotos/pasillo.jpg`, `docs/fotos/pasillo-800.jpg`, `docs/index.html` |
+| Fotos de «Por qué Oferta Lista» (1200 × 1500) y del cierre (1920 × 1200, y 1200 px para pantallas chicas) rehechas desde los originales de 2048 px, más nítidas | `docs/fotos/maquina.jpg`, `docs/fotos/edificio.jpg`, `docs/fotos/edificio-1200.jpg` |
+| La prueba de fotos también revisa los archivos de `srcset` | `tests/test_oferta_lista.py` |
+
+No cambian textos, datos, filtros, el workflow, el ticket ni `docs/google191db4a9238edaf8.html`.
+
+## Pruebas
+
+`python -m unittest discover -s tests`: 33 de 33. En Chrome a 1680, 1440, 1024, 768 y 390 px: sin errores en la consola y sin desborde horizontal; la portada carga la foto de 800 px en pantallas normales.
+
+---
+
 # Rediseño v2: el sitio con la cara de las publicaciones
 
 Rama `rediseno-v2`, 17 de diciembre de 2026. Pantallas aprobadas por Daniel el 17-dic (A-016, hero A): https://claude.ai/artifact/Nm4eDe8SsPrhUG3hTWiTEP
