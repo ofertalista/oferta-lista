@@ -10,7 +10,7 @@ Daniel pidió que el sitio siga el estilo de las dos publicaciones de LinkedIn (
 
 | Qué | Dónde |
 |---|---|
-| Portada nueva: hero con el titular «Las oportunidades del Estado, antes que tu competencia», la foto del escenario dentro del símbolo del logo y la cifra del día en el cuarto lima; oportunidad destacada real | `docs/index.html`, `docs/lista.js` |
+| Portada nueva: hero con el titular «Las oportunidades del Estado, antes que tu competencia», una foto suave de un reloj dentro del símbolo del logo, que queda detrás de la cifra del día en el cuarto lima; oportunidad destacada real | `docs/index.html`, `docs/lista.js` |
 | Explorador: pestañas por rubro con sus conteos, búsqueda, región, modalidad, orden (cierre, monto, publicadas recién), atajos «Cierran hoy» y «Solo Postular», filas que se abren en el lugar y «Mostrar 10 más» | `docs/index.html`, `docs/lista.js` |
 | Mapa de Chile propio: una franja por región, de norte a sur, con las compras abiertas; filtro por modalidad y botón que lleva al explorador con esa región | `docs/lista.js`, `docs/estilo.css` |
 | «Cómo funciona» sin números 1-2-3: compras revisadas en la última actualización, compras abiertas y dos compras reales como ejemplo del correo | `docs/index.html`, `docs/lista.js` |
@@ -19,7 +19,7 @@ Daniel pidió que el sitio siga el estilo de las dos publicaciones de LinkedIn (
 | La fila de cada compra (estructura nueva, misma información y los mismos atributos para filtrar) | `fila()` en `oferta_lista/generar.py` y en `docs/lista.js` |
 | Páginas por rubro y el índice con la misma cabecera, pie y estilo | `oferta_lista/generar.py` |
 | `hoy.json` trae todas las compras abiertas (antes, hasta 100 por rubro: aseo mostraba 100 de 107) y `revisadas`, cuántas compras leyó la última actualización | `datos_portada()` en `oferta_lista/generar.py`; `publicar()` y `solo_paginas()` en `oferta_lista/main.py` |
-| Fotos en duotono de `02 LinkedIn › Fotos`, reducidas para la web (una por sección) | `docs/fotos/` |
+| Fotos en duotono de `02 LinkedIn › Fotos`, reducidas para la web (una por sección). La del hero va en un duotono suave (sombras verde aclarado, luces casi crema, poco contraste) para que no compita con el titular ni con la cifra: pedido de Daniel el 17-dic, que encontró invasiva la foto del escenario | `docs/fotos/` |
 | Barlow Condensed 700 y 800 (subconjunto latino, licencia OFL) | `docs/fuentes/` |
 | Cuatro pruebas nuevas: `revisadas` en la portada, lista completa, la fila igual en Python y JavaScript, y fotos y letras que existen | `tests/test_oferta_lista.py` |
 | Capturas nuevas | `capturas/` |
