@@ -157,21 +157,39 @@ class TestProcesoCompleto(unittest.TestCase):
     def test_aviso_de_segundo_llamado(self):
         op = {"nombre": "Aseo", "codigo": "X-1-COT26", "tipo": "Compra Ágil", "cierre": "2026-12-20T10:00:00-03:00",
               "llamado": "segundo_llamado"}
-        self.assertIn("<dt>Llamado</dt><dd>Segundo llamado: revisa el cierre en la ficha de Mercado Público</dd>", generar.fila(op, "Aseo"))
+        self.assertIn("<dt>Llamado</dt><dd>Segundo llamado</dd>", generar.fila(op, "Aseo"))
         op["llamado"] = "primer_llamado"
         self.assertNotIn("<dt>Llamado</dt>", generar.fila(op, "Aseo"))
         js = (RAIZ / "docs" / "lista.js").read_text("utf-8")
-        self.assertIn("Segundo llamado: revisa el cierre en la ficha de Mercado Público", js)
+        self.assertIn('op.llamado === "segundo_llamado" ? "Segundo llamado"', js)
         self.assertEqual(self.ops["PRUEBA-12-COT26"]["llamado"], "primer_llamado")
+        self.assertEqual(self.ops["PRUEBA-13-COT26"]["llamado"], "segundo_llamado")
+        # La etiqueta del llamado no se muestra como descripción de la compra
+        self.assertEqual(self.ops["PRUEBA-12-COT26"]["descripcion"], "")
 
     def test_llamado_que_llega_como_numero(self):
-        # La API real manda estado_convocatoria como número: la corrida no se puede caer por eso.
+        # La API real manda estado_convocatoria como número: 1 es el primer llamado y 2 el segundo (T-30, 17-dic).
         from oferta_lista.oportunidades import desde_compra_agil
-        for valor, esperado in ((2, "2"), (1, "1"), (0, ""), (None, ""), (" segundo_llamado ", "segundo_llamado")):
+        for valor, esperado in ((2, "segundo_llamado"), (1, "primer_llamado"), ("2", "segundo_llamado"), (7, "7"),
+                                (0, ""), (None, ""), (" segundo_llamado ", "segundo_llamado")):
             op = desde_compra_agil({"codigo": "X-1-COT26", "nombre": "Aseo", "convocatoria": {"estado_convocatoria": valor}})
             self.assertEqual(op["llamado"], esperado)
-        op = {"nombre": "Aseo", "codigo": "X-1-COT26", "tipo": "Compra Ágil", "cierre": "2026-12-20T10:00:00-03:00", "llamado": "2"}
-        self.assertNotIn("<dt>Llamado</dt>", generar.fila(op, "Aseo"))
+        # Sin número, se usa la etiqueta; y la etiqueta nunca queda como descripción
+        op = desde_compra_agil({"codigo": "X-1-COT26", "nombre": "Aseo", "convocatoria": {"descripcion": "Segundo llamado"}})
+        self.assertEqual((op["llamado"], op["descripcion"]), ("segundo_llamado", ""))
+        op = desde_compra_agil({"codigo": "X-1-COT26", "nombre": "Aseo", "convocatoria": {"estado_convocatoria": 1, "descripcion": "Retiro de basura"}})
+        self.assertEqual((op["llamado"], op["descripcion"]), ("primer_llamado", "Retiro de basura"))
+
+    def test_compras_agiles_guardadas_quedan_al_dia(self):
+        # Las guardadas el 17-dic a las 09:49 traen el llamado como «1» o «2» y la etiqueta como descripción.
+        from oferta_lista.main import con_enlace
+        ops = [{"tipo": "Compra Ágil", "codigo": "X-1-COT26", "llamado": "2", "descripcion": "Segundo llamado"},
+               {"tipo": "Compra Ágil", "codigo": "X-2-COT26", "llamado": "1", "descripcion": "Primer llamado"},
+               {"tipo": "Compra Ágil", "codigo": "X-3-COT26", "descripcion": "Primer llamado"},
+               {"tipo": "Licitación", "codigo": "1-1-LE26", "descripcion": "Primer llamado"}]
+        con_enlace(ops, self.cfg)
+        self.assertEqual([(o.get("llamado"), o["descripcion"]) for o in ops],
+                         [("segundo_llamado", ""), ("primer_llamado", ""), ("primer_llamado", ""), (None, "Primer llamado")])
 
     def test_textos_de_la_api_van_escapados(self):
         op = {"nombre": "<script>alert(1)</script>", "descripcion": '"><img src=x>', "codigo": "X-1", "cierre": "2026-12-20T10:00:00-03:00"}

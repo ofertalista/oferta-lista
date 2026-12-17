@@ -13,8 +13,8 @@
      "glosa": "Publicada"
     },
     "convocatoria": {
-     "estado_convocatoria": "primer_llamado",
-     "descripcion": "Arriendo de equipos de sonido para ceremonia."
+     "estado_convocatoria": 1,
+     "descripcion": "Primer llamado"
     },
     "fechas": {
      "fecha_publicacion": "2026-12-15T10:00:00Z",
@@ -49,8 +49,8 @@
      "glosa": "Publicada"
     },
     "convocatoria": {
-     "estado_convocatoria": "primer_llamado",
-     "descripcion": "Cloro, detergente y papel higiénico."
+     "estado_convocatoria": 1,
+     "descripcion": "Primer llamado"
     },
     "fechas": {
      "fecha_publicacion": "2026-12-15T10:00:00Z",
@@ -85,8 +85,8 @@
      "glosa": "Publicada"
     },
     "convocatoria": {
-     "estado_convocatoria": "primer_llamado",
-     "descripcion": "Carpas y toldos."
+     "estado_convocatoria": 2,
+     "descripcion": "Segundo llamado"
     },
     "fechas": {
      "fecha_publicacion": "2026-12-15T10:00:00Z",
@@ -121,8 +121,8 @@
      "glosa": "Publicada"
     },
     "convocatoria": {
-     "estado_convocatoria": "primer_llamado",
-     "descripcion": "Papel carta."
+     "estado_convocatoria": 1,
+     "descripcion": "Primer llamado"
     },
     "fechas": {
      "fecha_publicacion": "2026-12-15T10:00:00Z",
@@ -157,8 +157,8 @@
      "glosa": "Publicada"
     },
     "convocatoria": {
-     "estado_convocatoria": "primer_llamado",
-     "descripcion": "Sanitización."
+     "estado_convocatoria": 1,
+     "descripcion": "Primer llamado"
     },
     "fechas": {
      "fecha_publicacion": "2026-12-15T10:00:00Z",

@@ -221,7 +221,7 @@ def _pagina(titulo, cuerpo, actual, rubros, descripcion):
 """
 
 
-AVISO_SEGUNDO_LLAMADO = "Segundo llamado: revisa el cierre en la ficha de Mercado Público"
+AVISO_SEGUNDO_LLAMADO = "Segundo llamado"  # el cierre de la API ya es el de este llamado (T-30, 17-dic)
 
 
 def fila(op, rubro=""):

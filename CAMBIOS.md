@@ -1,3 +1,32 @@
+# Compra Ágil: el número del llamado y la descripción (T-30)
+
+Rama `llamado-numero`, 17 de diciembre de 2026.
+
+## Por qué
+
+Con el arreglo #7 la corrida manual del 17-dic a las 09:49 quedó en verde y guardó el valor de `convocatoria.estado_convocatoria` de cada Compra Ágil. En las 124 abiertas hay dos números: 1 (121) y 2 (3). Los dos calzan siempre con `convocatoria.descripcion`, que dice «Primer llamado» o «Segundo llamado». Se comprobó en Chrome con la ficha de 3479-1599-COT26 (número 2): dice «SEGUNDO LLAMADO» y su «Fecha de cierre segundo llamado» (17-dic 16:58) es la misma que trae la lista de la API. Además, 1430-39-COT26, que el 17-dic a las 00:24 tenía cierre 17-dic 10:00 en la lista, ahora trae el cierre movido (18-dic 09:00). O sea, el cierre de la lista ya es el del llamado vigente: no hace falta leer el detalle ni hay riesgo de sacar una compra antes de tiempo.
+
+De paso apareció otro problema: el programa usaba `convocatoria.descripcion` como descripción de la compra, así que en el sitio cada Compra Ágil mostraba «Primer llamado» al abrirla (121 en `hoy.json` y 70 en la página de aseo).
+
+## Qué cambió
+
+| Qué | Dónde |
+|---|---|
+| `estado_convocatoria` 1 pasa a `primer_llamado` y 2 a `segundo_llamado`; un número desconocido se guarda tal cual; sin número se usa la etiqueta | `_llamado()` en `oferta_lista/oportunidades.py` |
+| La etiqueta «Primer llamado» o «Segundo llamado» deja de usarse como descripción | `desde_compra_agil()` en `oferta_lista/oportunidades.py` |
+| Las Compras Ágiles guardadas antes (llamado «1» o «2», etiqueta como descripción) se ponen al día al leerlas | `al_dia_compra_agil()`, llamada desde `con_enlace()` en `oferta_lista/main.py` (en `procesar` y en `--solo-paginas`) |
+| El aviso de la fila abierta queda en «Segundo llamado», sin mandar a revisar el cierre en la ficha (el cierre que se muestra ya es el de ese llamado) | `AVISO_SEGUNDO_LLAMADO` en `oferta_lista/generar.py` y `fila()` en `docs/lista.js` |
+| Datos de prueba con la forma real: `estado_convocatoria` como número y `convocatoria.descripcion` con la etiqueta (PRUEBA-13 en segundo llamado) | `tests/datos/compra_agil_lista.json` |
+| Pruebas: números 1, 2, «2», 7, 0 y vacío; etiqueta sin número; descripción real que se mantiene; compras guardadas que se ponen al día | `tests/test_oferta_lista.py` |
+
+No cambiaron la consulta a la API, los filtros, el workflow, el ticket ni `docs/google191db4a9238edaf8.html`. Las páginas de `docs/oportunidades/` no se regeneran en esta rama: la primera corrida después de fusionar las rehace.
+
+## Pruebas
+
+`python -m unittest discover -s tests`: 38 de 38 (37 anteriores y 1 nueva). Con los datos del 17-dic 09:49 y `--solo-paginas` en una copia: 3 Compras Ágiles con «Segundo llamado» (1057498-2988-COT26, 2905-791-COT26 y 3479-1599-COT26) y ninguna con «Primer llamado» como descripción.
+
+---
+
 # Portada compacta: menos scroll, buscar y encontrar simple
 
 Rama `sitio-compacto`, 17 de diciembre de 2026. Pedido de Daniel (02:47): todo más chico y con menos información, porque distrae y hay que scrollear mucho; franjas en vez de bloques enteros, sin perder la esencia ni el diseño.
