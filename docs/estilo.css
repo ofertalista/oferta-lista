@@ -233,6 +233,8 @@ img { max-width: 100%; display: block; }
 .filtros { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px; }
 .campo { display: flex; flex-direction: column; gap: 6px; min-width: 0; flex: 1 1 170px; }
 .campo.busca { flex: 2 1 280px; position: relative; }
+/* Página de aseo: con «Qué piden» son seis filtros; el buscador va en su fila y los cinco selectores en la siguiente */
+.filtros[data-filtros]:has(select[name="subtipo"]) .campo.busca { flex-basis: 100%; }
 .campo > span, .grupo legend {
   font: 700 .875rem/1.2 var(--titular); letter-spacing: .14em; text-transform: uppercase; color: var(--verde);
 }
@@ -270,6 +272,10 @@ img { max-width: 100%; display: block; }
 .atajo input:checked + span { background: var(--verde); color: var(--crema); }
 .atajo input:checked + span b { color: var(--lima); }
 .atajo input:focus-visible + span { outline: 3px solid var(--lima); outline-offset: 2px; }
+/* Servicio o insumos (T-11): solo en aseo, separados de los otros atajos por una línea fina */
+.atajos-sub { display: flex; flex-wrap: wrap; gap: 10px; padding-left: 10px; border-left: 1px solid var(--linea); }
+.atajos-sub[hidden] { display: none; }
+@media (max-width: 600px) { .atajos-sub { padding-left: 0; border-left: 0; } }
 .resultado { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; font-size: .9375rem; color: var(--gris); }
 .resultado b { color: var(--verde); }
 .resultado button { min-height: 44px; padding: 8px 4px; border: 0; background: none; color: var(--verde); font-weight: 600; text-decoration: underline; cursor: pointer; }

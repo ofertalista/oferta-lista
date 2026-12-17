@@ -95,7 +95,7 @@
       : el("p", { class: "ficha" }, "Esta compra no trae enlace en los datos públicos: copia el código y búscalo en Mercado Público.");
     return el("li", {
       class: "op", "data-tipo": op.tipo || "", "data-region": op.region || "", "data-lectura": rec,
-      "data-rubro": rubro.id, "data-cierre": op.cierre, "data-codigo-op": op.codigo
+      "data-rubro": rubro.id, "data-cierre": op.cierre, "data-codigo-op": op.codigo, "data-subtipo": op.subtipo || ""
     }, el("details", null,
       el("summary", null, el("span", { class: "op-fila" },
         el("span", { class: "op-plazo" },
@@ -217,6 +217,7 @@
       filas.forEach((li) => {
         const d = li.dataset;
         li.calza = (!f.tipo || d.tipo === f.tipo) && (!f.region || d.region === f.region) &&
+          (!f.subtipo || d.subtipo === f.subtipo) &&
           (!f.lectura || d.lectura === f.lectura) && (!f.plazo || li.dias <= +f.plazo) &&
           palabras.every((p) => li.texto.includes(p));
         li.hidden = !li.calza || n >= limite;
@@ -388,6 +389,28 @@
     ul.after(sinCalce, mas);
     [caja, form, document.getElementById("atajos"), cabezal].forEach((n) => { n.hidden = false; });
 
+    /* Servicio o insumos (T-11): botones en la fila de atajos, solo para el rubro que los tiene (aseo).
+       Son radios: tocar el elegido lo suelta y vuelve a «todo». */
+    const cajaSub = el("span", { class: "atajos-sub", role: "group", "aria-label": "Qué piden" });
+    document.querySelector("#atajos .atajos").append(cajaSub);
+    function pintarSubtipos(r) {
+      const tipos = Object.entries(r.subtipos || {});
+      const elegido = (form.elements.subtipo && form.elements.subtipo.value) || "";
+      cajaSub.replaceChildren(...tipos.map(([clave, nombre]) => {
+        const input = el("input", { type: "radio", name: "subtipo", value: clave, form: "filtros" });
+        input.checked = clave === elegido;
+        input.dataset.marcado = input.checked ? "1" : "";
+        input.addEventListener("click", () => {
+          if (input.dataset.marcado) { input.checked = false; }
+          cajaSub.querySelectorAll("input").forEach((x) => { x.dataset.marcado = x.checked ? "1" : ""; });
+          limite = PASO;
+          aplicar();
+        });
+        return el("label", { class: "atajo" }, input, el("span", null, nombre + " ", el("b", { "data-cuenta-sub": clave })));
+      }));
+      cajaSub.hidden = !tipos.length;
+    }
+
     function pintarPestanas() {
       pestanas.forEach((b) => {
         const r = rubros.find((x) => x.id === b.dataset.rubro);
@@ -417,6 +440,7 @@
       enlace.href = r.pagina;
       enlace.replaceChildren("Ver las " + numero.format(filas.length) + " en la página de " + r.nombre.toLowerCase(), icono("externo"));
       enlace.hidden = false;
+      pintarSubtipos(r);
       pintarPestanas();
     }
 
@@ -441,6 +465,7 @@
       lista.forEach((li) => {
         const d = li.dataset;
         li.calza = (!f.tipo || d.tipo === f.tipo) && (!f.region || d.region === f.region) &&
+          (!f.subtipo || d.subtipo === f.subtipo) &&
           (!f.hoy || li.dias === 0) && (!f.postular || d.lectura === "Postular") &&
           palabras.every((p) => li.texto.includes(p));
         li.hidden = !li.calza || n >= limite;
@@ -448,7 +473,7 @@
       });
       ul.replaceChildren(...lista);
       const r = rubros.find((x) => x.id === actual);
-      const filtrando = !!(f.texto.trim() || f.region || f.tipo || f.hoy || f.postular);
+      const filtrando = !!(f.texto.trim() || f.region || f.tipo || f.subtipo || f.hoy || f.postular);
       const orden = { cierre: "ordenadas por cierre", monto: "de mayor a menor monto", publicada: "de la última publicada a la primera" }[f.orden];
       cuenta.replaceChildren(el("b", null, filtrando ? numero.format(n) + " de " + compras(filas.length) : compras(filas.length)),
         " de " + r.nombre.toLowerCase() + ", " + orden);
@@ -456,6 +481,9 @@
       form.querySelectorAll("select").forEach((s) => s.classList.toggle("activo", !!s.value && s.name !== "orden"));
       document.querySelector('[data-cuenta="hoy"]').textContent = numero.format(filas.filter((li) => li.dias === 0).length);
       document.querySelector('[data-cuenta="postular"]').textContent = numero.format(filas.filter((li) => li.dataset.lectura === "Postular").length);
+      document.querySelectorAll("[data-cuenta-sub]").forEach((b) => {
+        b.textContent = numero.format(filas.filter((li) => li.dataset.subtipo === b.dataset.cuentaSub).length);
+      });
       sinCalce.hidden = n > 0 || !filas.length;
       cabezal.hidden = !n;
       mas.hidden = n <= limite;
@@ -464,6 +492,7 @@
 
     function restablecer() {
       form.reset();
+      cajaSub.querySelectorAll("input").forEach((x) => { x.dataset.marcado = ""; });
       limite = PASO;
       aplicar();
       form.elements.texto.focus();

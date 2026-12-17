@@ -70,6 +70,28 @@ class TestRubros(unittest.TestCase):
         op = {"nombre": "Artículos de aseo para escuela", "descripcion": "cloro", "productos": []}
         self.assertIsNotNone(self.aseo.evaluar(op))
 
+    def test_servicio_o_insumos(self):
+        # Nombres reales del 17-dic (T-11): gana el término fuerte que aparece primero; si no hay, los de apoyo.
+        casos = {
+            "ADQUISICIÓN DE: Insumos de Aseo para el Servicio de Alimentación, del C.C.P. Til Til": "insumos",
+            "ADQUISICIÓN DE SERVICIO DE LIMPIEZA 03 FOSAS SEPTICAS DE 5M3": "servicio",
+            "SUMINISTRO DE SERVICIO DE ASEO Y ESTAFETA EN DEPENDENCIAS DE LA DIRECCIÓN GENERAL DE AGUAS": "servicio",
+            "CONVENIO DE SUMINISTRO DE ALCOHOL GEL": "insumos",
+            "SE SOLICITA COTIZAR HERBICIDAD PARA FUMIGACIÓN CONTROL DE EXCESO DE MALEZA": "insumos",
+            "1407039 TIP CLEAR E-2401 PARA LIMPIEZA ELECTROBISTURI": "insumos",
+            "Desratización perimetral Edificio INFOR Valdivia": "servicio",
+            "LIMPIEZA CAMARAS DESGRASADORAS EN COSAM ALERCE": "servicio",
+            "PROVISION DE MANO DE OBRA PARA SERVICIO DE ASEO": "servicio",
+            "COMPRA BOLSAS DE BASURA PARA CET CERRADO PUERTO AYSEN": "insumos",
+            "Compra de resmas": "",
+        }
+        for nombre, esperado in casos.items():
+            self.assertEqual(self.aseo.subtipo({"nombre": nombre, "descripcion": "", "productos": []}), esperado, nombre)
+        # Sin pista en el nombre, decide la descripción
+        self.assertEqual(self.aseo.subtipo({"nombre": "ASEO ODL y ACC. JUSTICIA", "descripcion": "Contratación del servicio de aseo"}), "servicio")
+        self.assertEqual(self.eventos.subtipos, {})
+        self.assertEqual(self.eventos.subtipo({"nombre": "Servicio de amplificación"}), "")
+
 
 class TestProcesoCompleto(unittest.TestCase):
     def setUp(self):
@@ -117,6 +139,28 @@ class TestProcesoCompleto(unittest.TestCase):
             self.assertNotRegex(texto, r'(?:href|src)="/')  # el sitio vive en /oferta-lista/: solo rutas relativas
         resumen = (self.tmp / "resumenes" / "2026-12-15-aseo.txt").read_text("utf-8")
         self.assertIn("PRUEBA-12-COT26", resumen)
+
+    def test_aseo_separa_servicio_e_insumos(self):
+        # T-11: el dato se guarda, la página de aseo filtra por «Qué piden», la portada lo recibe y el resumen va en partes
+        self.assertEqual(self.ops["PRUEBA-12-COT26"]["subtipo"], "insumos")
+        self.assertNotIn("subtipo", self.ops["PRUEBA-11-COT26"])
+        aseo = (self.tmp / "docs" / "oportunidades" / "aseo.html").read_text("utf-8")
+        self.assertIn('<select name="subtipo"><option value="">Todo</option><option value="servicio">Servicio</option><option value="insumos">Insumos</option></select>', aseo)
+        self.assertIn('data-subtipo="insumos"', aseo)
+        eventos = (self.tmp / "docs" / "oportunidades" / "produccion-eventos.html").read_text("utf-8")
+        self.assertNotIn('name="subtipo"', eventos)
+        portada = json.loads((self.tmp / "docs" / "oportunidades" / "hoy.json").read_text("utf-8"))
+        por_id = {r["id"]: r for r in portada["rubros"]}
+        self.assertEqual(por_id["aseo"]["subtipos"], {"servicio": "Servicio", "insumos": "Insumos"})
+        self.assertNotIn("subtipos", por_id["produccion-eventos"])
+        self.assertTrue(all(i.get("subtipo") in ("servicio", "insumos") for i in por_id["aseo"]["items"]))
+        self.assertFalse(any("subtipo" in i for i in por_id["produccion-eventos"]["items"]))
+        resumen = (self.tmp / "resumenes" / "2026-12-15-aseo.txt").read_text("utf-8")
+        self.assertIn("## Insumos:", resumen)
+        self.assertEqual(resumen.count(generar.FUENTE), 1)
+        self.assertTrue(resumen.rstrip().endswith(generar.INDEPENDIENTE))
+        js = (RAIZ / "docs" / "lista.js").read_text("utf-8")
+        self.assertIn("(!f.subtipo || d.subtipo === f.subtipo)", js)
 
     def test_filas_con_filtros_y_detalle(self):
         eventos = (self.tmp / "docs" / "oportunidades" / "produccion-eventos.html").read_text("utf-8")

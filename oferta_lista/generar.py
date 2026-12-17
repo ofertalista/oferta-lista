@@ -254,6 +254,8 @@ def fila(op, rubro=""):
     else:
         ficha = '<p class="ficha">Esta compra no trae enlace en los datos públicos: copia el código y búscalo en Mercado Público.</p>'
     atributos = f' data-cierre="{e(op.get("cierre"))}"' if c else ""
+    if op.get("subtipo"):
+        atributos += f' data-subtipo="{e(op["subtipo"])}"'
     quien = " · ".join(x for x in (organismo_legible(op) or "Organismo no informado", tipo) if x)
     return (
         f'<li class="op" data-tipo="{e(tipo)}" data-region="{e(region)}" data-lectura="{e(rec)}"{atributos}><details><summary>'
@@ -275,8 +277,9 @@ CABEZAL = (
 )
 
 
-def filtros_html():
-    """Filtros de las páginas por rubro. lista.js los muestra y carga las regiones que hay en la lista."""
+def filtros_html(subtipos=None):
+    """Filtros de las páginas por rubro. lista.js los muestra y carga las regiones que hay en la lista.
+    subtipos: {"servicio": "Servicio", "insumos": "Insumos"} en aseo (T-11); agrega «Qué piden»."""
 
     def lista(nombre, etiqueta, opciones):
         ops = "".join(f'<option value="{v}">{t}</option>' for v, t in opciones)
@@ -286,6 +289,7 @@ def filtros_html():
         '<form class="filtros" data-filtros hidden role="search" aria-label="Filtrar compras">'
         f'<label class="campo busca"><span>Buscar</span>{icono("buscar")}'
         '<input type="search" name="texto" placeholder="Nombre, organismo o código" autocomplete="off"></label>'
+        + (lista("subtipo", "Qué piden", [("", "Todo")] + [(k, e(v)) for k, v in subtipos.items()]) if subtipos else "")
         + lista("tipo", "Tipo", [("", "Todos"), ("Compra Ágil", "Compra Ágil"), ("Licitación", "Licitación")])
         + lista("region", "Región", [("", "Todas")])
         + lista("plazo", "Cierra en", [("", "Cualquier plazo"), ("0", "Hoy"), ("3", "3 días"), ("7", "7 días")])
@@ -308,7 +312,7 @@ def pagina_rubro(rubro, ops, rubros, ahora, horas_minimas=None):
         f'<h1>{e(rubro.nombre)}: <span data-cuenta-pagina>{len(lista)}</span> compras abiertas</h1>'
         '<p class="entrada">Compras Ágiles y licitaciones de Mercado Público que siguen abiertas, de la que cierra '
         f"primero a la última.</p><p class=\"nota\">Actualizado el {e(_actualizado(ahora))}. Fuente: Dirección ChileCompra.</p></div>"
-        f"{filtros_html() if lista else ''}"
+        f"{filtros_html(getattr(rubro, 'subtipos', None)) if lista else ''}"
         f'<div class="panel">{CABEZAL if lista else ""}'
         f'<ul class="lista" data-vivo data-limite="30" data-minimas="{e(json.dumps(horas_minimas or {}, ensure_ascii=False))}" aria-label="Compras abiertas de {e(rubro.nombre.lower())}">{filas}</ul>'
         f'<div class="estado" data-vacio{vacio}><h2>Ahora no hay compras abiertas de este rubro</h2>'
@@ -379,6 +383,7 @@ def datos_portada(rubros, por_rubro, ahora, maximo=400, horas_minimas=None, revi
                 "codigo": op.get("codigo"),
                 "url": op.get("url"),
                 "llamado": op.get("llamado") if op.get("llamado") == "segundo_llamado" else None,
+                "subtipo": op.get("subtipo") if getattr(r, "subtipos", None) else None,
                 "recomendacion": op.get("recomendacion"),
                 "motivo": op.get("motivo"),
                 "descripcion": descripcion_legible(op, 400),
@@ -390,19 +395,40 @@ def datos_portada(rubros, por_rubro, ahora, maximo=400, horas_minimas=None, revi
             "publico": r.publico,
             "abiertas": len(ops),
             "pagina": f"oportunidades/{r.id}.html",
+            **({"subtipos": r.subtipos} if getattr(r, "subtipos", None) else {}),
             "items": items,
         })
     return salida
 
 
 def resumen_texto(rubro, ops, ahora, maximo):
-    """Texto plano para que el agente redacte el correo semanal (no se publica)."""
-    lista = ordenar(ops)[:maximo]
-    lineas = [
-        f"Resumen de {rubro.nombre} — {ahora:%Y-%m-%d}",
-        f"{len(ops)} oportunidades abiertas; se muestran {len(lista)}, por fecha de cierre.",
-        "",
-    ]
+    """Texto plano para que el agente redacte el correo semanal (no se publica).
+    En un rubro con subtipos (aseo: servicio e insumos, T-11) va una parte por subtipo, cada una con hasta `maximo`."""
+    subtipos = getattr(rubro, "subtipos", None) or {}
+    if not subtipos:
+        lista = ordenar(ops)[:maximo]
+        lineas = [
+            f"Resumen de {rubro.nombre} — {ahora:%Y-%m-%d}",
+            f"{len(ops)} oportunidades abiertas; se muestran {len(lista)}, por fecha de cierre.",
+            "",
+        ]
+        lineas += _lineas_resumen(lista, ahora)
+        return "\n".join(lineas + [FUENTE, INDEPENDIENTE])
+    partes = [(k, v) for k, v in subtipos.items()] + [("", "Sin clasificar")]
+    lineas = [f"Resumen de {rubro.nombre} — {ahora:%Y-%m-%d}",
+              f"{len(ops)} oportunidades abiertas, separadas en " + " y ".join(v.lower() for v in subtipos.values()) + ".", ""]
+    for clave, nombre in partes:
+        grupo = [op for op in ops if (op.get("subtipo") or "") == clave]
+        if not grupo:
+            continue
+        lista = ordenar(grupo)[:maximo]
+        lineas += [f"## {nombre}: {len(grupo)} abiertas; se muestran {len(lista)}, por fecha de cierre.", ""]
+        lineas += _lineas_resumen(lista, ahora)
+    return "\n".join(lineas + [FUENTE, INDEPENDIENTE])
+
+
+def _lineas_resumen(lista, ahora):
+    lineas = []
     for op in lista:
         lineas += [
             f"- [{op.get('recomendacion')}] {op.get('nombre')}",
@@ -413,5 +439,4 @@ def resumen_texto(rubro, ops, ahora, maximo):
         if op.get("url"):
             lineas.append(f"  Enlace: {op['url']}")
         lineas.append("")
-    lineas += [FUENTE, INDEPENDIENTE]
-    return "\n".join(lineas)
+    return lineas
