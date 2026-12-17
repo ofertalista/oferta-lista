@@ -164,6 +164,15 @@ class TestProcesoCompleto(unittest.TestCase):
         self.assertIn("Segundo llamado: revisa el cierre en la ficha de Mercado Público", js)
         self.assertEqual(self.ops["PRUEBA-12-COT26"]["llamado"], "primer_llamado")
 
+    def test_llamado_que_llega_como_numero(self):
+        # La API real manda estado_convocatoria como número: la corrida no se puede caer por eso.
+        from oferta_lista.oportunidades import desde_compra_agil
+        for valor, esperado in ((2, "2"), (1, "1"), (0, ""), (None, ""), (" segundo_llamado ", "segundo_llamado")):
+            op = desde_compra_agil({"codigo": "X-1-COT26", "nombre": "Aseo", "convocatoria": {"estado_convocatoria": valor}})
+            self.assertEqual(op["llamado"], esperado)
+        op = {"nombre": "Aseo", "codigo": "X-1-COT26", "tipo": "Compra Ágil", "cierre": "2026-12-20T10:00:00-03:00", "llamado": "2"}
+        self.assertNotIn("<dt>Llamado</dt>", generar.fila(op, "Aseo"))
+
     def test_textos_de_la_api_van_escapados(self):
         op = {"nombre": "<script>alert(1)</script>", "descripcion": '"><img src=x>', "codigo": "X-1", "cierre": "2026-12-20T10:00:00-03:00"}
         fila = generar.fila(op, "Aseo")

@@ -1,3 +1,28 @@
+# Arreglo: la actualización diaria se caía con el llamado de las Compras Ágiles
+
+Rama `arreglo-llamado`, 17 de diciembre de 2026.
+
+## Por qué
+
+La primera corrida después de fusionar el pull request #5 (17-dic, 02:50, manual) se cayó en «Descargar, filtrar y publicar oportunidades» con `AttributeError: 'int' object has no attribute 'strip'`: la API real manda `convocatoria.estado_convocatoria` como **número**, y el código (y los datos de prueba) lo esperaban como texto (`primer_llamado`). No se publicó nada: el sitio sigue con los datos de las 00:24. Las corridas programadas se caerían igual hasta arreglarlo.
+
+## Qué cambió
+
+| Qué | Dónde |
+|---|---|
+| `estado_convocatoria` se lee sea número o texto. El número se guarda tal cual, como texto («1», «2»), y no se muestra el aviso de segundo llamado hasta confirmar qué número es (T-30) | `_llamado()` en `oferta_lista/oportunidades.py` |
+| Una Compra Ágil con un campo raro se salta y queda en el log, en vez de botar la corrida entera | `recoger()` en `oferta_lista/main.py` |
+| El log de cada corrida muestra cuántas Compras Ágiles hay por valor de `estado_convocatoria`, para T-30 (sin el ticket ni datos privados) | `recoger()` en `oferta_lista/main.py` |
+| Una prueba nueva con el valor como número | `tests/test_oferta_lista.py` |
+
+No cambiaron la consulta a la API, los filtros, el workflow, el ticket ni `docs/google191db4a9238edaf8.html`.
+
+## Pruebas
+
+`python -m unittest discover -s tests`: 37 de 37 (36 anteriores y 1 nueva).
+
+---
+
 # Compra Ágil: enlace a la ficha y aviso de segundo llamado (T-12)
 
 Rama `compra-agil-ficha`, 17 de diciembre de 2026.

@@ -75,6 +75,17 @@ def desde_licitacion(d):
     }
 
 
+def _llamado(valor):
+    """En qué llamado está una Compra Ágil. La API real manda un número en `estado_convocatoria`
+    (la corrida del 17-dic se cayó porque el código esperaba texto). Mientras no se confirme qué número
+    es el segundo llamado (T-30), el número se guarda tal cual, como texto, y no se muestra ningún aviso."""
+    if isinstance(valor, bool) or not valor:
+        return ""
+    if isinstance(valor, (int, float)):
+        return str(int(valor))
+    return str(valor).strip()
+
+
 def desde_compra_agil(item, detalle=None, url_plantilla=""):
     d = detalle or item
     institucion = d.get("institucion") or item.get("institucion") or {}
@@ -101,6 +112,6 @@ def desde_compra_agil(item, detalle=None, url_plantilla=""):
         "publicada": fecha_iso(fechas.get("fecha_publicacion")),
         "cierre": fecha_iso(fechas.get("fecha_cierre")),
         "ofertas": (d.get("resumen") or item.get("resumen") or {}).get("total_ofertas_recibidas"),
-        "llamado": (convocatoria.get("estado_convocatoria") or "").strip(),
+        "llamado": _llamado(convocatoria.get("estado_convocatoria")),
         "url": url_plantilla.format(codigo=urllib.parse.quote(codigo)) if (url_plantilla and codigo) else "",
     }

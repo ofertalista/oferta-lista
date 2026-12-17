@@ -67,7 +67,12 @@ def recoger(fuente, cfg, rubros, ahora, errores):
     try:
         desde = ahora - timedelta(days=dias, hours=2)
         for item in fuente.compras_agiles(desde, ahora, max_paginas=int(cfg.get("max_paginas_compra_agil", 200))):
-            op = desde_compra_agil(item, url_plantilla=cfg.get("url_compra_agil", ""))
+            try:
+                op = desde_compra_agil(item, url_plantilla=cfg.get("url_compra_agil", ""))
+            except (AttributeError, KeyError, TypeError, ValueError) as ex:
+                # Una compra con un campo raro no puede botar la corrida entera (17-dic): se salta y queda en el log.
+                print(f"Aviso: se saltó una Compra Ágil que no se pudo leer ({type(ex).__name__}: {ex})")
+                continue
             if cfg.get("detalle_compra_agil") and clasificar(op, rubros, cfg["umbral_puntaje"]):
                 det = fuente.compra_agil(op["codigo"])
                 if det:
@@ -75,6 +80,13 @@ def recoger(fuente, cfg, rubros, ahora, errores):
             nuevas.append(op)
     except ErrorAPI as ex:
         errores.append(f"Compra Ágil: {ex}")
+    llamados = {}
+    for op in nuevas:
+        if op.get("tipo") == "Compra Ágil":
+            llamados[op.get("llamado") or "(vacío)"] = llamados.get(op.get("llamado") or "(vacío)", 0) + 1
+    if llamados:
+        # Para T-30: qué valores trae estado_convocatoria (sin datos privados ni el ticket).
+        print("Compras Ágiles por estado_convocatoria:", dict(sorted(llamados.items())))
     return nuevas
 
 
