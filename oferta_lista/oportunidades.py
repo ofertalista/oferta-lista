@@ -101,5 +101,6 @@ def desde_compra_agil(item, detalle=None, url_plantilla=""):
         "publicada": fecha_iso(fechas.get("fecha_publicacion")),
         "cierre": fecha_iso(fechas.get("fecha_cierre")),
         "ofertas": (d.get("resumen") or item.get("resumen") or {}).get("total_ofertas_recibidas"),
+        "llamado": (convocatoria.get("estado_convocatoria") or "").strip(),
         "url": url_plantilla.format(codigo=urllib.parse.quote(codigo)) if (url_plantilla and codigo) else "",
     }

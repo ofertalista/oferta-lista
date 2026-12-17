@@ -1,3 +1,36 @@
+# Compra Ágil: enlace a la ficha y aviso de segundo llamado (T-12)
+
+Rama `compra-agil-ficha`, 17 de diciembre de 2026.
+
+## Por qué
+
+Las Compras Ágiles se mostraban sin enlace, solo con su código. El 17-dic se comprobó en Chrome que la ficha pública abre en `https://buscador.mercadopublico.cl/ficha?code=CÓDIGO`, y en cuatro compras abiertas se comparó su cierre con el de nuestros datos: tres calzaban exacto con el «cierre del primer llamado» de la ficha (1746-289-COT26, 1538637-30-COT26 y 759-462-COT26). La que no calzaba, 1430-39-COT26, había pasado a **segundo llamado** por un proceso automático (su historial lo dice): la ficha mostraba el primer llamado movido al 18-dic 09:00 y un segundo llamado hasta el 21-dic 07:09, mientras la lista de la API seguía diciendo 17-dic 10:00.
+
+## Qué cambió
+
+| Qué | Dónde |
+|---|---|
+| Cada Compra Ágil lleva el enlace a su ficha (`url_compra_agil`) | `config/rubros.json` |
+| Las Compras Ágiles que vienen de corridas anteriores también reciben el enlace | `con_enlace()` en `oferta_lista/main.py` (en `procesar` y en `--solo-paginas`) |
+| Se guarda en qué llamado está cada Compra Ágil (`llamado`: `primer_llamado` o `segundo_llamado`, de `convocatoria.estado_convocatoria`) | `desde_compra_agil()` en `oferta_lista/oportunidades.py`; `hoy.json` lo lleva solo si es segundo llamado |
+| Si está en segundo llamado, la fila abierta dice «Segundo llamado: revisa el cierre en la ficha de Mercado Público» | `fila()` en `oferta_lista/generar.py` y en `docs/lista.js` |
+| Texto para una compra sin enlace: «Esta compra no trae enlace en los datos públicos…» | `fila()` en los dos archivos |
+| Tres pruebas nuevas | `tests/test_oferta_lista.py` |
+
+No cambiaron la consulta a la API, los filtros, el workflow, el ticket ni `docs/google191db4a9238edaf8.html`. Las páginas de `docs/oportunidades/` no se regeneran en esta rama, para no chocar con el bot: la primera corrida después de fusionar las rehace con los enlaces.
+
+## Pendiente
+
+Una compra en segundo llamado puede quedar abierta después del cierre que trae la lista de la API, y hoy sale de la lista a esa hora. Para leer su cierre real falta ver el detalle de la API (`/v2/compra-agil/CÓDIGO`) de una compra en segundo llamado, y para eso hace falta el ticket: se hará en una corrida de GitHub, sin mostrarlo nunca.
+
+Las instrucciones del agente diario dicen que las Compras Ágiles «se citan con su código». Pueden seguir así; si Daniel quiere que los correos también lleven el enlace a la ficha, se cambia la tarea con su sí.
+
+## Pruebas
+
+`python -m unittest discover -s tests`: 36 de 36 (33 anteriores y 3 nuevas). Con los datos del 17-dic 00:24 y `--solo-paginas` en una copia: las 117 Compras Ágiles de la portada llevan su enlace, la página de aseo muestra 68, y en Chrome la fila abierta de 4247-812-COT26 lleva a su ficha, sin errores en la consola.
+
+---
+
 # Sitio más liviano y fotos en alta resolución
 
 Rama `sitio-mas-ligero`, 17 de diciembre de 2026. Pedido de Daniel (02:31): «está todo muy grande; centrarlo para que sea más ligero», cambiar el reloj del hero y que las fotos se vean en muy alta calidad.

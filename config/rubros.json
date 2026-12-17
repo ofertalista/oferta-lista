@@ -9,7 +9,7 @@
   "ofertas_competencia_alta": 10,
   "detalle_compra_agil": false,
   "max_paginas_compra_agil": 200,
-  "url_compra_agil": "",
+  "url_compra_agil": "https://buscador.mercadopublico.cl/ficha?code={codigo}",
   "resumen_max_items": 15,
   "rubros": {
     "produccion-eventos": {

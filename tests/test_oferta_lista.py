@@ -130,6 +130,40 @@ class TestProcesoCompleto(unittest.TestCase):
         self.assertIn("data-filtros", eventos)
         self.assertIn('data-minimas="{&quot;Compra Ágil&quot;: 6, &quot;Licitación&quot;: 48}"', eventos)
 
+    def test_compras_agiles_con_enlace_a_su_ficha(self):
+        # T-12: la ficha pública de una Compra Ágil abre en buscador.mercadopublico.cl/ficha?code=CÓDIGO.
+        agil = self.ops["PRUEBA-12-COT26"]
+        self.assertEqual(agil["url"], "https://buscador.mercadopublico.cl/ficha?code=PRUEBA-12-COT26")
+        aseo = (self.tmp / "docs" / "oportunidades" / "aseo.html").read_text("utf-8")
+        self.assertIn('href="https://buscador.mercadopublico.cl/ficha?code=PRUEBA-12-COT26"', aseo)
+
+    def test_las_compras_agiles_anteriores_tambien_llevan_enlace(self):
+        manana = datetime.fromisoformat("2026-12-16T09:00:00-03:00").astimezone(ZoneInfo("America/Santiago"))
+        datos = self.tmp / "data" / "oportunidades.json"
+        ops = json.loads(datos.read_text("utf-8"))
+        for op in ops:
+            if op["tipo"] == "Compra Ágil":
+                op.pop("url", None)
+        datos.write_text(json.dumps(ops, ensure_ascii=False), "utf-8")
+        vacia = Path(tempfile.mkdtemp())
+        try:
+            procesar(self.tmp, FuenteArchivos(str(vacia)), manana, self.cfg)
+            agiles = [o for o in json.loads(datos.read_text("utf-8")) if o["tipo"] == "Compra Ágil"]
+            self.assertTrue(agiles)
+            self.assertTrue(all(o["url"].endswith("ficha?code=" + o["codigo"]) for o in agiles))
+        finally:
+            shutil.rmtree(vacia)
+
+    def test_aviso_de_segundo_llamado(self):
+        op = {"nombre": "Aseo", "codigo": "X-1-COT26", "tipo": "Compra Ágil", "cierre": "2026-12-20T10:00:00-03:00",
+              "llamado": "segundo_llamado"}
+        self.assertIn("<dt>Llamado</dt><dd>Segundo llamado: revisa el cierre en la ficha de Mercado Público</dd>", generar.fila(op, "Aseo"))
+        op["llamado"] = "primer_llamado"
+        self.assertNotIn("<dt>Llamado</dt>", generar.fila(op, "Aseo"))
+        js = (RAIZ / "docs" / "lista.js").read_text("utf-8")
+        self.assertIn("Segundo llamado: revisa el cierre en la ficha de Mercado Público", js)
+        self.assertEqual(self.ops["PRUEBA-12-COT26"]["llamado"], "primer_llamado")
+
     def test_textos_de_la_api_van_escapados(self):
         op = {"nombre": "<script>alert(1)</script>", "descripcion": '"><img src=x>', "codigo": "X-1", "cierre": "2026-12-20T10:00:00-03:00"}
         fila = generar.fila(op, "Aseo")

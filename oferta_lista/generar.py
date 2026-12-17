@@ -221,6 +221,9 @@ def _pagina(titulo, cuerpo, actual, rubros, descripcion):
 """
 
 
+AVISO_SEGUNDO_LLAMADO = "Segundo llamado: revisa el cierre en la ficha de Mercado Público"
+
+
 def fila(op, rubro=""):
     """Una compra: se lee de una mirada y se abre para ver el detalle. lista.js arma la misma estructura en la portada."""
     rec = op.get("recomendacion") or "Revisar"
@@ -233,6 +236,7 @@ def fila(op, rubro=""):
     datos = [
         ("Por qué", op.get("motivo")),
         ("Estado", "Abierta"),
+        ("Llamado", AVISO_SEGUNDO_LLAMADO if op.get("llamado") == "segundo_llamado" else ""),
         ("Cierre", cierre),
         ("Publicada", fecha_corta(publicada) if publicada else ""),
         ("Monto", monto_texto(op)),
@@ -248,7 +252,7 @@ def fila(op, rubro=""):
     if op.get("url"):
         ficha = f'<a class="oscuro-boton ficha" href="{e(op["url"])}" rel="noopener">Ver la ficha en Mercado Público{icono("externo")}</a>'
     else:
-        ficha = '<p class="ficha">Las Compras Ágiles no traen enlace en los datos públicos: copia el código y búscalo en Mercado Público.</p>'
+        ficha = '<p class="ficha">Esta compra no trae enlace en los datos públicos: copia el código y búscalo en Mercado Público.</p>'
     atributos = f' data-cierre="{e(op.get("cierre"))}"' if c else ""
     quien = " · ".join(x for x in (organismo_legible(op) or "Organismo no informado", tipo) if x)
     return (
@@ -374,6 +378,7 @@ def datos_portada(rubros, por_rubro, ahora, maximo=400, horas_minimas=None, revi
                 "tipo": op.get("tipo"),
                 "codigo": op.get("codigo"),
                 "url": op.get("url"),
+                "llamado": op.get("llamado") if op.get("llamado") == "segundo_llamado" else None,
                 "recomendacion": op.get("recomendacion"),
                 "motivo": op.get("motivo"),
                 "descripcion": descripcion_legible(op, 400),
