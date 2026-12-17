@@ -86,7 +86,7 @@
     const cierre = fechaCorta(op.cierre) || "No informado";
     const datos = [
       ["Por qué", op.motivo], ["Estado", "Abierta"],
-      ["Llamado", op.llamado === "segundo_llamado" ? "Segundo llamado: revisa el cierre en la ficha de Mercado Público" : ""],
+      ["Llamado", op.llamado === "segundo_llamado" ? "Segundo llamado" : ""],
       ["Cierre", cierre], ["Publicada", fechaCorta(op.publicada)],
       ["Monto", textoMonto(op)], ["Tipo", op.tipo], ["Rubro", rubro.nombre], ["Comuna", op.comuna], ["Código", op.codigo]
     ].filter((x) => x[1]).map(([t, v]) => el("div", { "data-codigo": t === "Código" }, el("dt", null, t), el("dd", null, v)));

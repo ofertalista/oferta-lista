@@ -21,7 +21,7 @@ from zoneinfo import ZoneInfo
 from . import generar
 from .api import Cliente, ErrorAPI, FuenteArchivos
 from .filtros import Rubro, clasificar, prefiltro_nombre, recomendar
-from .oportunidades import desde_compra_agil, desde_licitacion, leer_fecha
+from .oportunidades import al_dia_compra_agil, desde_compra_agil, desde_licitacion, leer_fecha
 
 RAIZ = Path(__file__).resolve().parent.parent
 
@@ -105,11 +105,12 @@ def publicar(raiz, rubros, abiertas, ahora, cfg, revisadas=None):
 
 
 def con_enlace(ops, cfg):
-    """Pone el enlace a la ficha a las Compras Ágiles que no lo traen (las de corridas anteriores)."""
+    """Pone el enlace a la ficha a las Compras Ágiles que no lo traen (las de corridas anteriores) y deja su llamado al día."""
     plantilla = cfg.get("url_compra_agil", "")
     for op in ops:
         if plantilla and op.get("tipo") == "Compra Ágil" and op.get("codigo") and not op.get("url"):
             op["url"] = plantilla.format(codigo=urllib.parse.quote(op["codigo"]))
+        al_dia_compra_agil(op)
     return ops
 
 
