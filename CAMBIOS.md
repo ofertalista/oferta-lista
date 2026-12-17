@@ -1,3 +1,34 @@
+# Actualización diaria más robusta
+
+Rama `robustez-diaria`, 16 de diciembre de 2026.
+
+## Por qué
+
+GitHub atrasa varias horas las tareas programadas: las tres primeras partieron a la 1:47, a las 16:57 y a las 19:46, nunca cerca de las 07:17. Además, el programa miraba solo un día hacia atrás, así que un atraso largo podía dejar Compras Ágiles sin revisar, y si fallaba una de las dos fuentes se publicaba media lista sin aviso.
+
+## Qué cambió
+
+| Qué | Dónde | Efecto |
+|---|---|---|
+| Seis pasadas al día: 04:17, 05:17, 06:17, 07:17, 12:43 y 18:43 (verano) | `.github/workflows/diario.yml` y su copia `configurar/diario.yml` | Alguna llega antes de la mañana aunque GitHub atrase las demás |
+| `--saltar-si-fresco 50` en las pasadas programadas | `oferta_lista/main.py` | Si la última corrida fue hace menos de 50 minutos y sin errores, no consulta la API. Las corridas a mano consultan siempre |
+| `dias_atras` de 1 a 2 | `config/rubros.json` | Licitaciones de hoy y de los dos días anteriores; Compras Ágiles de las últimas 50 horas |
+| `ultimo_exito` por fuente | `data/estado.json` | Dice cuándo funcionó por última vez cada fuente, aunque la otra falle. Los agentes lo usan para no citar compras con datos viejos |
+| Código de salida 3 | `oferta_lista/main.py` y el workflow | Si falla una sola fuente, se publica lo que llegó y la corrida termina en rojo, así que GitHub avisa |
+| `git pull --rebase` antes de subir | Workflow | Si alguien fusiona un cambio durante la corrida, el bot no choca |
+
+No cambiaron las páginas, el diseño, los filtros ni el ticket.
+
+## Pruebas
+
+`python -m unittest discover -s tests`: 26 de 26 (19 anteriores y 7 nuevas: fuente caída, último éxito, códigos de salida, saltar si los datos son frescos, no saltar si hubo errores o si son viejos, y búsqueda de al menos dos días). También se probó el programa completo con los datos de `tests/datos`.
+
+## Si algo sale mal
+
+En el pull request ya fusionado, presiona **Revert** y aprueba el pull request que crea GitHub.
+
+---
+
 # Dirección nueva: ofertalista.github.io
 
 Rama `direccion-ofertalista`, 17 de diciembre de 2026.
