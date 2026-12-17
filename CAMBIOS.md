@@ -1,3 +1,46 @@
+# Rediseño v2: el sitio con la cara de las publicaciones
+
+Rama `rediseno-v2`, 17 de diciembre de 2026. Pantallas aprobadas por Daniel el 17-dic (A-016, hero A): https://claude.ai/artifact/Nm4eDe8SsPrhUG3hTWiTEP
+
+## Por qué
+
+Daniel pidió que el sitio siga el estilo de las dos publicaciones de LinkedIn (foto realista en duotono, cifra gigante, banda lima) y su prompt «Editorial procurement intelligence»: una marca con carácter editorial, datos reales y la funcionalidad por encima de la decoración.
+
+## Qué cambió
+
+| Qué | Dónde |
+|---|---|
+| Portada nueva: hero con el titular «Las oportunidades del Estado, antes que tu competencia», una foto suave de un reloj dentro del símbolo del logo, que queda detrás de la cifra del día en el cuarto lima; oportunidad destacada real | `docs/index.html`, `docs/lista.js` |
+| Explorador: pestañas por rubro con sus conteos, búsqueda, región, modalidad, orden (cierre, monto, publicadas recién), atajos «Cierran hoy» y «Solo Postular», filas que se abren en el lugar y «Mostrar 10 más» | `docs/index.html`, `docs/lista.js` |
+| Mapa de Chile propio: una franja por región, de norte a sur, con las compras abiertas; filtro por modalidad y botón que lleva al explorador con esa región | `docs/lista.js`, `docs/estilo.css` |
+| «Cómo funciona» sin números 1-2-3: compras revisadas en la última actualización, compras abiertas y dos compras reales como ejemplo del correo | `docs/index.html`, `docs/lista.js` |
+| Beneficios, planes (mismos precios y condiciones), preguntas (mismo contenido) y cierre con el formulario | `docs/index.html` |
+| Estilos nuevos: verde #0B2E25, crema #EDE9DE, blanco cálido #FAF9F5, negro #0E0E0E y lima #D8FF35; Barlow Condensed para titulares e Instrument Sans para el texto | `docs/estilo.css` |
+| La fila de cada compra (estructura nueva, misma información y los mismos atributos para filtrar) | `fila()` en `oferta_lista/generar.py` y en `docs/lista.js` |
+| Páginas por rubro y el índice con la misma cabecera, pie y estilo | `oferta_lista/generar.py` |
+| `hoy.json` trae todas las compras abiertas (antes, hasta 100 por rubro: aseo mostraba 100 de 107) y `revisadas`, cuántas compras leyó la última actualización | `datos_portada()` en `oferta_lista/generar.py`; `publicar()` y `solo_paginas()` en `oferta_lista/main.py` |
+| Fotos en duotono de `02 LinkedIn › Fotos`, reducidas para la web (una por sección). La del hero va en un duotono suave (sombras verde aclarado, luces casi crema, poco contraste) para que no compita con el titular ni con la cifra: pedido de Daniel el 17-dic, que encontró invasiva la foto del escenario | `docs/fotos/` |
+| Barlow Condensed 700 y 800 (subconjunto latino, licencia OFL) | `docs/fuentes/` |
+| Cuatro pruebas nuevas: `revisadas` en la portada, lista completa, la fila igual en Python y JavaScript, y fotos y letras que existen | `tests/test_oferta_lista.py` |
+| Capturas nuevas | `capturas/` |
+| La guía de marca queda con su estilo de antes | `docs/marca/guia.css`, `docs/marca/index.html` |
+
+No cambiaron la consulta a Mercado Público, los filtros por rubro, el workflow, el ticket, `docs/google191db4a9238edaf8.html` ni los datos de `data/`. El logo es el mismo. La guía de marca (`docs/marca/index.html`) se ve igual que antes: usa `docs/marca/guia.css`, una copia de los estilos anteriores, y `docs/marca/colores.css`; el sitio ya no usa ninguno de los dos.
+
+## Pruebas
+
+`python -m unittest discover -s tests`: 33 de 33 (29 anteriores y 4 nuevas). Además, en Chrome con los datos del 17-dic 00:24, a 1440, 1024, 768 y 390 px: sin errores en la consola, sin desborde horizontal, pestañas, búsqueda, región, modalidad, orden, atajos, fila abierta con enlace a la ficha y botón para copiar el código, «Mostrar 10 más», mapa con su filtro y su botón al explorador, página de aseo con sus filtros, y con «reducir movimiento» activado.
+
+## Antes de fusionar
+
+El bot actualiza `docs/oportunidades/` varias veces al día. Si GitHub avisa de un conflicto en esos archivos, pídele a Claude que traiga lo último de `main` y vuelva a generar las páginas con `python -m oferta_lista.main --solo-paginas` antes de fusionar.
+
+## Si algo sale mal
+
+En el pull request ya fusionado, presiona **Revert** y aprueba el pull request que crea GitHub. La siguiente actualización del bot vuelve a generar las páginas por rubro.
+
+---
+
 # Actualización diaria más robusta
 
 Rama `robustez-diaria`, 16 de diciembre de 2026.
