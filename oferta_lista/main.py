@@ -96,9 +96,18 @@ def publicar(raiz, rubros, abiertas, ahora, cfg, revisadas=None):
     minimas = cfg.get("horas_minimas") or {}
     por_rubro = {r.id: [op for op in abiertas if r.id in op["rubros"]] for r in rubros}
     for r in rubros:
-        guardar(carpeta / f"{r.id}.html", generar.pagina_rubro(r, por_rubro[r.id], rubros, ahora, minimas))
+        # Una página por región del rubro (T-18): las 16 siempre, aunque hoy no tengan compras.
+        por_region = {reg: [op for op in por_rubro[r.id] if generar.region_corta(op.get("region")) == reg]
+                      for reg in generar.REGIONES}
+        conteos_region = {reg: len(v) for reg, v in por_region.items()}
+        guardar(carpeta / f"{r.id}.html",
+                generar.pagina_rubro(r, por_rubro[r.id], rubros, ahora, minimas, conteos_region=conteos_region))
+        for reg, lista in por_region.items():
+            guardar(carpeta / generar.archivo_region(r.id, reg),
+                    generar.pagina_rubro(r, lista, rubros, ahora, minimas, region=reg, conteos_region=conteos_region))
     conteos = {k: len(v) for k, v in por_rubro.items()}
     guardar(carpeta / "index.html", generar.pagina_indice(rubros, conteos, ahora))
+    guardar(raiz / "docs" / "privacidad" / "index.html", generar.pagina_privacidad(rubros))
     datos = generar.datos_portada(rubros, por_rubro, ahora, horas_minimas=minimas, revisadas=revisadas)
     guardar(carpeta / "hoy.json", json.dumps(datos, ensure_ascii=False, separators=(",", ":")))
     return por_rubro

@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ofertalista.github.io/oferta-lista/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/aseo.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/produccion-eventos.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/aseo.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/produccion-eventos-arica-y-parinacota.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/produccion-eventos-tarapaca.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/produccion-eventos-antofagasta.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/produccion-eventos-atacama.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/produccion-eventos-coquimbo.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/produccion-eventos-valparaiso.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/produccion-eventos-metropolitana.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/produccion-eventos-o-higgins.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/produccion-eventos-maule.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/produccion-eventos-nuble.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/produccion-eventos-biobio.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/produccion-eventos-araucania.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/produccion-eventos-los-rios.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/produccion-eventos-los-lagos.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/produccion-eventos-aysen.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/produccion-eventos-magallanes.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/aseo-arica-y-parinacota.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/aseo-tarapaca.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/aseo-antofagasta.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/aseo-atacama.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/aseo-coquimbo.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/aseo-valparaiso.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/aseo-metropolitana.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/aseo-o-higgins.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/aseo-maule.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/aseo-nuble.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/aseo-biobio.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/aseo-araucania.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/aseo-los-rios.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/aseo-los-lagos.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/aseo-aysen.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/aseo-magallanes.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/privacidad/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>

@@ -1,3 +1,34 @@
+# Páginas por región, privacidad y una línea para preguntar (T-18, T-13, T-34)
+
+Rama `regiones-privacidad`, 17 de diciembre de 2026. Plan para crecer (A-028), con el sí de Daniel del 17-dic a las 20:12.
+
+## Por qué
+
+- **Páginas por región (T-18):** una pyme busca en Google «compras de aseo en Valparaíso». Hoy no tenemos una página para eso. Ahora hay una por rubro y región: 2 rubros por 16 regiones, 32 páginas que se rehacen cada mañana con el resto.
+- **Privacidad (T-13):** con la medición de visitas y más inscritos, el sitio dice en simple qué datos guardamos, para qué y cómo darse de baja. Sin nombres ni correos personales.
+- **Pregúntanos (T-34):** Daniel lo quiere «chiquitito, que no moleste»: una sola línea de texto chico bajo la lista, «¿Dudas con unas bases? Mándanos el código y te respondemos por escrito, sin costo», con enlace al formulario.
+
+## Qué cambió
+
+| Qué | Dónde |
+|---|---|
+| Lista de las 16 regiones (nombre corto del sitio), `slug()` y `archivo_region()`: `aseo-valparaiso.html`, `aseo-o-higgins.html`… | `oferta_lista/generar.py` |
+| `pagina_rubro()` acepta `region`: título, h1, descripción y `canonical` de la región; la lista trae solo esa región | `oferta_lista/generar.py` |
+| Franja chica «Por región» con las 16 regiones y cuántas compras tiene cada una, en la página del rubro y en las de región (la actual marcada) | `regiones_html()` en `oferta_lista/generar.py`; `docs/estilo.css` |
+| `publicar()` escribe las 32 páginas siempre, aunque una región no tenga compras ese día (muestran el aviso de lista vacía) | `oferta_lista/main.py` |
+| Página de privacidad en `docs/privacidad/`, generada con la misma plantilla (sin pestañas de rubro) y enlazada en el pie de todas las páginas | `pagina_privacidad()` y `_pagina(…, ruta, en_oportunidades)` en `oferta_lista/generar.py`; `docs/index.html` |
+| Línea «¿Dudas con unas bases?» bajo la lista, en la portada y en las páginas de rubro y región | `PREGUNTA` en `oferta_lista/generar.py`; `docs/index.html`; `docs/estilo.css` |
+| Sitemap con las 32 páginas por región y la de privacidad | `docs/sitemap.xml` |
+| Cuatro pruebas nuevas | `tests/test_oferta_lista.py` |
+
+Las 32 páginas por región y la de privacidad van en la rama con los datos del 17-dic 16:58. Las páginas por rubro que ya existían no se regeneran aquí, para no chocar con las corridas del bot: la primera corrida después de fusionar las rehace todas (con la franja «Por región» y la línea para preguntar). El workflow agrega `docs/oportunidades`, así que las páginas por región quedan al día cada mañana; `docs/privacidad/` no cambia entre corridas. No cambian la consulta a la API, los filtros, el workflow, el ticket ni `docs/google191db4a9238edaf8.html`.
+
+## Pruebas
+
+`python -m unittest discover -s tests`: 44 de 44. Con los datos del 17-dic 16:58 en Chrome sin ventana a 1440 y 390 px: portada, `aseo-valparaiso.html` (16 compras, todas de Valparaíso) y privacidad, sin errores en la consola ni desborde.
+
+---
+
 # Medir las visitas del sitio (T-17)
 
 Rama `medicion-visitas`, 17 de diciembre de 2026. Aprobado por Daniel en A-028.

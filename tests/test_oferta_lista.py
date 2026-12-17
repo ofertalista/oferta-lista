@@ -248,6 +248,31 @@ class TestProcesoCompleto(unittest.TestCase):
         self.assertNotIn('data-vacio hidden', pagina)
         self.assertNotIn("data-filtros", pagina)
 
+    def test_paginas_por_region(self):
+        """T-18: 16 páginas por rubro, cada una solo con las compras de su región."""
+        carpeta = self.tmp / "docs" / "oportunidades"
+        rubros = [Rubro(k, v) for k, v in self.cfg["rubros"].items()]
+        for r in rubros:
+            general = (carpeta / f"{r.id}.html").read_text("utf-8")
+            self.assertIn('class="por-region"', general)
+            for reg in generar.REGIONES:
+                archivo = carpeta / generar.archivo_region(r.id, reg)
+                self.assertTrue(archivo.exists(), archivo.name)
+                pagina = archivo.read_text("utf-8")
+                self.assertIn(f'href="{generar.SITIO}oportunidades/{archivo.name}"', pagina)
+                self.assertIn('aria-current="page">' + generar.e(reg) + " <span>", pagina)
+                regiones = set(re.findall(r'class="op[^"]*"[^>]*data-region="([^"]*)"', pagina))
+                self.assertLessEqual(regiones, {generar.e(reg)}, archivo.name)
+
+    def test_privacidad(self):
+        """T-13: la página de privacidad sale con el resto, sin datos personales y con enlaces que funcionan desde su carpeta."""
+        pagina = (self.tmp / "docs" / "privacidad" / "index.html").read_text("utf-8")
+        self.assertIn("Cloudflare Web Analytics", pagina)
+        self.assertIn('href="../oportunidades/aseo.html"', pagina)
+        self.assertNotIn('class="pestanas"', pagina)
+        for prohibido in ("dmotles", "@gmail.com", "Daniel"):
+            self.assertNotIn(prohibido, pagina)
+
     def test_solo_paginas_no_toca_los_datos(self):
         carpeta = self.tmp / "docs" / "oportunidades"
         antes = {p.name: p.read_text("utf-8") for p in carpeta.iterdir()}
@@ -299,6 +324,20 @@ class TestDireccion(unittest.TestCase):
     def test_paginas_sin_la_direccion_vieja(self):
         for archivo in [*(RAIZ / "docs").rglob("*.html"), RAIZ / "docs" / "sitemap.xml"]:
             self.assertNotIn("dmotles95-png.github.io", archivo.read_text("utf-8"), archivo.name)
+
+    def test_slug_de_regiones(self):
+        self.assertEqual(generar.slug("O'Higgins"), "o-higgins")
+        self.assertEqual(generar.slug("Ñuble"), "nuble")
+        self.assertEqual(generar.slug("Los Ríos"), "los-rios")
+        self.assertEqual(len({generar.slug(r) for r in generar.REGIONES}), 16)
+
+    def test_sitemap_con_regiones_y_privacidad(self):
+        texto = (RAIZ / "docs" / "sitemap.xml").read_text("utf-8")
+        cfg = cargar_json(RAIZ / "config" / "rubros.json", None)
+        for rubro_id in cfg["rubros"]:
+            for reg in generar.REGIONES:
+                self.assertIn(f"{generar.SITIO}oportunidades/{generar.archivo_region(rubro_id, reg)}", texto)
+        self.assertIn(f"{generar.SITIO}privacidad/", texto)
 
     def test_sitemap_usa_el_sitio(self):
         direcciones = re.findall(r"<loc>([^<]+)</loc>", (RAIZ / "docs" / "sitemap.xml").read_text("utf-8"))
