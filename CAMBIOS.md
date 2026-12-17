@@ -1,3 +1,35 @@
+# Aseo: separar servicio e insumos (T-11)
+
+Rama `servicio-insumos`, 17 de diciembre de 2026. Va encima de `llamado-numero` (pull request #9): al fusionarla se fusionan las dos.
+
+## Por qué
+
+En aseo se mezclan dos negocios distintos: empresas que prestan el servicio (aseo, fumigación, sanitización, limpieza de fosas) y empresas que venden insumos (artículos de aseo, papel, jabón, bolsas). Para un prospecto de servicio, una compra de insumos es ruido, y al revés.
+
+## La regla
+
+En `config/rubros.json`, aseo tiene `subtipos`: servicio e insumos. Gana el término «fuerte» que aparece **primero** en el nombre (servicio, contratación, mano de obra; o insumos, artículos, útiles, materiales, bolsas, papel, jabón, alcohol gel…); si el nombre no trae ninguno, la descripción; si tampoco, los de «apoyo» (fumigación, desratización, sanitización, limpieza, aseo…), que cuentan como servicio. Así, «Insumos de aseo para el Servicio de Alimentación» es insumos y «Adquisición de servicio de limpieza de fosas» es servicio. Con los datos del 17-dic 09:49: 66 de servicio y 45 de insumos de 111, sin ninguna sin clasificar, revisadas una por una.
+
+## Qué cambió
+
+| Qué | Dónde |
+|---|---|
+| La regla y sus términos | `config/rubros.json` (`subtipos` de aseo); `Rubro.subtipo()` en `oferta_lista/filtros.py` |
+| Cada compra de aseo guarda `subtipo` (`servicio` o `insumos`) en `data/oportunidades.json`, también al rehacer las páginas | `con_subtipo()` en `oferta_lista/main.py` |
+| Página de aseo: filtro «Qué piden» (Todo, Servicio, Insumos); el buscador pasa a su propia fila | `filtros_html()` y `fila()` en `oferta_lista/generar.py`; `docs/lista.js`; `docs/estilo.css` |
+| Portada: en aseo aparecen dos atajos más, «Servicio 66» e «Insumos 41», junto a «Cierran hoy» y «Solo «Postular»». Tocar el elegido lo suelta; «Limpiar filtros» los suelta; en eventos no aparecen | `explorador()` en `docs/lista.js`; `docs/estilo.css` |
+| `hoy.json` lleva los subtipos del rubro y el de cada compra de aseo | `datos_portada()` en `oferta_lista/generar.py` |
+| El resumen de aseo (`resumenes/`) va en dos partes, Servicio e Insumos, cada una con hasta 15 compras | `resumen_texto()` en `oferta_lista/generar.py` |
+| Dos pruebas nuevas | `tests/test_oferta_lista.py` |
+
+No cambian la consulta a la API, el filtro de rubros, el workflow, el ticket ni `docs/google191db4a9238edaf8.html`. Las instrucciones del agente diario no cambian: si Daniel quiere que la prospección cruce cada empresa con su subtipo, se cambia la tarea con su sí.
+
+## Pruebas
+
+`python -m unittest discover -s tests`: 40 de 40. Con los datos del 17-dic 09:49 en Chrome sin ventana a 1440 y 390 px: «Servicio 66» filtra 66 de 107 e «Insumos 41» filtra 41; tocar de nuevo suelta el filtro; en eventos no aparecen; sin errores en la consola ni desborde. La página de aseo filtra con «Qué piden» (41 de 107 con Insumos) y la de eventos queda igual.
+
+---
+
 # Compra Ágil: el número del llamado y la descripción (T-30)
 
 Rama `llamado-numero`, 17 de diciembre de 2026.

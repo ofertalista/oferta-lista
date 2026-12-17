@@ -131,7 +131,19 @@
         "instrumental quirurgico",
         "enfardadora",
         "enfardadoras"
-      ]
+      ],
+      "subtipos": {
+        "_nota": "Separa servicio de insumos (T-11). Gana el término «fuerte» que aparece primero en el nombre; si no hay, en la descripción; si tampoco, los de «apoyo» (servicio). Sin calce queda sin tipo y se ve en los dos filtros.",
+        "servicio": {
+          "nombre": "Servicio",
+          "fuertes": ["servicio", "servicios", "contratacion", "contratar", "mano de obra"],
+          "apoyo": ["fumigacion", "desratizacion", "desratizado", "desinsectacion", "desintectacion", "sanitizacion", "control de plagas", "hidrolavado", "mantencion", "limpieza", "aseo"]
+        },
+        "insumos": {
+          "nombre": "Insumos",
+          "fuertes": ["insumo", "insumos", "articulo", "articulos", "util", "utiles", "material", "materiales", "producto", "productos", "kit", "bolsa", "bolsas", "toalla", "toallas", "papel", "servilletas", "jabon", "alcohol gel", "gel", "detergente", "cloro", "desinfectante", "herbicida", "herbicidad", "abarrotes", "gift card", "dispensador", "dispensadores", "quimicos", "para limpieza", "para la limpieza", "para fumigacion"]
+        }
+      }
     }
   }
 }

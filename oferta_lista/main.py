@@ -114,6 +114,18 @@ def con_enlace(ops, cfg):
     return ops
 
 
+def con_subtipo(ops, rubros):
+    """Servicio o insumos en aseo (T-11): lo decide el rubro que tiene subtipos en config/rubros.json."""
+    for op in ops:
+        tipos = [r.subtipo(op) for r in rubros if r.subtipos and r.id in (op.get("rubros") or {})]
+        tipos = [t for t in tipos if t]
+        if tipos:
+            op["subtipo"] = tipos[0]
+        else:
+            op.pop("subtipo", None)
+    return ops
+
+
 def solo_paginas(raiz, cfg, ahora=None):
     """Rehace las páginas con lo último guardado en data/. La fecha que muestran es la de esos datos."""
     estado = cargar_json(raiz / "data" / "estado.json", {})
@@ -121,7 +133,8 @@ def solo_paginas(raiz, cfg, ahora=None):
     if not ahora:
         return None
     rubros = [Rubro(k, v) for k, v in cfg["rubros"].items()]
-    return publicar(raiz, rubros, con_enlace(cargar_json(raiz / "data" / "oportunidades.json", []), cfg), ahora, cfg,
+    ops = con_subtipo(con_enlace(cargar_json(raiz / "data" / "oportunidades.json", []), cfg), rubros)
+    return publicar(raiz, rubros, ops, ahora, cfg,
                     estado.get("nuevas_revisadas"))
 
 
@@ -171,6 +184,7 @@ def procesar(raiz, fuente, ahora, cfg):
         abiertas.append(op)
 
     abiertas.sort(key=lambda o: (o.get("cierre") or "9999", o["codigo"]))
+    con_subtipo(abiertas, rubros)
     guardar(raiz / "data" / "oportunidades.json", abiertas)
 
     por_rubro = publicar(raiz, rubros, abiertas, ahora, cfg, len(nuevas))

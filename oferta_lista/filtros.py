@@ -21,6 +21,11 @@ class Rubro:
         self.fuertes = [_patron(t) for t in datos.get("fuertes", [])]
         self.incluir = [_patron(t) for t in datos.get("incluir", [])]
         self.excluir = [_patron(t) for t in datos.get("excluir", [])]
+        # Subtipos (por ahora solo aseo: servicio o insumos, T-11)
+        sub = {k: v for k, v in (datos.get("subtipos") or {}).items() if isinstance(v, dict)}
+        self.subtipos = {k: v.get("nombre") or k.capitalize() for k, v in sub.items()}
+        self._sub_fuertes = [(k, _patron(t)[1]) for k, v in sub.items() for t in v.get("fuertes", [])]
+        self._sub_apoyo = [(k, _patron(t)[1]) for k, v in sub.items() for t in v.get("apoyo", [])]
 
     def todos_los_terminos(self):
         return self.fuertes + self.incluir
@@ -42,6 +47,21 @@ class Rubro:
                     puntaje += peso_resto
                     encontrados.append(termino)
         return (puntaje, encontrados) if puntaje else None
+
+
+    def subtipo(self, op):
+        """Servicio o insumos (o lo que diga config/rubros.json). Gana el término «fuerte» que aparece primero en el
+        nombre, después en la descripción; si no hay, los de «apoyo». Sin calce devuelve ""."""
+        if not self.subtipos:
+            return ""
+        titulo = normalizar(op.get("nombre"))
+        resto = normalizar(" ".join([op.get("descripcion") or ""] + list(op.get("productos") or [])))
+        for lista in (self._sub_fuertes, self._sub_apoyo):
+            for texto in (titulo, resto):
+                calces = [(m.start(), -len(m.group(0)), k) for k, p in lista for m in [p.search(texto)] if m]
+                if calces:
+                    return min(calces)[2]
+        return ""
 
 
 def prefiltro_nombre(nombre, rubros):
