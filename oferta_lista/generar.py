@@ -11,6 +11,10 @@ MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "
 
 SITIO = "https://ofertalista.github.io/oferta-lista/"
 FORMULARIO = "https://docs.google.com/forms/d/e/1FAIpQLScutPZaN6u9BPjESEaiCnEQ6wfg-EMu_vJ6bNJPMdN9sow_LQ/viewform"
+
+# Medición de visitas (T-17, A-028): Cloudflare Web Analytics, gratis y sin cookies.
+# El token no es secreto: va visible en cada página.
+MEDICION = '<!-- Cloudflare Web Analytics --><script type=\'module\' src=\'https://static.cloudflareinsights.com/beacon.min.js\' data-cf-beacon=\'{"token": "13700f5883ea472d835d980b1e4a2664"}\'></script><!-- End Cloudflare Web Analytics -->'
 FUENTE = "Fuente: Dirección ChileCompra, con datos de la API pública de Mercado Público."
 INDEPENDIENTE = "Oferta Lista es un servicio independiente. No es parte de ChileCompra ni de Mercado Público."
 ANCHO_LOGO, ALTO_LOGO = 170, 26
@@ -216,6 +220,7 @@ def _pagina(titulo, cuerpo, actual, rubros, descripcion):
 <div class="pie-texto"><p>{e(AVISO)}</p><p>{e(FUENTE)} {e(INDEPENDIENTE)}</p></div>
 </div></footer>
 <script src="../lista.js" defer></script>
+{MEDICION}
 </body>
 </html>
 """
