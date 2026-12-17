@@ -1,11 +1,5 @@
 Resumen de Aseo y limpieza — 2026-12-17
-113 oportunidades abiertas; se muestran 15, por fecha de cierre.
-
-- [No postular] SERVICIO DE LIMPIEZA DE PISCINA
-  Compra Ágil · I MUNICIPALIDAD DE PUTAENDO · Región de Valparaíso
-  Cierra en 1 horas (jue 17 dic, 12:30) · $1.000.000 · Código 2626-789-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=2626-789-COT26
+115 oportunidades abiertas; se muestran 15, por fecha de cierre.
 
 - [No postular] ALCOHOL GEL Y JABON DESINFECTANTE PROGRAMA SALUD RESPIRATORIOA
   Compra Ágil · Corporación Municipal de Des.Social C de Tango · Región Metropolitana de Santiago
@@ -51,32 +45,32 @@ Resumen de Aseo y limpieza — 2026-12-17
 
 - [No postular] SERVICIO DE FUMIGACIÓN Y DESRRATIZADO
   Compra Ágil · Juzgado de Garantia de La Calera · Región de Valparaíso
-  Cierra en 3 horas (jue 17 dic, 15:10) · $600.000 · Código 682935-37-COT26
-  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 2 horas (jue 17 dic, 15:10) · $600.000 · Código 682935-37-COT26
+  Motivo: Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=682935-37-COT26
 
 - [No postular] C.P.F TALCA//ADQUISICION DE ARTICULOS DE HIGIENE Y ASEO PERSONAL  PARA EL PROGRAMA CRECIENDO JUNTOS.
   Compra Ágil · Dirección Regional de Gendarmeria - Talca · Región del Maule
-  Cierra en 3 horas (jue 17 dic, 15:30) · $550.000 · Código 1391-821-COT26
-  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 2 horas (jue 17 dic, 15:30) · $550.000 · Código 1391-821-COT26
+  Motivo: Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1391-821-COT26
 
 - [No postular] Limpieza desinfección y cloración de estanques Postas Rurales Huasco
   Compra Ágil · I MUNICIPALIDAD DE HUASCO · Región de Atacama
-  Cierra en 3 horas (jue 17 dic, 15:30) · $700.000 · Código 3740-260-COT26
-  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 2 horas (jue 17 dic, 15:30) · $700.000 · Código 3740-260-COT26
+  Motivo: Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=3740-260-COT26
 
 - [No postular] LIMPIEZA, ORDENAMIENTO, DESINFECCION, DESINTECTACION, DESRATIZACION Y HABILITACION DE BODEGA  DE ARCHIVO SEGUN TERMINOS DE REF. VISITA A TERRENO OBLIGATORIA ENVIAR COTIZACION FORMAL Y DATOS PROVEEDOR
   Compra Ágil · SECRETARIA REGIONAL MINISTERIAL DE EDUCACION V REGIÓN · Región de Valparaíso
-  Cierra en 3 horas (jue 17 dic, 15:30) · $800.000 · Código 950-124-COT26
-  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 2 horas (jue 17 dic, 15:30) · $800.000 · Código 950-124-COT26
+  Motivo: Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=950-124-COT26
 
 - [No postular] LIMPIEZA CAMARAS DESGRASADORAS EN COSAM ALERCE
   Compra Ágil · SERVICIO SALUD DEL RELONCAVI · Región de los Lagos
-  Cierra en 3 horas (jue 17 dic, 15:45) · $654.500 · Código 1057536-1668-COT26
-  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 2 horas (jue 17 dic, 15:45) · $654.500 · Código 1057536-1668-COT26
+  Motivo: Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1057536-1668-COT26
 
 - [No postular] REPAS: ARTICULOS DE ASEO INVENTARIO DICIEMBRE
@@ -90,6 +84,12 @@ Resumen de Aseo y limpieza — 2026-12-17
   Cierra en 3 horas (jue 17 dic, 16:00) · $250.000 · Código 2069-3180-COT26
   Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2069-3180-COT26
+
+- [No postular] CA-5546: Servicio de fumigación y desratización de sus dependencias del SII DR Copiapó
+  Compra Ágil · SERVICIO DE IMPUESTOS INTERNOS DIRECCION · Región de Atacama
+  Cierra en 3 horas (jue 17 dic, 16:00) · $1.000.000 · Código 2172-32-COT26
+  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=2172-32-COT26
 
 Fuente: Dirección ChileCompra, con datos de la API pública de Mercado Público.
 Oferta Lista es un servicio independiente. No es parte de ChileCompra ni de Mercado Público.

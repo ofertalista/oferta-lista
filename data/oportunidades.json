@@ -1,59 +1,5 @@
 [
  {
-  "codigo": "1035206-216-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Servicio de alimentación para ceremonia de certificación de cursos de capacitación",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "CENTRO DE FORMACION TECNICA ESTATAL DE LA REGION DE VALPARAISO",
-  "region": "Región de Valparaíso",
-  "comuna": "",
-  "monto": 1400000,
-  "moneda": "CLP",
-  "publicada": "2026-12-16T12:16:00-03:00",
-  "cierre": "2026-12-17T12:30:00-03:00",
-  "ofertas": 0,
-  "llamado": "1",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1035206-216-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "ceremonia"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "2626-789-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE LIMPIEZA DE PISCINA",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE PUTAENDO",
-  "region": "Región de Valparaíso",
-  "comuna": "",
-  "monto": 1000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-16T12:20:00-03:00",
-  "cierre": "2026-12-17T12:30:00-03:00",
-  "ofertas": 0,
-  "llamado": "1",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2626-789-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
   "codigo": "1233604-58-COT26",
   "tipo": "Compra Ágil",
   "nombre": "Servicio de animación para actividad de muestra escénica corporación cultural 2026",
@@ -463,7 +409,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1391-821-COT26",
@@ -491,7 +437,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3740-260-COT26",
@@ -519,7 +465,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "950-124-COT26",
@@ -548,7 +494,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1057536-1668-COT26",
@@ -575,7 +521,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3265-232-COT26",
@@ -602,7 +548,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1411-1817-COT26",
@@ -794,7 +740,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3703-593-COT26",
@@ -822,7 +768,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1252675-46-COT26",
@@ -850,7 +796,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1298355-1433-COT26",
@@ -878,7 +824,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3838-282-COT26",
@@ -906,7 +852,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4609-362-COT26",
@@ -933,7 +879,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2885-415-COT26",
@@ -1070,7 +1016,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4162-499-COT26",
@@ -1098,7 +1044,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2765-724-COT26",
@@ -1126,7 +1072,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1057539-5495-COT26",
@@ -1153,7 +1099,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1030177-131-COT26",
@@ -1182,7 +1128,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2731-1397-COT26",
@@ -1266,8 +1212,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "808-28-COT26",
@@ -1294,8 +1240,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1524816-27-COT26",
@@ -2632,6 +2578,91 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
+  "codigo": "1173437-21-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "COMPRA 2 DE BOLSAS DE BASURA PARA CET CERRADO PUERTO AYSEN",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "Centro de Educación y Trabajo Puerto Aysén",
+  "region": "Región Aysén del General Carlos Ibáñez del Campo",
+  "comuna": "",
+  "monto": 31650,
+  "moneda": "CLP",
+  "publicada": "2026-12-17T12:20:00-03:00",
+  "cierre": "2026-12-18T12:30:00-03:00",
+  "ofertas": 0,
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1173437-21-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "bolsas de basura",
+     "basura"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "2345-373-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SHOW ARTISTICO DE APERTURA DEL EVENTO DE CELEBRACIÓN DEL AÑO NUEVO DE LA MUNICIPALIDAD DE LAS CONDES,EL 31 DE DICIEMBRE DE 2026",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE LAS CONDES",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 4800000,
+  "moneda": "CLP",
+  "publicada": "2026-12-17T12:18:00-03:00",
+  "cierre": "2026-12-18T12:30:00-03:00",
+  "ofertas": 0,
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2345-373-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 8,
+    "terminos": [
+     "show artistico",
+     "evento",
+     "celebracion"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "2460-1214-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Servicio y desarrollo de Producción de Eventos para el \"Concierto de cierre Caravana Coca-cola 2026\"",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE PROVIDENCIA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 7000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-17T12:35:00-03:00",
+  "cierre": "2026-12-18T12:40:00-03:00",
+  "ofertas": 0,
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2460-1214-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "produccion de eventos",
+     "eventos"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "1079566-224-COT26",
   "tipo": "Compra Ágil",
   "nombre": "SERVICIO DE RECREACIÓN, ALIMENTACIÓN Y USO DE INSTALACIONES RECREATIVAS FIESTA NAVIDAD AÑO 2026 DESTINADA A LOS HIJOS DEL PERSONAL DE LA PREFECTURA DE CARABINEROS TALCA Y UNIDAD POL.",
@@ -2965,6 +2996,34 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
+  "codigo": "885-1045-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "La Contraloría General de la República requiere de la adquisición de artículos de aseo para la Contraloría Regional del Libertador General Bernardo O’Higgins.",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "CONTRALORIA GENERAL DE LA REPUBLICA",
+  "region": "Región del Libertador General Bernardo O´Higgins",
+  "comuna": "",
+  "monto": 2500000,
+  "moneda": "CLP",
+  "publicada": "2026-12-17T12:01:00-03:00",
+  "cierre": "2026-12-21T08:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=885-1045-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "articulos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "1143-293-COT26",
   "tipo": "Compra Ágil",
   "nombre": "INSUMOS DE ASEO - DPR BIOBIO",
@@ -2985,6 +3044,34 @@
     "puntaje": 6,
     "terminos": [
      "insumos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "2432-1104-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SOL.911/SEGURIDAD/ARTÍCULOS DE ASEO (LAZOS)/CRISTIAN CASTAÑEDA",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD ESTACION CENTRAL",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 535000,
+  "moneda": "CLP",
+  "publicada": "2026-12-17T12:39:00-03:00",
+  "cierre": "2026-12-21T09:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2432-1104-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "articulos de aseo",
      "aseo"
     ]
    }

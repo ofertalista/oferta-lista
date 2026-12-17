@@ -1,11 +1,5 @@
 Resumen de Producción de eventos — 2026-12-17
-71 oportunidades abiertas; se muestran 15, por fecha de cierre.
-
-- [No postular] Servicio de alimentación para ceremonia de certificación de cursos de capacitación
-  Compra Ágil · CENTRO DE FORMACION TECNICA ESTATAL DE LA REGION DE VALPARAISO · Región de Valparaíso
-  Cierra en 1 horas (jue 17 dic, 12:30) · $1.400.000 · Código 1035206-216-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=1035206-216-COT26
+72 oportunidades abiertas; se muestran 15, por fecha de cierre.
 
 - [No postular] Servicio de animación para actividad de muestra escénica corporación cultural 2026
   Compra Ágil · Corporación Cultural de la Ilustre Municipalidad d · Región del Maule
@@ -51,8 +45,8 @@ Resumen de Producción de eventos — 2026-12-17
 
 - [No postular] Servicios de producción artística y amplificación para actividad programa PPL
   Compra Ágil · I MUNICIPALIDAD DE RIO HURTADO · Región de Coquimbo
-  Cierra en 3 horas (jue 17 dic, 15:45) · $1.550.000 · Código 3265-232-COT26
-  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 2 horas (jue 17 dic, 15:45) · $1.550.000 · Código 3265-232-COT26
+  Motivo: Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=3265-232-COT26
 
 - [No postular] COFFE CEREMONIA DE RECONOCIMIENTO DE BONIFICACIÓN DE INCENTIVO AL RETIRO PARA DOCENTES
@@ -69,27 +63,33 @@ Resumen de Producción de eventos — 2026-12-17
 
 - [No postular] 263-2640 KIT AMPLIFICACION ARBOVIROSIS
   Compra Ágil · SERVICIO DE SALUD METROPOLITANA NORTE HOSPITAL SAN JOSE · Región Metropolitana de Santiago
-  Cierra en 4 horas (jue 17 dic, 16:10) · $6.000.000 · Código 1549-5114-COT26
-  Motivo: Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 3 horas (jue 17 dic, 16:10) · $6.000.000 · Código 1549-5114-COT26
+  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1549-5114-COT26
 
 - [No postular] Servicio de amplificación e iluminación para actividad socio comunitaria
   Compra Ágil · I MUNICIPALIDAD DE HUASCO · Región de Atacama
-  Cierra en 4 horas (jue 17 dic, 16:15) · $650.000 · Código 3703-593-COT26
-  Motivo: Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 3 horas (jue 17 dic, 16:15) · $650.000 · Código 3703-593-COT26
+  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=3703-593-COT26
 
 - [No postular] SERVICIO DE PRODUCCIÓN DE EVENTOS: ACTIVIDADES COMUNITARIAS DE LA OFICINA DE DISCAPACIDAD
   Compra Ágil · I MUNICIPALIDAD DE SANTA CRUZ · Región del Libertador General Bernardo O´Higgins
-  Cierra en 4 horas (jue 17 dic, 16:30) · $2.737.000 · Código 3838-282-COT26
-  Motivo: Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 3 horas (jue 17 dic, 16:30) · $2.737.000 · Código 3838-282-COT26
+  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=3838-282-COT26
 
 - [No postular] PRODUCCION INTEGRAL SHOW NAVIDEÑO
   Compra Ágil · I MUNICIPALIDAD DE CHILE CHICO · Región Aysén del General Carlos Ibáñez del Campo
-  Cierra en 4 horas (jue 17 dic, 16:45) · $7.000.000 · Código 4609-362-COT26
-  Motivo: Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 3 horas (jue 17 dic, 16:45) · $7.000.000 · Código 4609-362-COT26
+  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=4609-362-COT26
+
+- [No postular] SERVICIO DE AMPLIFICACION
+  Compra Ágil · I MUNICIPALIDAD DE PUYEHUE · Región de los Lagos
+  Cierra en 4 horas (jue 17 dic, 16:52) · $1.600.000 · Código 2885-415-COT26
+  Motivo: Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=2885-415-COT26
 
 Fuente: Dirección ChileCompra, con datos de la API pública de Mercado Público.
 Oferta Lista es un servicio independiente. No es parte de ChileCompra ni de Mercado Público.
