@@ -203,7 +203,7 @@ def _pagina(titulo, cuerpo, actual, rubros, descripcion):
 <a class="saltar" href="#contenido">Ir al contenido</a>
 <header class="cabecera"><div class="contenedor">
 <a class="marca" href="../">{_logo("logo-fondo-oscuro.svg")}</a>
-<nav class="menu" aria-label="Principal"><a href="./" aria-current="true">Oportunidades</a><a href="../#mapa">Mapa</a><a href="../#como">Cómo funciona</a><a href="../#planes">Planes</a><a href="../#preguntas">Preguntas</a></nav>
+<nav class="menu" aria-label="Principal"><a href="./" aria-current="true">Oportunidades</a><a href="../#mapa">Regiones</a><a href="../#como">Cómo funciona</a><a href="../#planes">Planes</a><a href="../#preguntas">Preguntas</a></nav>
 <a class="boton lima chico" href="{FORMULARIO}">Resumen gratis</a>
 </div></header>
 <main class="pagina contenedor" id="contenido">

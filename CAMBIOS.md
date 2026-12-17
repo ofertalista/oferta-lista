@@ -1,3 +1,31 @@
+# Portada compacta: menos scroll, buscar y encontrar simple
+
+Rama `sitio-compacto`, 17 de diciembre de 2026. Pedido de Daniel (02:47): todo más chico y con menos información, porque distrae y hay que scrollear mucho; franjas en vez de bloques enteros, sin perder la esencia ni el diseño.
+
+## Qué cambió
+
+| Qué | Dónde |
+|---|---|
+| Hero en franja: titular de hasta 46 px en dos líneas, una bajada, un botón y el símbolo de 220 px con la cifra del día. En el teléfono, sin el símbolo | `docs/index.html`, `docs/estilo.css` |
+| La destacada pasa a una franja verde de una línea sobre la lista (nombre, monto, cierre y ficha) | `docs/estilo.css` |
+| Explorador más denso: rubros como dos botones chicos, filtros en una fila sin títulos, filas más bajas (el nombre corta en 2 líneas y se lee entero al abrir) | `docs/index.html`, `docs/estilo.css` |
+| El mapa pasa a una franja de 16 regiones de norte a sur, con su cifra; al tocar una, la lista se filtra por esa región | `mapa()` en `docs/lista.js`, `docs/estilo.css` |
+| «Cómo funciona» en tres cifras en una línea (revisadas, abiertas, lunes); sin el ejemplo de correo ni las fichas | `docs/index.html`, `docs/lista.js` |
+| Se saca «Por qué Oferta Lista» (repetía lo de arriba) y su foto | `docs/index.html` |
+| Planes en cuatro tarjetas chicas en una fila; el lanzamiento va junto al título | `docs/index.html`, `docs/estilo.css` |
+| Preguntas en dos columnas, todas cerradas («¿Cómo pago?» y «¿Puedo cancelar?» quedan en una) | `docs/index.html`, `docs/estilo.css` |
+| Cierre en una franja verde con la foto del edificio a un lado | `docs/index.html`, `docs/estilo.css` |
+| El menú dice «Regiones» en vez de «Mapa» (también en las páginas por rubro, desde la próxima corrida) | `docs/index.html`, `oferta_lista/generar.py` |
+| La prueba de fotos cuenta 2 en la portada | `tests/test_oferta_lista.py` |
+
+Alto de la portada con los datos del 17-dic 00:24: de 9.102 a 3.873 px en computador (1440 px de ancho) y de 14.851 a 6.584 px en el teléfono (390 px). No cambian los textos legales, los precios, el formulario, los datos, el workflow, el ticket ni `docs/google191db4a9238edaf8.html`.
+
+## Pruebas
+
+`python -m unittest discover -s tests`: 36 de 36; 37 de 37 después de rebasar sobre el arreglo #7. En Chrome sin ventana a 1440 y 390 px: sin errores en la consola ni desborde horizontal; tocar una región filtra la lista, la búsqueda y «Limpiar filtros» funcionan, y la página de aseo se ve bien con las filas nuevas.
+
+---
+
 # Arreglo: la actualización diaria se caía con el llamado de las Compras Ágiles
 
 Rama `arreglo-llamado`, 17 de diciembre de 2026.

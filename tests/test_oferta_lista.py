@@ -349,7 +349,7 @@ class TestRediseno(unittest.TestCase):
         srcset = [r for grupo in re.findall(r'srcset="([^"]+)"', portada) for r in re.findall(r"(fotos/\S+)", grupo)]
         for ruta in re.findall(r'src="(fotos/[^"]+)"', portada) + srcset + re.findall(r'url\("(fuentes/[^"]+)"\)', estilo):
             self.assertTrue((RAIZ / "docs" / ruta).exists(), ruta)
-        self.assertEqual(len(re.findall(r'src="fotos/', portada)), 3)
+        self.assertEqual(len(re.findall(r'src="fotos/', portada)), 2)
         for pieza in ('id="pestanas"', 'id="filtros"', 'id="lista"', 'id="regiones"', 'id="destacada"', "Fuente: Dirección ChileCompra",
                       "No es parte de ChileCompra ni de Mercado Público", "docs.google.com/forms", "$14.990", "$39.990", "$49.990", "$9.990"):
             self.assertIn(pieza, portada)
