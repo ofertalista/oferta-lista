@@ -1,3 +1,26 @@
+# Medir las visitas del sitio (T-17)
+
+Rama `medicion-visitas`, 17 de diciembre de 2026. Aprobado por Daniel en A-028.
+
+## Por qué
+
+Hoy no sabemos cuánta gente entra al sitio ni desde dónde llega. Sin ese dato no se puede saber qué canal (correo, LinkedIn, aliados) trae inscritos. Se usa Cloudflare Web Analytics: es gratis, no usa cookies ni guarda nada en el navegador del visitante, así que no hace falta aviso de cookies. La cuenta es de listafacil911 y el sitio registrado es `ofertalista.github.io`.
+
+## Qué cambió
+
+| Qué | Dónde |
+|---|---|
+| El código de medición (`MEDICION`, con el token del sitio; el token no es secreto: va visible en la página) | `oferta_lista/generar.py`, antes de `</body>` en la plantilla de las páginas por rubro y del índice de oportunidades |
+| El mismo código en la portada | `docs/index.html`, antes de `</body>` |
+
+Las páginas de `docs/oportunidades/` no se regeneran en esta rama, para no chocar con las corridas del bot: la primera corrida después de fusionar las rehace con el código. No cambian la consulta a la API, los filtros, el workflow, el ticket ni `docs/google191db4a9238edaf8.html`.
+
+## Pruebas
+
+`python -m unittest discover -s tests`: 40 de 40. Con `--solo-paginas` en una copia, las tres páginas de `docs/oportunidades/` quedan con el código una sola vez y sin otro cambio.
+
+---
+
 # Aseo: separar servicio e insumos (T-11)
 
 Rama `servicio-insumos`, 17 de diciembre de 2026. Va encima de `llamado-numero` (pull request #9): al fusionarla se fusionan las dos.
