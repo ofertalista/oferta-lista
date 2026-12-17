@@ -77,7 +77,7 @@ def recoger(fuente, cfg, rubros, ahora, errores):
     return nuevas
 
 
-def publicar(raiz, rubros, abiertas, ahora, cfg):
+def publicar(raiz, rubros, abiertas, ahora, cfg, revisadas=None):
     """Escribe docs/oportunidades/: una página por rubro, el índice y los datos de la portada."""
     carpeta = raiz / "docs" / "oportunidades"
     minimas = cfg.get("horas_minimas") or {}
@@ -86,7 +86,7 @@ def publicar(raiz, rubros, abiertas, ahora, cfg):
         guardar(carpeta / f"{r.id}.html", generar.pagina_rubro(r, por_rubro[r.id], rubros, ahora, minimas))
     conteos = {k: len(v) for k, v in por_rubro.items()}
     guardar(carpeta / "index.html", generar.pagina_indice(rubros, conteos, ahora))
-    datos = generar.datos_portada(rubros, por_rubro, ahora, horas_minimas=minimas)
+    datos = generar.datos_portada(rubros, por_rubro, ahora, horas_minimas=minimas, revisadas=revisadas)
     guardar(carpeta / "hoy.json", json.dumps(datos, ensure_ascii=False, separators=(",", ":")))
     return por_rubro
 
@@ -98,7 +98,8 @@ def solo_paginas(raiz, cfg, ahora=None):
     if not ahora:
         return None
     rubros = [Rubro(k, v) for k, v in cfg["rubros"].items()]
-    return publicar(raiz, rubros, cargar_json(raiz / "data" / "oportunidades.json", []), ahora, cfg)
+    return publicar(raiz, rubros, cargar_json(raiz / "data" / "oportunidades.json", []), ahora, cfg,
+                    estado.get("nuevas_revisadas"))
 
 
 FUENTES = {"licitaciones": "Licitaciones:", "compra_agil": "Compra Ágil:"}
@@ -148,7 +149,7 @@ def procesar(raiz, fuente, ahora, cfg):
     abiertas.sort(key=lambda o: (o.get("cierre") or "9999", o["codigo"]))
     guardar(raiz / "data" / "oportunidades.json", abiertas)
 
-    por_rubro = publicar(raiz, rubros, abiertas, ahora, cfg)
+    por_rubro = publicar(raiz, rubros, abiertas, ahora, cfg, len(nuevas))
     conteos = {k: len(v) for k, v in por_rubro.items()}
     for r in rubros:
         recientes = [

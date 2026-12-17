@@ -268,5 +268,50 @@ class TestRobustez(unittest.TestCase):
         self.assertEqual(cargar_json(self.tmp / "data" / "estado.json", {})["ejecutado"], AHORA.isoformat())
 
 
+class TestRediseno(unittest.TestCase):
+    """Rediseño v2 (T-24): la portada y las páginas por rubro comparten la fila, las fotos y las letras."""
+
+    def test_portada_trae_las_revisadas(self):
+        tmp = Path(tempfile.mkdtemp())
+        try:
+            (tmp / "config").mkdir()
+            shutil.copy(RAIZ / "config" / "rubros.json", tmp / "config" / "rubros.json")
+            cfg = cargar_json(tmp / "config" / "rubros.json", None)
+            estado = procesar(tmp, FuenteArchivos(str(DATOS)), AHORA, cfg)
+            hoy = json.loads((tmp / "docs" / "oportunidades" / "hoy.json").read_text("utf-8"))
+            self.assertEqual(hoy["revisadas"], estado["nuevas_revisadas"])
+            self.assertGreater(hoy["revisadas"], 0)
+        finally:
+            shutil.rmtree(tmp)
+
+    def test_la_portada_cuenta_todas_las_compras(self):
+        # Las cifras por rubro y por región salen de la lista: no puede quedar cortada en 100.
+        rubro = Rubro("aseo", cargar_json(RAIZ / "config" / "rubros.json", None)["rubros"]["aseo"])
+        ops = [{"codigo": f"X-{i}", "nombre": "Aseo", "cierre": "2026-12-20T10:00:00-03:00"} for i in range(150)]
+        datos = generar.datos_portada([rubro], {"aseo": ops}, AHORA)
+        self.assertEqual(len(datos["rubros"][0]["items"]), 150)
+        self.assertNotIn("revisadas", datos)
+
+    def test_fila_igual_en_python_y_en_javascript(self):
+        op = {"nombre": "Aseo", "codigo": "X-1", "tipo": "Licitación", "cierre": "2026-12-20T10:00:00-03:00",
+              "url": "https://www.mercadopublico.cl/x", "monto": 1000}
+        clases = set(re.findall(r'class="([^"]+)"', generar.fila(op, "Aseo")))
+        js = (RAIZ / "docs" / "lista.js").read_text("utf-8")
+        for clase in {c for grupo in clases for c in grupo.split()} - {"icono", "postular", "revisar", "no-postular"}:
+            self.assertIn(f'"{clase}', js, clase)
+
+    def test_portada_con_fotos_y_letras_que_existen(self):
+        portada = (RAIZ / "docs" / "index.html").read_text("utf-8")
+        estilo = (RAIZ / "docs" / "estilo.css").read_text("utf-8")
+        for ruta in re.findall(r'src="(fotos/[^"]+)"', portada) + re.findall(r'url\("(fuentes/[^"]+)"\)', estilo):
+            self.assertTrue((RAIZ / "docs" / ruta).exists(), ruta)
+        self.assertEqual(len(re.findall(r'src="fotos/', portada)), 3)
+        for pieza in ('id="pestanas"', 'id="filtros"', 'id="lista"', 'id="regiones"', 'id="destacada"', "Fuente: Dirección ChileCompra",
+                      "No es parte de ChileCompra ni de Mercado Público", "docs.google.com/forms", "$14.990", "$39.990", "$49.990", "$9.990"):
+            self.assertIn(pieza, portada)
+        self.assertNotRegex(portada, r'(?:href|src)="/')
+        self.assertTrue((RAIZ / "docs" / "fuentes" / "OFL-BarlowCondensed.txt").exists())
+
+
 if __name__ == "__main__":
     unittest.main()

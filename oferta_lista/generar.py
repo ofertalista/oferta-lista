@@ -155,8 +155,8 @@ def descripcion_legible(op, maximo=None):
     return texto
 
 
-def icono(nombre):
-    return f'<svg class="icono" aria-hidden="true"><use href="../marca/iconos.svg#{nombre}"/></svg>'
+def icono(nombre, clase=""):
+    return f'<svg class="icono{" " + clase if clase else ""}" aria-hidden="true"><use href="../marca/iconos.svg#{nombre}"/></svg>'
 
 
 def _logo(archivo="logo-principal.svg"):
@@ -171,6 +171,7 @@ def _pagina(titulo, cuerpo, actual, rubros, descripcion):
         f'<a href="{e(url)}"{" aria-current=" + chr(34) + "page" + chr(34) if es_actual else ""}>{e(nombre)}</a>'
         for url, nombre, es_actual in pestanas
     )
+    pie_rubros = "".join(f'<a href="{e(r.id)}.html">{e(r.nombre)}</a>' for r in rubros)
     return f"""<!DOCTYPE html>
 <html lang="es-CL">
 <head>
@@ -178,7 +179,7 @@ def _pagina(titulo, cuerpo, actual, rubros, descripcion):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(titulo)}</title>
 <meta name="description" content="{e(descripcion)}">
-<meta name="theme-color" content="#102F28">
+<meta name="theme-color" content="#0B2E25">
 <link rel="canonical" href="{SITIO}{e(ruta)}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Oferta Lista">
@@ -195,15 +196,15 @@ def _pagina(titulo, cuerpo, actual, rubros, descripcion):
 <link rel="icon" href="../marca/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../marca/favicon-180.png">
 <link rel="preload" href="../fuentes/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../marca/colores.css">
+<link rel="preload" href="../fuentes/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../estilo.css">
 </head>
 <body>
 <a class="saltar" href="#contenido">Ir al contenido</a>
 <header class="cabecera"><div class="contenedor">
-<a class="marca" href="../">{_logo()}</a>
-<nav class="menu" aria-label="Principal"><a href="./" aria-current="true">Oportunidades</a><a href="../#como">Cómo funciona</a><a href="../#precios">Precios</a><a href="../#preguntas">Preguntas</a></nav>
-<a class="boton chico" href="{FORMULARIO}">Recibe el resumen gratis</a>
+<a class="marca" href="../">{_logo("logo-fondo-oscuro.svg")}</a>
+<nav class="menu" aria-label="Principal"><a href="./" aria-current="true">Oportunidades</a><a href="../#mapa">Mapa</a><a href="../#como">Cómo funciona</a><a href="../#planes">Planes</a><a href="../#preguntas">Preguntas</a></nav>
+<a class="boton lima chico" href="{FORMULARIO}">Resumen gratis</a>
 </div></header>
 <main class="pagina contenedor" id="contenido">
 <nav class="pestanas" aria-label="Rubros">{enlaces}</nav>
@@ -211,6 +212,7 @@ def _pagina(titulo, cuerpo, actual, rubros, descripcion):
 </main>
 <footer class="pie"><div class="contenedor">
 <a class="marca" href="../">{_logo("logo-fondo-oscuro.svg")}</a>
+<nav aria-label="Pie de página">{pie_rubros}<a href="../#planes">Planes</a><a href="{FORMULARIO}">Recibe el resumen gratis</a></nav>
 <div class="pie-texto"><p>{e(AVISO)}</p><p>{e(FUENTE)} {e(INDEPENDIENTE)}</p></div>
 </div></footer>
 <script src="../lista.js" defer></script>
@@ -244,27 +246,28 @@ def fila(op, rubro=""):
     )
     descripcion = descripcion_legible(op)
     if op.get("url"):
-        ficha = f'<a class="ficha" href="{e(op["url"])}" rel="noopener">Ver la ficha en Mercado Público{icono("externo")}</a>'
+        ficha = f'<a class="oscuro-boton ficha" href="{e(op["url"])}" rel="noopener">Ver la ficha en Mercado Público{icono("externo")}</a>'
     else:
-        ficha = '<p class="ficha">Para ver la ficha, busca este código en Mercado Público.</p>'
+        ficha = '<p class="ficha">Las Compras Ágiles no traen enlace en los datos públicos: copia el código y búscalo en Mercado Público.</p>'
     atributos = f' data-cierre="{e(op.get("cierre"))}"' if c else ""
+    quien = " · ".join(x for x in (organismo_legible(op) or "Organismo no informado", tipo) if x)
     return (
         f'<li class="op" data-tipo="{e(tipo)}" data-region="{e(region)}" data-lectura="{e(rec)}"{atributos}><details><summary>'
-        f'<span class="op-plazo"><span class="reloj" aria-hidden="true"></span><span class="solo-lector">Cierra </span>'
-        f'<b>{e(cierre)}</b><small>Abierta</small></span>'
-        f'<span class="op-que"><b>{e(nombre_legible(op))}</b><small>{e(tipo)} {e(op.get("codigo"))}</small></span>'
-        f'<span class="op-quien">{e(organismo_legible(op) or "Organismo no informado")}<small>{e(region)}</small></span>'
+        f'<span class="op-fila"><span class="op-plazo"><span class="reloj" aria-hidden="true"></span>'
+        f'<span><span class="solo-lector">Cierra </span><b>{e(cierre)}</b><small>Abierta</small></span></span>'
+        f'<span class="op-que"><b>{e(nombre_legible(op))}</b><small>{e(quien)} · <span class="codigo">{e(op.get("codigo"))}</span></small></span>'
+        f'<span class="op-region">{e(region)}</span>'
         f'<span class="op-monto">{e(monto_texto(op))}</span>'
         f'<span class="op-lectura"><span class="lectura {clase}">{e(rec)}</span></span>'
-        f'{icono("abrir")}</summary><div class="op-detalle">'
+        f'{icono("abrir", "abrir")}</span></summary><div class="op-detalle">'
         + (f'<p class="op-descripcion">{e(descripcion)}</p>' if descripcion else "")
         + f"<dl>{lista}</dl>{ficha}</div></details></li>"
     )
 
 
 CABEZAL = (
-    '<div class="lista-cabezal" aria-hidden="true"><span>Cierra</span><span>Qué piden</span>'
-    "<span>Quién compra</span><span>Monto</span><span>Nuestra lectura</span></div>"
+    '<div class="lista-cabezal" aria-hidden="true"><span>Cierra</span><span>Qué piden y quién compra</span>'
+    "<span>Región</span><span>Monto</span><span>Lectura</span></div>"
 )
 
 
@@ -297,18 +300,19 @@ def pagina_rubro(rubro, ops, rubros, ahora, horas_minimas=None):
     filas = "\n".join(fila(op, rubro.nombre) for op in lista)
     vacio = "" if not lista else " hidden"
     cuerpo = (
-        f'<div class="titular"><h1>{e(rubro.nombre)}: <span data-cuenta-pagina>{len(lista)}</span> compras abiertas</h1>'
-        '<div><p class="entrada">Compras Ágiles y licitaciones de Mercado Público que siguen abiertas, de la que cierra '
-        f"primero a la última.</p><p class=\"nota\">Actualizado el {e(_actualizado(ahora))}.</p></div></div>"
+        f'<div class="titular"><p class="etiqueta">Compras abiertas · {e(rubro.nombre)}</p>'
+        f'<h1>{e(rubro.nombre)}: <span data-cuenta-pagina>{len(lista)}</span> compras abiertas</h1>'
+        '<p class="entrada">Compras Ágiles y licitaciones de Mercado Público que siguen abiertas, de la que cierra '
+        f"primero a la última.</p><p class=\"nota\">Actualizado el {e(_actualizado(ahora))}. Fuente: Dirección ChileCompra.</p></div>"
         f"{filtros_html() if lista else ''}"
         f'<div class="panel">{CABEZAL if lista else ""}'
         f'<ul class="lista" data-vivo data-limite="30" data-minimas="{e(json.dumps(horas_minimas or {}, ensure_ascii=False))}" aria-label="Compras abiertas de {e(rubro.nombre.lower())}">{filas}</ul>'
         f'<div class="estado" data-vacio{vacio}><h2>Ahora no hay compras abiertas de este rubro</h2>'
         "<p>La lista se renueva cada mañana. Con el resumen gratis te llegan los lunes las que estén abiertas.</p>"
         f'<a class="boton" href="{FORMULARIO}">Recibe el resumen gratis</a></div></div>'
-        f'<div class="pie-lista"><p>El círculo se vacía durante las últimas 24 horas.</p><p>Fuente: Dirección ChileCompra.</p></div>'
+        f'<div class="pie-lista"><p>El disco se vacía durante las últimas 24 horas. Fuente: Dirección ChileCompra.</p></div>'
         f'<aside class="cierre"><h2>Recíbelas en tu correo</h2><p>Un resumen los lunes con las compras abiertas de tu rubro. Es gratis y sin llamadas.</p>'
-        f'<a class="boton" href="{FORMULARIO}">Recibe el resumen gratis</a></aside>'
+        f'<a class="boton lima" href="{FORMULARIO}">Recibe el resumen gratis</a></aside>'
     )
     return _pagina(
         f"{rubro.nombre}: compras abiertas del Estado | Oferta Lista",
@@ -325,12 +329,12 @@ def pagina_indice(rubros, conteos, ahora):
         for r in rubros
     )
     cuerpo = (
-        '<div class="titular"><h1>Compras del Estado abiertas, por rubro</h1>'
-        '<div><p class="entrada">Compras Ágiles y licitaciones de Mercado Público que siguen abiertas.</p>'
-        f'<p class="nota">Actualizado el {e(_actualizado(ahora))}. Fuente: Dirección ChileCompra.</p></div></div>'
+        '<div class="titular"><p class="etiqueta">Compras abiertas</p><h1>Compras del Estado abiertas, por rubro</h1>'
+        '<p class="entrada">Compras Ágiles y licitaciones de Mercado Público que siguen abiertas.</p>'
+        f'<p class="nota">Actualizado el {e(_actualizado(ahora))}. Fuente: Dirección ChileCompra.</p></div>'
         f'<ul class="rubros">{filas}</ul>'
         '<aside class="cierre"><h2>Recíbelas en tu correo</h2><p>Un resumen los lunes con las compras abiertas de tu rubro. Es gratis y sin llamadas.</p>'
-        f'<a class="boton" href="{FORMULARIO}">Recibe el resumen gratis</a></aside>'
+        f'<a class="boton lima" href="{FORMULARIO}">Recibe el resumen gratis</a></aside>'
     )
     return _pagina(
         "Compras del Estado abiertas por rubro | Oferta Lista",
@@ -341,14 +345,17 @@ def pagina_indice(rubros, conteos, ahora):
     )
 
 
-def datos_portada(rubros, por_rubro, ahora, maximo=100, horas_minimas=None):
+def datos_portada(rubros, por_rubro, ahora, maximo=400, horas_minimas=None, revisadas=None):
     """Lo que la portada necesita para mostrar y filtrar las compras abiertas (datos públicos de Mercado Público).
 
-    El tope alto es a propósito: con 25, por la tarde ya habían cerrado todas y la portada quedaba vacía.
-    Los campos sin dato no se escriben, para que el archivo pese menos.
+    El tope es alto a propósito: la portada cuenta las compras por rubro y por región, y esas cifras tienen que
+    salir de la lista completa (con 100, aseo mostraba 100 de 107). Los campos sin dato no se escriben, para que
+    el archivo pese menos. revisadas: cuántas compras nuevas leyó la última actualización (va en «Cómo funciona»).
     """
     salida = {"actualizado": ahora.isoformat(timespec="seconds"), "fuente": "Dirección ChileCompra",
               "horas_minimas": horas_minimas or {}, "rubros": []}
+    if isinstance(revisadas, int) and revisadas > 0:
+        salida["revisadas"] = revisadas
     for r in rubros:
         ops = ordenar(por_rubro.get(r.id, []))
         items = []
