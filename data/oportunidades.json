@@ -1,89 +1,5 @@
 [
  {
-  "codigo": "3594-1262-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "PRESENTACIÓN ARTÍSTICA Y SERVICIO DE ANIMACIÓN PARA CEREMONIA DE CIERRE Y CERTIFICACIÓN DE TALLERES DE ORGANIZACIONES COMUNITARIAS",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE PORTEZUELO",
-  "region": "Región del Ñuble",
-  "comuna": "",
-  "monto": 1000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-15T20:43:00-03:00",
-  "cierre": "2026-12-16T21:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 10,
-    "terminos": [
-     "ceremonia",
-     "animacion",
-     "presentacion artistica"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "905-72-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Fiesta de Navidad para los hijos de los funcionarios/as año2026.",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "SERVICIO AGRICOLA Y GANADERO",
-  "region": "Región del Libertador General Bernardo O´Higgins",
-  "comuna": "",
-  "monto": 1190000,
-  "moneda": "CLP",
-  "publicada": "2026-12-15T16:31:00-03:00",
-  "cierre": "2026-12-16T21:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "fiesta",
-     "navidad"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "1367960-215-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Servicio de Amplificación Iluminación Pantalla y Sonido SHOW FERIA NAVIDEÑA DE  PELARCO d del 17 al 23 de Diciembre 2026",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "CORPORACION CULTURAL Y DE TURISMO MUNICIPAL DE PELARCO",
-  "region": "Región del Maule",
-  "comuna": "",
-  "monto": 4000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-15T21:10:00-03:00",
-  "cierre": "2026-12-16T21:30:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 10,
-    "terminos": [
-     "amplificacion",
-     "sonido",
-     "iluminacion",
-     "feria"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
   "codigo": "1070329-276-COT26",
   "tipo": "Compra Ágil",
   "nombre": "JSR/PAPEL HIGIENICO Y TOALLA DE PAPEL PARA DISPENSADOR",
@@ -2353,6 +2269,86 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
+  "codigo": "5196-906-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "RAA GAG 279 Insumos de aseo.",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "IIª Brigada Aérea",
+  "region": "Región de Valparaíso",
+  "comuna": "",
+  "monto": 500000,
+  "moneda": "CLP",
+  "publicada": "2026-12-16T20:45:00-03:00",
+  "cierre": "2026-12-17T21:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "insumos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "5420-180-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Servicio de habilitación de circuitos eléctricos para pantalla LED del Salón Violeta Parra.",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "GOBIERNO REGIONAL DE ARICA-PARINACOTA",
+  "region": "Región de Arica y Parinacota",
+  "comuna": "",
+  "monto": 700000,
+  "moneda": "CLP",
+  "publicada": "2026-12-16T19:46:00-03:00",
+  "cierre": "2026-12-17T21:00:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "pantalla led"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "5517-642-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SOL.1038  Compra de fungibles para montaje y mantenimiento  Dpto. de Sonido.",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "UNIVERSIDAD DE CHILE",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 210000,
+  "moneda": "CLP",
+  "publicada": "2026-12-16T23:00:00-03:00",
+  "cierre": "2026-12-17T23:01:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "sonido",
+     "montaje"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
   "codigo": "1093-55-COT26",
   "tipo": "Compra Ágil",
   "nombre": "SERVICIO DE ASEO OFICINAS",
@@ -3194,6 +3190,32 @@
   },
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "1172239-115-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "EQUIPOS DE AMPLIFICACION",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "SERVICIO LOCAL DE EDUCACION PUBLICA DE VALPARAISO",
+  "region": "Región de Valparaíso",
+  "comuna": "",
+  "monto": 7160000,
+  "moneda": "CLP",
+  "publicada": "2026-12-16T20:12:00-03:00",
+  "cierre": "2026-12-21T15:30:00-03:00",
+  "ofertas": 0,
+  "url": "",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "amplificacion"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
   "codigo": "3151-24-LE26",

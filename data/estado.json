@@ -1,10 +1,10 @@
 {
- "ejecutado": "2026-12-16T19:46:29.367326-03:00",
- "nuevas_revisadas": 3530,
+ "ejecutado": "2026-12-17T00:24:49.927161-03:00",
+ "nuevas_revisadas": 3525,
  "abiertas_por_rubro": {
   "produccion-eventos": 69,
-  "aseo": 106
+  "aseo": 107
  },
- "llamadas_api": 141,
+ "llamadas_api": 108,
  "errores": []
 }
