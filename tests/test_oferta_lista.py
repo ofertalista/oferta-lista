@@ -185,5 +185,21 @@ class TestProcesoCompleto(unittest.TestCase):
             shutil.rmtree(vacia)
 
 
+class TestDireccion(unittest.TestCase):
+    """El sitio vive en la organización ofertalista; la dirección vieja no debe volver a aparecer."""
+
+    def test_sitio_en_la_organizacion(self):
+        self.assertEqual(generar.SITIO, "https://ofertalista.github.io/oferta-lista/")
+
+    def test_paginas_sin_la_direccion_vieja(self):
+        for archivo in [*(RAIZ / "docs").rglob("*.html"), RAIZ / "docs" / "sitemap.xml"]:
+            self.assertNotIn("dmotles95-png.github.io", archivo.read_text("utf-8"), archivo.name)
+
+    def test_sitemap_usa_el_sitio(self):
+        direcciones = re.findall(r"<loc>([^<]+)</loc>", (RAIZ / "docs" / "sitemap.xml").read_text("utf-8"))
+        self.assertTrue(direcciones)
+        self.assertTrue(all(d.startswith(generar.SITIO) for d in direcciones))
+
+
 if __name__ == "__main__":
     unittest.main()

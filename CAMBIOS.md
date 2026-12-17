@@ -1,3 +1,34 @@
+# Dirección nueva: ofertalista.github.io
+
+Rama `direccion-ofertalista`, 17 de diciembre de 2026.
+
+## Por qué
+
+El repositorio pasó de la cuenta personal a la organización gratuita «ofertalista», así que el sitio se publica en https://ofertalista.github.io/oferta-lista/ y la dirección ya no muestra un nombre de usuario personal.
+
+## Qué cambió
+
+| Qué | Dónde |
+|---|---|
+| `SITIO` apunta a la dirección nueva | `oferta_lista/generar.py` |
+| `canonical`, `og:url` y `og:image` | `docs/index.html` y las páginas de `docs/oportunidades/` |
+| Las cuatro direcciones del mapa del sitio | `docs/sitemap.xml` |
+| Tres pruebas nuevas: `SITIO`, ninguna página con la dirección vieja y mapa del sitio coherente | `tests/test_oferta_lista.py` |
+
+No cambiaron el diseño, los datos, el workflow, el ticket ni `docs/google191db4a9238edaf8.html`.
+
+## Antes de fusionar
+
+1. El repositorio ya debe estar en la organización (Settings → Transfer).
+2. En la organización, **Settings → Pages** debe mostrar el sitio publicado desde `main`.
+3. Después de fusionar, abre https://ofertalista.github.io/oferta-lista/ y recarga con Ctrl + F5.
+
+## Si algo sale mal
+
+En el pull request ya fusionado, presiona **Revert** y aprueba el pull request que crea GitHub.
+
+---
+
 # Nueva marca y rediseño de Oferta Lista
 
 Rama `rediseno`, diciembre de 2026.
@@ -6,7 +37,7 @@ Rama `rediseno`, diciembre de 2026.
 
 1. Abre el pull request y revisa las capturas de la carpeta `capturas/`.
 2. Presiona **Merge pull request** y después **Confirm merge**.
-3. Espera uno o dos minutos. Cuando el despliegue de Pages termine (pestaña **Actions**), abre https://dmotles95-png.github.io/oferta-lista/ y recarga con Ctrl + F5.
+3. Espera uno o dos minutos. Cuando el despliegue de Pages termine (pestaña **Actions**), abre https://ofertalista.github.io/oferta-lista/ y recarga con Ctrl + F5.
 
 La actualización diaria sigue igual: no cambió el workflow ni el ticket.
 
