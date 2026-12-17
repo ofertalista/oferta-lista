@@ -9,9 +9,9 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from oferta_lista import generar
-from oferta_lista.api import FuenteArchivos
+from oferta_lista.api import ErrorAPI, FuenteArchivos
 from oferta_lista.filtros import Rubro
-from oferta_lista.main import cargar_json, procesar, solo_paginas
+from oferta_lista.main import cargar_json, codigo_salida, guardar, main, procesar, solo_paginas
 from oferta_lista.oportunidades import normalizar
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -199,6 +199,73 @@ class TestDireccion(unittest.TestCase):
         direcciones = re.findall(r"<loc>([^<]+)</loc>", (RAIZ / "docs" / "sitemap.xml").read_text("utf-8"))
         self.assertTrue(direcciones)
         self.assertTrue(all(d.startswith(generar.SITIO) for d in direcciones))
+
+
+class FuenteSinCompraAgil(FuenteArchivos):
+    """Como FuenteArchivos, pero la API de Compra Ágil está caída."""
+
+    def compras_agiles(self, desde, hasta, estado="publicada", max_paginas=200):
+        raise ErrorAPI("caída de prueba")
+
+
+class TestRobustez(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        (self.tmp / "config").mkdir()
+        shutil.copy(RAIZ / "config" / "rubros.json", self.tmp / "config" / "rubros.json")
+        self.cfg = cargar_json(self.tmp / "config" / "rubros.json", None)
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def test_busca_al_menos_dos_dias_hacia_atras(self):
+        # Con un día, un atraso largo de GitHub podía dejar Compras Ágiles sin revisar.
+        self.assertGreaterEqual(self.cfg["dias_atras"], 2)
+
+    def test_guarda_el_ultimo_exito_de_cada_fuente(self):
+        estado = procesar(self.tmp, FuenteArchivos(str(DATOS)), AHORA, self.cfg)
+        self.assertEqual(estado["ultimo_exito"], {"licitaciones": AHORA.isoformat(), "compra_agil": AHORA.isoformat()})
+        self.assertEqual(codigo_salida(estado), 0)
+
+    def test_si_falla_una_fuente_publica_lo_demas_y_avisa(self):
+        antes = "2026-12-14T07:20:00-03:00"
+        guardar(self.tmp / "data" / "estado.json", {"ejecutado": antes, "errores": [],
+                                                    "ultimo_exito": {"licitaciones": antes, "compra_agil": antes}})
+        estado = procesar(self.tmp, FuenteSinCompraAgil(str(DATOS)), AHORA, self.cfg)
+        self.assertTrue(any(e.startswith("Compra Ágil:") for e in estado["errores"]))
+        self.assertEqual(estado["ultimo_exito"]["compra_agil"], antes)
+        self.assertEqual(estado["ultimo_exito"]["licitaciones"], AHORA.isoformat())
+        self.assertEqual(codigo_salida(estado), 3)
+        ops = {o["codigo"] for o in json.loads((self.tmp / "data" / "oportunidades.json").read_text("utf-8"))}
+        self.assertIn("PRUEBA-1-LE26", ops)
+
+    def test_codigos_de_salida(self):
+        self.assertEqual(codigo_salida({"errores": [], "nuevas_revisadas": 0}), 0)
+        self.assertEqual(codigo_salida({"errores": ["Licitaciones: x"], "nuevas_revisadas": 5}), 3)
+        self.assertEqual(codigo_salida({"errores": ["Licitaciones: x", "Compra Ágil: y"], "nuevas_revisadas": 0}), 1)
+
+    def test_salta_si_los_datos_son_frescos(self):
+        hace_20 = "2026-12-15T08:40:00-03:00"
+        guardar(self.tmp / "data" / "estado.json", {"ejecutado": hace_20, "errores": []})
+        codigo = main(["--raiz", str(self.tmp), "--ahora", AHORA.isoformat(), "--saltar-si-fresco", "50"])
+        self.assertEqual(codigo, 0)
+        self.assertEqual(cargar_json(self.tmp / "data" / "estado.json", {})["ejecutado"], hace_20)
+        self.assertFalse((self.tmp / "data" / "oportunidades.json").exists())
+
+    def test_no_salta_si_la_corrida_anterior_tuvo_errores(self):
+        hace_20 = "2026-12-15T08:40:00-03:00"
+        guardar(self.tmp / "data" / "estado.json", {"ejecutado": hace_20, "errores": ["Compra Ágil: caída"]})
+        codigo = main(["--raiz", str(self.tmp), "--archivos", str(DATOS), "--ahora", AHORA.isoformat(),
+                       "--saltar-si-fresco", "50"])
+        self.assertEqual(codigo, 0)
+        self.assertEqual(cargar_json(self.tmp / "data" / "estado.json", {})["ejecutado"], AHORA.isoformat())
+
+    def test_no_salta_si_los_datos_son_viejos(self):
+        guardar(self.tmp / "data" / "estado.json", {"ejecutado": "2026-12-15T07:00:00-03:00", "errores": []})
+        codigo = main(["--raiz", str(self.tmp), "--archivos", str(DATOS), "--ahora", AHORA.isoformat(),
+                       "--saltar-si-fresco", "50"])
+        self.assertEqual(codigo, 0)
+        self.assertEqual(cargar_json(self.tmp / "data" / "estado.json", {})["ejecutado"], AHORA.isoformat())
 
 
 if __name__ == "__main__":

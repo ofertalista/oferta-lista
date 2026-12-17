@@ -20,7 +20,7 @@ Programa que cada mañana revisa las Compras Ágiles y licitaciones de Mercado P
 8. **Corre la primera actualización.** Pestaña **Actions**. Si aparece un aviso, acepta activar los flujos. Elige **Oportunidades diarias** → **Run workflow** → **Run workflow**. Espera el visto verde (unos minutos). Luego abre `https://TU-USUARIO.github.io/oferta-lista/oportunidades/`.
 9. **Anota tu usuario de GitHub** donde lleves el seguimiento del proyecto. Solo el usuario, nunca el ticket.
 
-Desde ahí corre solo todos los días a las 07:17 (hora de verano de Chile).
+Desde ahí corre solo seis veces al día, de madrugada, a mediodía y en la tarde (hora de Chile). GitHub puede atrasar las tareas programadas: por eso hay varias pasadas, y las que llegan cuando los datos tienen menos de 50 minutos no consultan la API.
 
 ## Si algo falla
 

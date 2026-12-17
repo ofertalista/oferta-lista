@@ -4,6 +4,10 @@ Uso:
     python -m oferta_lista.main                  # con la API real (necesita MP_TICKET)
     python -m oferta_lista.main --archivos tests/datos --ahora 2026-12-15T09:00:00-03:00
     python -m oferta_lista.main --solo-paginas   # rehace las páginas con data/, sin consultar la API
+    python -m oferta_lista.main --saltar-si-fresco 50   # no consulta si los datos tienen menos de 50 min y no hubo errores
+
+Códigos de salida: 0 bien; 1 fallaron las dos fuentes y no hay nada nuevo; 2 falta configuración o ticket;
+3 se publicó, pero una de las dos fuentes falló (el workflow lo marca en rojo después de guardar).
 """
 import argparse
 import json
@@ -97,9 +101,26 @@ def solo_paginas(raiz, cfg, ahora=None):
     return publicar(raiz, rubros, cargar_json(raiz / "data" / "oportunidades.json", []), ahora, cfg)
 
 
+FUENTES = {"licitaciones": "Licitaciones:", "compra_agil": "Compra Ágil:"}
+
+
+def fuentes_con_error(errores):
+    """Qué fuentes fallaron, según el prefijo con que recoger() anota cada error."""
+    return {f for f, prefijo in FUENTES.items() if any(e.startswith(prefijo) for e in errores)}
+
+
+def codigo_salida(estado):
+    if estado["errores"] and estado["nuevas_revisadas"] == 0:
+        return 1
+    if estado["errores"]:
+        return 3
+    return 0
+
+
 def procesar(raiz, fuente, ahora, cfg):
     rubros = [Rubro(k, v) for k, v in cfg["rubros"].items()]
     errores = []
+    estado_previo = cargar_json(raiz / "data" / "estado.json", {})
     previas = cargar_json(raiz / "data" / "oportunidades.json", [])
     nuevas = recoger(fuente, cfg, rubros, ahora, errores)
 
@@ -139,12 +160,20 @@ def procesar(raiz, fuente, ahora, cfg):
             generar.resumen_texto(r, recientes, ahora, int(cfg.get("resumen_max_items", 15))),
         )
 
+    # Último éxito de cada fuente: si una falla, conserva la hora de su última corrida buena.
+    fallidas = fuentes_con_error(errores)
+    ultimo_exito = dict(estado_previo.get("ultimo_exito") or {})
+    for f in FUENTES:
+        if f not in fallidas:
+            ultimo_exito[f] = ahora.isoformat()
+
     estado = {
         "ejecutado": ahora.isoformat(),
         "nuevas_revisadas": len(nuevas),
         "abiertas_por_rubro": conteos,
         "llamadas_api": getattr(fuente, "llamadas", None),
         "errores": errores,
+        "ultimo_exito": ultimo_exito,
     }
     guardar(raiz / "data" / "estado.json", estado)
     return estado
@@ -156,6 +185,8 @@ def main(argv=None):
     p.add_argument("--archivos", help="carpeta con respuestas guardadas (sin conexión)")
     p.add_argument("--ahora", help="fecha y hora ISO, para pruebas")
     p.add_argument("--solo-paginas", action="store_true", help="rehace las páginas con data/, sin consultar la API")
+    p.add_argument("--saltar-si-fresco", type=int, metavar="MINUTOS",
+                   help="no consulta la API si la última corrida fue hace menos de MINUTOS y no tuvo errores")
     a = p.parse_args(argv)
 
     raiz = Path(a.raiz)
@@ -174,6 +205,14 @@ def main(argv=None):
         print(json.dumps({k: len(v) for k, v in por_rubro.items()}, ensure_ascii=False))
         return 0
 
+    if a.saltar_si_fresco:
+        previo = cargar_json(raiz / "data" / "estado.json", {})
+        hecho = leer_fecha(previo.get("ejecutado"))
+        if hecho and not previo.get("errores") and timedelta(0) <= ahora - hecho < timedelta(minutes=a.saltar_si_fresco):
+            minutos = int((ahora - hecho).total_seconds() // 60)
+            print(f"Los datos son de hace {minutos} min y no tuvieron errores: esta corrida no consulta la API.")
+            return 0
+
     try:
         fuente = FuenteArchivos(a.archivos) if a.archivos else Cliente()
     except ErrorAPI as ex:
@@ -182,9 +221,7 @@ def main(argv=None):
 
     estado = procesar(raiz, fuente, ahora, cfg)
     print(json.dumps(estado, ensure_ascii=False, indent=1))
-    if estado["errores"] and estado["nuevas_revisadas"] == 0:
-        return 1
-    return 0
+    return codigo_salida(estado)
 
 
 if __name__ == "__main__":

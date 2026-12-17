@@ -2,10 +2,17 @@ name: Oportunidades diarias
 
 on:
   schedule:
-    # 10:17 UTC = 07:17 en Chile con horario de verano (06:17 en invierno)
+    # Horas en UTC. Con horario de verano de Chile (UTC-3) son 04:17, 05:17, 06:17, 07:17, 12:43 y 18:43;
+    # en invierno (UTC-4), una hora antes.
+    # GitHub suele atrasar varias horas las tareas programadas (en diciembre partieron a la 1:47, 16:57 y 19:46),
+    # por eso hay varias pasadas. La primera que corre consulta la API; las que llegan menos de 50 minutos
+    # después de una corrida sin errores terminan al tiro sin consultar.
+    - cron: "17 7 * * *"
+    - cron: "17 8 * * *"
+    - cron: "17 9 * * *"
     - cron: "17 10 * * *"
-    # Segunda pasada, por si GitHub se salta la primera: 15:43 UTC = 12:43 en Chile (verano)
     - cron: "43 15 * * *"
+    - cron: "43 21 * * *"
   workflow_dispatch:
 
 permissions:
@@ -30,9 +37,24 @@ jobs:
         run: python -m unittest discover -s tests
 
       - name: Descargar, filtrar y publicar oportunidades
+        id: actualizar
         env:
           MP_TICKET: ${{ secrets.MP_TICKET }}
-        run: python -m oferta_lista.main
+          EVENTO: ${{ github.event_name }}
+        run: |
+          set +e
+          if [ "$EVENTO" = "schedule" ]; then
+            python -m oferta_lista.main --saltar-si-fresco 50
+          else
+            python -m oferta_lista.main
+          fi
+          codigo=$?
+          echo "codigo=$codigo" >> "$GITHUB_OUTPUT"
+          # 0 = bien; 3 = se publica, pero una de las dos fuentes falló (se avisa en el último paso).
+          # Cualquier otro código detiene todo y no se publica nada.
+          if [ "$codigo" -ne 0 ] && [ "$codigo" -ne 3 ]; then
+            exit "$codigo"
+          fi
 
       - name: Guardar los cambios
         run: |
@@ -43,5 +65,12 @@ jobs:
             echo "Sin cambios"
           else
             git commit -m "Oportunidades del $(date -u +%F)"
+            git pull --rebase origin main
             git push
           fi
+
+      - name: Avisar si una fuente falló
+        if: steps.actualizar.outputs.codigo == '3'
+        run: |
+          echo "::error::Una de las dos fuentes de Mercado Público falló. Se publicó lo que sí llegó; el detalle está en data/estado.json."
+          exit 1
