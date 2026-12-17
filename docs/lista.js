@@ -269,7 +269,6 @@
     ["Los Ríos", "Región de Los Ríos", 73.7, 71.6], ["Los Lagos", "Región de Los Lagos", 74.5, 71.6],
     ["Aysén", "Región de Aysén", 75.7, 71.5], ["Magallanes", "Región de Magallanes", 75.7, 68.6]
   ];
-  const OESTE = 75.8, ESTE = 66.9;
 
   function portada(datos) {
     minimas = datos.horas_minimas || {};
@@ -291,7 +290,7 @@
     const cuando = fechaCorta(datos.actualizado);
     if (cuando) {
       const fecha = document.getElementById("fecha-datos");
-      fecha.replaceChildren("Datos al " + cuando, el("br"), "Fuente: Dirección ChileCompra");
+      if (fecha) fecha.replaceChildren("Datos al " + cuando, el("br"), "Fuente: Dirección ChileCompra");
       const vivo = document.getElementById("vivo");
       const viejo = act && -act.horas > 18;
       vivo.classList.toggle("viejo", !!viejo);
@@ -309,8 +308,8 @@
     }
     document.querySelectorAll("[data-total]").forEach((n) => contar(n, total()));
     const revisadas = document.querySelector("[data-revisadas]");
-    if (datos.revisadas > 0) contar(revisadas, datos.revisadas);
-    else { revisadas.nextElementSibling.remove(); revisadas.nextElementSibling.remove(); revisadas.remove(); }
+    if (revisadas && datos.revisadas > 0) contar(revisadas, datos.revisadas);
+    else if (revisadas) revisadas.closest(".paso").remove();
 
     destacada(unicas());
     ejemploCorreo(unicas());
@@ -344,6 +343,7 @@
 
   /* «Cómo funciona»: dos compras reales de hoy, como llegan en el correo. */
   function ejemploCorreo(todas) {
+    if (!document.getElementById("correo")) return;
     const ahora = new Date();
     const destacadaCodigo = (document.querySelector("#destacada .quien") || {}).textContent || "";
     const lista = todas.map((x) => x.op).filter((op) => op.tipo === "Licitación" && op.recomendacion === "Postular" &&
@@ -506,70 +506,35 @@
     };
   }
 
-  /* ---------- Mapa por región ---------- */
+  /* ---------- Regiones: una franja de norte a sur ---------- */
+  const CORTO = { "Arica y Parinacota": "Arica", "Metropolitana": "Metropolitana" };
   function mapa(unicas) {
     const seccion = document.getElementById("mapa");
     const caja = document.getElementById("regiones");
-    const tipos = [...document.querySelectorAll('input[name="tipo-mapa"]')];
-    const ancho = OESTE - ESTE;
-    let elegida = null;
-
-    const botones = REGIONES.map(([corto, largo, oeste, este]) => {
-      const x = ((OESTE - oeste) / ancho * 100).toFixed(1) + "%";
-      const w = ((oeste - este) / ancho * 100).toFixed(1) + "%";
-      const b = el("button", { type: "button", class: "region", "aria-pressed": "false", "data-region": corto },
-        el("span", { class: "pista", "aria-hidden": "true" }, el("span", { class: "franja", style: `--x:${x};--w:${w}` }), el("span", { class: "guia", style: `--x:${x};--w:${w}` })),
-        el("span", { class: "nombre" }, corto), el("span", { class: "n" }));
-      b.addEventListener("click", () => { elegida = corto; pintar(); });
+    const botones = REGIONES.map(([region, largo]) => {
+      const b = el("button", { type: "button", class: "region", "aria-pressed": "false", "data-region": region, title: largo },
+        el("span", { class: "n" }), el("span", { class: "nombre" }, CORTO[region] || region));
+      b.addEventListener("click", () => {
+        botones.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+        if (window.ofertaListaIrARegion) window.ofertaListaIrARegion(region, "");
+      });
       return b;
     });
     caja.replaceChildren(...botones);
 
-    function conteos() {
-      const tipo = (tipos.find((t) => t.checked) || {}).value || "";
-      const por = {};
-      unicas().forEach(({ op, rubros }) => {
-        if (tipo && op.tipo !== tipo) return;
-        const c = por[op.region] || (por[op.region] = { total: 0, rubros: {} });
-        c.total++;
-        rubros.forEach((r) => {
-          const x = c.rubros[r.id] || (c.rubros[r.id] = { r, total: 0, ca: 0 });
-          x.total++;
-          if (op.tipo === "Compra Ágil") x.ca++;
-        });
-      });
-      return { por, tipo };
-    }
-
     function pintar() {
-      const { por, tipo } = conteos();
-      const max = Math.max(1, ...REGIONES.map(([c]) => (por[c] || {}).total || 0));
-      if (!elegida) elegida = REGIONES.map(([c]) => c).sort((a, b) => ((por[b] || {}).total || 0) - ((por[a] || {}).total || 0))[0];
+      const por = {};
+      unicas().forEach(({ op }) => { por[op.region] = (por[op.region] || 0) + 1; });
+      const max = Math.max(1, ...Object.values(por));
       botones.forEach((b) => {
-        const n = (por[b.dataset.region] || {}).total || 0;
+        const n = por[b.dataset.region] || 0;
         const k = n / max;
-        const nivel = n === 0 ? "" : k >= 0.8 ? "n4" : k >= 0.45 ? "n3" : k >= 0.28 ? "n2" : k >= 0.14 ? "n1" : "";
-        b.querySelector(".franja").className = "franja " + nivel;
+        b.dataset.nivel = n === 0 ? "0" : k >= 0.8 ? "4" : k >= 0.45 ? "3" : k >= 0.2 ? "2" : "1";
         b.querySelector(".n").textContent = numero.format(n);
-        b.setAttribute("aria-pressed", String(b.dataset.region === elegida));
+        b.disabled = n === 0;
         b.setAttribute("aria-label", b.dataset.region + ": " + compras(n));
       });
-      const datos = por[elegida] || { total: 0, rubros: {} };
-      document.getElementById("mapa-nombre").textContent = REGIONES.find(([c]) => c === elegida)[1];
-      document.getElementById("mapa-total").textContent = numero.format(datos.total);
-      const lista = Object.values(datos.rubros).sort((a, b) => b.total - a.total);
-      const tope = Math.max(1, ...lista.map((x) => x.total));
-      document.getElementById("mapa-barras").replaceChildren(...lista.map((x) => el("div", { class: "barra" },
-        el("p", { class: "titulo" }, el("span", null, x.r.nombre), el("span", { class: "cifra" }, numero.format(x.total))),
-        el("div", { class: "relleno", style: `width:${(x.total / tope * 100).toFixed(1)}%`, "aria-hidden": "true" },
-          el("i", { style: `width:${(x.ca / x.total * 100).toFixed(1)}%` }), el("i")),
-        el("p", null, el("span", null, plural(x.ca, "Compra Ágil", "Compras Ágiles")), el("span", null, plural(x.total - x.ca, "licitación", "licitaciones"))))));
-      const ir = document.getElementById("mapa-ir");
-      ir.hidden = !datos.total;
-      ir.replaceChildren(datos.total === 1 ? "Ver la compra en el explorador" : "Ver las " + numero.format(datos.total) + " en el explorador");
-      ir.onclick = () => window.ofertaListaIrARegion && window.ofertaListaIrARegion(elegida, tipo);
     }
-    tipos.forEach((t) => t.addEventListener("change", pintar));
     pintar();
     seccion.hidden = false;
     setInterval(pintar, 60000);
