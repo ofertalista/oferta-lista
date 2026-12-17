@@ -1,192 +1,5 @@
 [
  {
-  "codigo": "1070329-276-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "JSR/PAPEL HIGIENICO Y TOALLA DE PAPEL PARA DISPENSADOR",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "CESFAM LIRQUEN",
-  "region": "Región del Biobío",
-  "comuna": "",
-  "monto": 1042580,
-  "moneda": "CLP",
-  "publicada": "2026-12-15T17:22:00-03:00",
-  "cierre": "2026-12-17T08:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "papel higienico",
-     "toalla de papel"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
-  "codigo": "2658-1657-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "INSUMOS DE ASEO BIBLIOTECA MUNICIPAL",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE ANCUD",
-  "region": "Región de los Lagos",
-  "comuna": "",
-  "monto": 400000,
-  "moneda": "CLP",
-  "publicada": "2026-12-15T10:34:00-03:00",
-  "cierre": "2026-12-17T08:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "insumos de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
- },
- {
-  "codigo": "608-7632-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "err/ Bolsas de basura",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "HOSPITAL DR GUSTAVO FRICKE DE VINA DEL MAR",
-  "region": "Región de Valparaíso",
-  "comuna": "",
-  "monto": 2000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-15T17:35:00-03:00",
-  "cierre": "2026-12-17T08:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "bolsas de basura",
-     "basura"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
-  "codigo": "4247-812-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "COMPRA DE ROLLOS DE BOLSAS DE BASURA  PARA EL PROGRAMA EMPLEABILIDAD",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE PUNITAQUI",
-  "region": "Región de Coquimbo",
-  "comuna": "",
-  "monto": 471240,
-  "moneda": "CLP",
-  "publicada": "2026-12-15T16:19:00-03:00",
-  "cierre": "2026-12-17T08:40:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "bolsas de basura",
-     "basura"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
-  "codigo": "1242121-474-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "F N79 CEPILLOS DE LIMPIEZA DE BIBERONES ALIMENTACIÓN SEDILE",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "Servicio de Salud Coquimbo Hospital de Ovalle",
-  "region": "Región de Coquimbo",
-  "comuna": "",
-  "monto": 240000,
-  "moneda": "CLP",
-  "publicada": "2026-12-16T08:27:00-03:00",
-  "cierre": "2026-12-17T09:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
-  "codigo": "3479-1602-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Materiales Armado Escenario Plaza",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE CALBUCO",
-  "region": "Región de los Lagos",
-  "comuna": "",
-  "monto": 765000,
-  "moneda": "CLP",
-  "publicada": "2026-12-16T08:13:00-03:00",
-  "cierre": "2026-12-17T09:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "escenario"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
-  "codigo": "2324-1442-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE PRODUCCIÓN INTEGRAL ACTIVIDAD CELEBRACIÓN DÍA INTERNACIONAL DEL MIGRANTE 2026 A REALIZARSE EL 18-12-2026 - PROGRAMA COMUNAL DE INCLUSIÓN SOCIAL/ DIDECO",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE PUERTO MONTT",
-  "region": "Región de los Lagos",
-  "comuna": "",
-  "monto": 1500000,
-  "moneda": "CLP",
-  "publicada": "2026-12-16T09:21:00-03:00",
-  "cierre": "2026-12-17T09:30:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 6,
-    "terminos": [
-     "produccion integral",
-     "celebracion"
-    ]
-   }
-  },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
- },
- {
   "codigo": "1173437-19-COT26",
   "tipo": "Compra Ágil",
   "nombre": "COMPRA BOLSAS DE BASURA PARA CET CERRADO PUERTO AYSEN",
@@ -200,7 +13,8 @@
   "publicada": "2026-12-16T09:43:00-03:00",
   "cierre": "2026-12-17T10:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1173437-19-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -210,8 +24,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1250596-4-COT26",
@@ -227,7 +41,8 @@
   "publicada": "2026-12-15T14:46:00-03:00",
   "cierre": "2026-12-17T10:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1250596-4-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -237,34 +52,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
-  "codigo": "1430-39-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Servicio de limpieza de techumbres, canaletas, limpieza de cámaras de desagüe y fabricación e instalación de portón metálico – SERNAGEOMIN Tarapacá.",
-  "descripcion": "Primer llamado",
-  "productos": [],
-  "organismo": "SERVICIO NACIONAL DE GEOLOGIA Y MINERIA",
-  "region": "Región de Tarapacá",
-  "comuna": "",
-  "monto": 6700000,
-  "moneda": "CLP",
-  "publicada": "2026-12-15T10:50:00-03:00",
-  "cierre": "2026-12-17T10:00:00-03:00",
-  "ofertas": 0,
-  "url": "",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1447930-732-COT26",
@@ -280,7 +69,7 @@
   "publicada": "2026-12-15T09:36:00-03:00",
   "cierre": "2026-12-17T10:00:00-03:00",
   "ofertas": 1,
-  "url": "",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1447930-732-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -289,8 +78,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2380-2725-COT26",
@@ -306,7 +95,8 @@
   "publicada": "2026-12-16T08:52:00-03:00",
   "cierre": "2026-12-17T10:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2380-2725-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -316,8 +106,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2799-118-COT26",
@@ -333,7 +123,8 @@
   "publicada": "2026-12-15T18:14:00-03:00",
   "cierre": "2026-12-17T10:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2799-118-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 6,
@@ -343,8 +134,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3759-360-COT26",
@@ -360,7 +151,8 @@
   "publicada": "2026-12-16T09:41:00-03:00",
   "cierre": "2026-12-17T10:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3759-360-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -370,8 +162,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4414-944-COT26",
@@ -387,7 +179,8 @@
   "publicada": "2026-12-15T17:02:00-03:00",
   "cierre": "2026-12-17T10:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=4414-944-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 6,
@@ -397,8 +190,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "5416-1148-COT26",
@@ -414,7 +207,8 @@
   "publicada": "2026-12-15T16:33:00-03:00",
   "cierre": "2026-12-17T10:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=5416-1148-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -424,8 +218,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1049-2067-COT26",
@@ -441,7 +235,8 @@
   "publicada": "2026-12-16T10:25:00-03:00",
   "cierre": "2026-12-17T10:30:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1049-2067-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -451,8 +246,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "899-311-COT26",
@@ -468,7 +263,8 @@
   "publicada": "2026-12-16T09:45:00-03:00",
   "cierre": "2026-12-17T10:30:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=899-311-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -477,8 +273,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "918434-417-COT26",
@@ -494,7 +290,7 @@
   "publicada": "2026-12-14T11:07:00-03:00",
   "cierre": "2026-12-17T10:30:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=918434-417-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -503,8 +299,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1079563-426-COT26",
@@ -520,7 +316,8 @@
   "publicada": "2026-12-16T10:39:00-03:00",
   "cierre": "2026-12-17T10:50:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1079563-426-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -530,8 +327,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1058339-905-COT26",
@@ -547,7 +344,8 @@
   "publicada": "2026-12-16T10:09:00-03:00",
   "cierre": "2026-12-17T11:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1058339-905-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -557,8 +355,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1411-1807-COT26",
@@ -574,7 +372,8 @@
   "publicada": "2026-12-16T10:22:00-03:00",
   "cierre": "2026-12-17T11:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1411-1807-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -584,8 +383,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1526274-18-COT26",
@@ -601,7 +400,7 @@
   "publicada": "2026-12-14T16:04:00-03:00",
   "cierre": "2026-12-17T11:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1526274-18-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -611,8 +410,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1704-4290-COT26",
@@ -628,7 +427,8 @@
   "publicada": "2026-12-16T10:17:00-03:00",
   "cierre": "2026-12-17T11:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1704-4290-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -638,8 +438,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4454-927-COT26",
@@ -655,7 +455,8 @@
   "publicada": "2026-12-15T16:24:00-03:00",
   "cierre": "2026-12-17T11:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=4454-927-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 6,
@@ -665,8 +466,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "5434-600-COT26",
@@ -682,7 +483,8 @@
   "publicada": "2026-12-15T17:46:00-03:00",
   "cierre": "2026-12-17T11:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=5434-600-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -692,8 +494,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "707426-118-COT26",
@@ -709,7 +511,7 @@
   "publicada": "2026-12-15T09:16:00-03:00",
   "cierre": "2026-12-17T11:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=707426-118-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -719,8 +521,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3850-453-COT26",
@@ -736,7 +538,8 @@
   "publicada": "2026-12-16T11:23:00-03:00",
   "cierre": "2026-12-17T11:25:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3850-453-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 6,
@@ -746,8 +549,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1079563-429-COT26",
@@ -763,7 +566,8 @@
   "publicada": "2026-12-16T11:21:00-03:00",
   "cierre": "2026-12-17T11:30:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1079563-429-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -773,8 +577,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1733-208-COT26",
@@ -790,7 +594,7 @@
   "publicada": "2026-12-14T16:15:00-03:00",
   "cierre": "2026-12-17T11:30:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1733-208-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -799,8 +603,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3946-414-COT26",
@@ -816,7 +620,8 @@
   "publicada": "2026-12-16T11:02:00-03:00",
   "cierre": "2026-12-17T11:30:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3946-414-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -825,8 +630,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2333-855-COT26",
@@ -842,7 +647,8 @@
   "publicada": "2026-12-16T11:35:00-03:00",
   "cierre": "2026-12-17T11:45:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2333-855-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -851,8 +657,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1746-289-COT26",
@@ -868,7 +674,8 @@
   "publicada": "2026-12-15T11:04:00-03:00",
   "cierre": "2026-12-17T12:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1746-289-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -878,8 +685,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1950-1029-COT26",
@@ -895,7 +702,8 @@
   "publicada": "2026-12-16T10:50:00-03:00",
   "cierre": "2026-12-17T12:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1950-1029-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -905,8 +713,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2322-932-COT26",
@@ -922,7 +730,8 @@
   "publicada": "2026-12-16T11:12:00-03:00",
   "cierre": "2026-12-17T12:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2322-932-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -931,8 +740,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2322-933-COT26",
@@ -948,7 +757,8 @@
   "publicada": "2026-12-16T11:24:00-03:00",
   "cierre": "2026-12-17T12:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2322-933-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 6,
@@ -958,8 +768,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3323-126-COT26",
@@ -975,7 +785,8 @@
   "publicada": "2026-12-15T12:47:00-03:00",
   "cierre": "2026-12-17T12:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3323-126-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -985,8 +796,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "692246-19-COT26",
@@ -1002,7 +813,8 @@
   "publicada": "2026-12-16T10:51:00-03:00",
   "cierre": "2026-12-17T12:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=692246-19-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -1011,8 +823,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "766411-28-COT26",
@@ -1028,7 +840,8 @@
   "publicada": "2026-12-15T14:00:00-03:00",
   "cierre": "2026-12-17T12:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=766411-28-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -1038,8 +851,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1035206-216-COT26",
@@ -1055,7 +868,8 @@
   "publicada": "2026-12-16T12:16:00-03:00",
   "cierre": "2026-12-17T12:30:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1035206-216-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -1064,8 +878,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2626-789-COT26",
@@ -1081,7 +895,8 @@
   "publicada": "2026-12-16T12:20:00-03:00",
   "cierre": "2026-12-17T12:30:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2626-789-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -1090,8 +905,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1233604-58-COT26",
@@ -1107,7 +922,8 @@
   "publicada": "2026-12-16T12:59:00-03:00",
   "cierre": "2026-12-17T13:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1233604-58-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -1116,8 +932,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1251183-309-COT26",
@@ -1133,7 +949,8 @@
   "publicada": "2026-12-16T12:40:00-03:00",
   "cierre": "2026-12-17T13:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1251183-309-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -1143,8 +960,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1316747-226-COT26",
@@ -1160,7 +977,8 @@
   "publicada": "2026-12-16T12:55:00-03:00",
   "cierre": "2026-12-17T13:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1316747-226-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -1169,8 +987,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1316747-227-COT26",
@@ -1186,7 +1004,8 @@
   "publicada": "2026-12-16T12:56:00-03:00",
   "cierre": "2026-12-17T13:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1316747-227-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -1195,8 +1014,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2395-1337-COT26",
@@ -1212,7 +1031,8 @@
   "publicada": "2026-12-16T12:37:00-03:00",
   "cierre": "2026-12-17T13:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2395-1337-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -1222,8 +1042,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2467-903-COT26",
@@ -1239,7 +1059,7 @@
   "publicada": "2026-12-15T09:24:00-03:00",
   "cierre": "2026-12-17T13:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2467-903-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -1248,8 +1068,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3756-857-COT26",
@@ -1265,7 +1085,8 @@
   "publicada": "2026-12-16T12:43:00-03:00",
   "cierre": "2026-12-17T13:30:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3756-857-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -1275,8 +1096,36 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
+ },
+ {
+  "codigo": "2756-273-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DE SHOW ARTISTICO PARA CEREMONIA DE PREMIACION DE ESTUDIANTES ORGANIZADA POR DAEM SAN ANTONIO",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE SAN ANTONIO",
+  "region": "Región de Valparaíso",
+  "comuna": "",
+  "monto": 1000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T11:11:00-03:00",
+  "cierre": "2026-12-17T14:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2756-273-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 8,
+    "terminos": [
+     "ceremonia",
+     "show artistico"
+    ]
+   }
+  },
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "691232-123-COT26",
@@ -1292,7 +1141,8 @@
   "publicada": "2026-12-16T11:04:00-03:00",
   "cierre": "2026-12-17T14:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=691232-123-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -1301,8 +1151,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1049-2072-COT26",
@@ -1318,7 +1168,8 @@
   "publicada": "2026-12-16T14:31:00-03:00",
   "cierre": "2026-12-17T14:50:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1049-2072-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 8,
@@ -1328,8 +1179,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1057702-26-COT26",
@@ -1345,7 +1196,8 @@
   "publicada": "2026-12-16T12:44:00-03:00",
   "cierre": "2026-12-17T15:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1057702-26-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -1355,8 +1207,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1750-104-COT26",
@@ -1372,7 +1224,8 @@
   "publicada": "2026-12-15T16:00:00-03:00",
   "cierre": "2026-12-17T15:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1750-104-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 6,
@@ -1382,8 +1235,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4280-580-COT26",
@@ -1399,7 +1252,8 @@
   "publicada": "2026-12-16T13:03:00-03:00",
   "cierre": "2026-12-17T15:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=4280-580-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -1408,8 +1262,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "5590-513-COT26",
@@ -1425,7 +1279,8 @@
   "publicada": "2026-12-15T13:16:00-03:00",
   "cierre": "2026-12-17T15:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=5590-513-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -1435,8 +1290,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "682935-37-COT26",
@@ -1452,7 +1307,8 @@
   "publicada": "2026-12-16T14:57:00-03:00",
   "cierre": "2026-12-17T15:10:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=682935-37-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -1461,8 +1317,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1391-821-COT26",
@@ -1478,7 +1334,8 @@
   "publicada": "2026-12-16T15:06:00-03:00",
   "cierre": "2026-12-17T15:30:00-03:00",
   "ofertas": 1,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1391-821-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -1488,8 +1345,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3740-260-COT26",
@@ -1505,7 +1362,8 @@
   "publicada": "2026-12-15T15:29:00-03:00",
   "cierre": "2026-12-17T15:30:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3740-260-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 8,
@@ -1515,8 +1373,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "950-124-COT26",
@@ -1532,7 +1390,8 @@
   "publicada": "2026-12-15T13:03:00-03:00",
   "cierre": "2026-12-17T15:30:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=950-124-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 12,
@@ -1543,8 +1402,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1057536-1668-COT26",
@@ -1560,7 +1419,8 @@
   "publicada": "2026-12-16T15:38:00-03:00",
   "cierre": "2026-12-17T15:45:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1057536-1668-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -1569,8 +1429,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3265-232-COT26",
@@ -1586,7 +1446,8 @@
   "publicada": "2026-12-16T15:42:00-03:00",
   "cierre": "2026-12-17T15:45:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3265-232-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -1595,8 +1456,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1411-1817-COT26",
@@ -1612,7 +1473,8 @@
   "publicada": "2026-12-16T15:46:00-03:00",
   "cierre": "2026-12-17T15:50:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1411-1817-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -1639,7 +1501,8 @@
   "publicada": "2026-12-16T12:28:00-03:00",
   "cierre": "2026-12-17T16:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1002592-45-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -1665,7 +1528,8 @@
   "publicada": "2026-12-16T14:59:00-03:00",
   "cierre": "2026-12-17T16:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2069-3180-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -1691,7 +1555,8 @@
   "publicada": "2026-12-16T12:22:00-03:00",
   "cierre": "2026-12-17T16:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2172-32-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 8,
@@ -1718,7 +1583,8 @@
   "publicada": "2026-12-16T15:49:00-03:00",
   "cierre": "2026-12-17T16:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3507-895-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -1744,7 +1610,8 @@
   "publicada": "2026-12-16T12:50:00-03:00",
   "cierre": "2026-12-17T16:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=4280-579-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 8,
@@ -1771,7 +1638,8 @@
   "publicada": "2026-12-16T16:00:00-03:00",
   "cierre": "2026-12-17T16:10:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1549-5114-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -1797,7 +1665,8 @@
   "publicada": "2026-12-16T16:11:00-03:00",
   "cierre": "2026-12-17T16:15:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3703-593-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 6,
@@ -1824,7 +1693,8 @@
   "publicada": "2026-12-16T16:25:00-03:00",
   "cierre": "2026-12-17T16:30:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1252675-46-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -1851,7 +1721,8 @@
   "publicada": "2026-12-16T16:23:00-03:00",
   "cierre": "2026-12-17T16:30:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1298355-1433-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -1878,7 +1749,8 @@
   "publicada": "2026-12-16T15:22:00-03:00",
   "cierre": "2026-12-17T16:30:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3838-282-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 6,
@@ -1905,7 +1777,8 @@
   "publicada": "2026-12-16T16:36:00-03:00",
   "cierre": "2026-12-17T16:45:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=4609-362-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -1931,12 +1804,40 @@
   "publicada": "2026-12-16T16:50:00-03:00",
   "cierre": "2026-12-17T16:52:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2885-415-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
     "terminos": [
      "amplificacion"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "3479-1599-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Servicio Animacion y Espectaculo Navideño",
+  "descripcion": "Segundo llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE CALBUCO",
+  "region": "Región de los Lagos",
+  "comuna": "",
+  "monto": 1700000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T16:31:00-03:00",
+  "cierre": "2026-12-17T16:58:00-03:00",
+  "ofertas": 0,
+  "llamado": "2",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3479-1599-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "animacion"
     ]
    }
   },
@@ -1957,7 +1858,8 @@
   "publicada": "2026-12-16T13:13:00-03:00",
   "cierre": "2026-12-17T17:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=4454-930-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 6,
@@ -1984,7 +1886,7 @@
   "publicada": "2026-12-15T09:59:00-03:00",
   "cierre": "2026-12-17T17:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=603663-101-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -2011,7 +1913,8 @@
   "publicada": "2026-12-16T16:24:00-03:00",
   "cierre": "2026-12-17T17:07:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1137833-263-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -2038,7 +1941,8 @@
   "publicada": "2026-12-16T17:05:00-03:00",
   "cierre": "2026-12-17T17:15:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=4162-499-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -2065,7 +1969,8 @@
   "publicada": "2026-12-16T17:34:00-03:00",
   "cierre": "2026-12-17T17:35:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2765-724-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -2092,7 +1997,8 @@
   "publicada": "2026-12-16T17:35:00-03:00",
   "cierre": "2026-12-17T17:44:00-03:00",
   "ofertas": 2,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1057539-5495-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -2118,7 +2024,8 @@
   "publicada": "2026-12-16T17:45:00-03:00",
   "cierre": "2026-12-17T17:48:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1030177-131-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 8,
@@ -2146,7 +2053,8 @@
   "publicada": "2026-12-16T17:47:00-03:00",
   "cierre": "2026-12-17T17:50:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2731-1397-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 6,
@@ -2173,7 +2081,8 @@
   "publicada": "2026-12-16T17:37:00-03:00",
   "cierre": "2026-12-17T18:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1440-27-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 12,
@@ -2201,7 +2110,8 @@
   "publicada": "2026-12-16T18:33:00-03:00",
   "cierre": "2026-12-17T18:40:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3784-512-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 6,
@@ -2228,7 +2138,8 @@
   "publicada": "2026-12-16T18:38:00-03:00",
   "cierre": "2026-12-17T18:45:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=808-28-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -2255,7 +2166,8 @@
   "publicada": "2026-12-16T18:57:00-03:00",
   "cierre": "2026-12-17T18:59:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1524816-27-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -2267,6 +2179,33 @@
   },
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "2905-791-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "LIMPIEZA RÍO CRUCE LANCO.",
+  "descripcion": "Segundo llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE LANCO",
+  "region": "Región de Los Ríos",
+  "comuna": "",
+  "monto": 1300000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T17:13:00-03:00",
+  "cierre": "2026-12-17T20:46:00-03:00",
+  "ofertas": 0,
+  "llamado": "2",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2905-791-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
   "codigo": "5196-906-COT26",
@@ -2282,7 +2221,8 @@
   "publicada": "2026-12-16T20:45:00-03:00",
   "cierre": "2026-12-17T21:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=5196-906-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -2309,7 +2249,8 @@
   "publicada": "2026-12-16T19:46:00-03:00",
   "cierre": "2026-12-17T21:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=5420-180-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -2335,7 +2276,8 @@
   "publicada": "2026-12-16T23:00:00-03:00",
   "cierre": "2026-12-17T23:01:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=5517-642-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -2362,7 +2304,8 @@
   "publicada": "2026-12-15T22:49:00-03:00",
   "cierre": "2026-12-18T08:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1093-55-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -2389,7 +2332,8 @@
   "publicada": "2026-12-16T17:18:00-03:00",
   "cierre": "2026-12-18T08:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=4371-482-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 8,
@@ -2397,6 +2341,34 @@
      "insumos de aseo",
      "aseo",
      "higiene"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "3853-785-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Servicio de amplificación y animación",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE RIO BUENO",
+  "region": "Región de Los Ríos",
+  "comuna": "",
+  "monto": 353982,
+  "moneda": "CLP",
+  "publicada": "2026-12-17T08:19:00-03:00",
+  "cierre": "2026-12-18T08:25:00-03:00",
+  "ofertas": 0,
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3853-785-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 8,
+    "terminos": [
+     "amplificacion",
+     "animacion"
     ]
    }
   },
@@ -2417,7 +2389,8 @@
   "publicada": "2026-12-16T17:28:00-03:00",
   "cierre": "2026-12-18T08:30:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3952-344-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -2444,12 +2417,39 @@
   "publicada": "2026-12-14T14:21:00-03:00",
   "cierre": "2026-12-18T09:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1272-22-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
     "terminos": [
      "desratizacion"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "1430-39-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Servicio de limpieza de techumbres, canaletas, limpieza de cámaras de desagüe y fabricación e instalación de portón metálico – SERNAGEOMIN Tarapacá.",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "SERVICIO NACIONAL DE GEOLOGIA Y MINERIA",
+  "region": "Región de Tarapacá",
+  "comuna": "",
+  "monto": 6700000,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T10:50:00-03:00",
+  "cierre": "2026-12-18T09:00:00-03:00",
+  "ofertas": 2,
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1430-39-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
     ]
    }
   },
@@ -2470,7 +2470,8 @@
   "publicada": "2026-12-16T19:36:00-03:00",
   "cierre": "2026-12-18T09:00:00-03:00",
   "ofertas": 1,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1538637-30-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -2497,7 +2498,8 @@
   "publicada": "2026-12-16T16:05:00-03:00",
   "cierre": "2026-12-18T09:00:00-03:00",
   "ofertas": 1,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2546-1296-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -2524,7 +2526,8 @@
   "publicada": "2026-12-16T17:24:00-03:00",
   "cierre": "2026-12-18T09:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=4377-695-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -2535,6 +2538,89 @@
   },
   "recomendacion": "Revisar",
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "759-466-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQUISICIÓN DE ARTICULOS DE ASEO PARA SEREMI MAULE",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "SUBSECRETARIA DEL MINISTERIO DE JUSTICIA",
+  "region": "Región del Maule",
+  "comuna": "",
+  "monto": 970000,
+  "moneda": "CLP",
+  "publicada": "2026-12-17T09:04:00-03:00",
+  "cierre": "2026-12-18T09:30:00-03:00",
+  "ofertas": 0,
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=759-466-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "articulos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "759-469-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQUISICIÓN DE ARTICULOS DE ASEO PARA SEREMI REGION DE ARICA",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "SUBSECRETARIA DEL MINISTERIO DE JUSTICIA",
+  "region": "Región de Arica y Parinacota",
+  "comuna": "",
+  "monto": 207790,
+  "moneda": "CLP",
+  "publicada": "2026-12-17T09:22:00-03:00",
+  "cierre": "2026-12-18T09:30:00-03:00",
+  "ofertas": 0,
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=759-469-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "articulos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "1057498-2988-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "OA GEL PARA ECOGRAFIA 4 A 5 LT / TOALLA IMPREGNADA DE ALCOHOL 15 X 15 CM (IPA PAD) (LIMPIEZA DE SUPERFICIES)",
+  "descripcion": "Segundo llamado",
+  "productos": [],
+  "organismo": "SERVICIO DE SALUD SUR HOSPITAL SANATORIO EL PINO",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 311399,
+  "moneda": "CLP",
+  "publicada": "2026-12-15T17:18:00-03:00",
+  "cierre": "2026-12-18T09:47:00-03:00",
+  "ofertas": 14,
+  "llamado": "2",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1057498-2988-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Ya tiene 14 ofertas: hay mucha competencia."
  },
  {
   "codigo": "1057544-384-COT26",
@@ -2550,12 +2636,41 @@
   "publicada": "2026-12-16T12:36:00-03:00",
   "cierre": "2026-12-18T10:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1057544-384-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
     "terminos": [
      "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "1079563-430-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "CONTRATACIÓN SERVICIO DE ALIMENTACIÓN CON MOTIVO DE LA FIESTA DE NAVIDAD AÑO 2026 PARA EL PERSONAL DE LA 6TA. COMISARÍA SAN VICENTE Y SUS DESTACAMENTOS DEPENDIENTES DE LA PREFECTURA CACHAPOAL N° 11",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "SECCIÓN COMPRAS VI ZONA",
+  "region": "Región del Libertador General Bernardo O´Higgins",
+  "comuna": "",
+  "monto": 938136,
+  "moneda": "CLP",
+  "publicada": "2026-12-17T09:25:00-03:00",
+  "cierre": "2026-12-18T10:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1079563-430-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "fiesta",
+     "navidad"
     ]
    }
   },
@@ -2576,7 +2691,8 @@
   "publicada": "2026-12-16T16:48:00-03:00",
   "cierre": "2026-12-18T10:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1305543-135-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -2603,7 +2719,8 @@
   "publicada": "2026-12-16T01:12:00-03:00",
   "cierre": "2026-12-18T10:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=354-142-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 8,
@@ -2630,13 +2747,71 @@
   "publicada": "2026-12-16T15:09:00-03:00",
   "cierre": "2026-12-18T10:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=4236-763-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 6,
     "terminos": [
      "amplificacion",
      "iluminacion"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "1057708-3-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Celebración Navidad 2026 Bienestar",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "SERVICIO DE SALUD NUBLE HOSPITAL DE QUIRIHUE",
+  "region": "Región del Ñuble",
+  "comuna": "",
+  "monto": 800000,
+  "moneda": "CLP",
+  "publicada": "2026-12-17T09:20:00-03:00",
+  "cierre": "2026-12-18T10:30:00-03:00",
+  "ofertas": 0,
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1057708-3-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "celebracion",
+     "navidad"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "3917-201-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Servicio de control de plagas fumigacion y sanitizacion unidades educativas de la comuna de Taltal y Paposo",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE TALTAL",
+  "region": "Región de Antofagasta",
+  "comuna": "",
+  "monto": 2558500,
+  "moneda": "CLP",
+  "publicada": "2026-12-17T09:49:00-03:00",
+  "cierre": "2026-12-18T11:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3917-201-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 10,
+    "terminos": [
+     "sanitizacion",
+     "fumigacion",
+     "control de plagas"
     ]
    }
   },
@@ -2657,7 +2832,8 @@
   "publicada": "2026-12-16T09:46:00-03:00",
   "cierre": "2026-12-18T11:30:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=316-629-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 6,
@@ -2684,7 +2860,8 @@
   "publicada": "2026-12-16T12:37:00-03:00",
   "cierre": "2026-12-18T12:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2703-338-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 8,
@@ -2712,7 +2889,8 @@
   "publicada": "2026-12-16T17:55:00-03:00",
   "cierre": "2026-12-18T12:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=4457-164-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -2739,7 +2917,8 @@
   "publicada": "2026-12-15T13:15:00-03:00",
   "cierre": "2026-12-18T12:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=803-37-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -2765,7 +2944,8 @@
   "publicada": "2026-12-16T12:43:00-03:00",
   "cierre": "2026-12-18T13:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2177-134-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -2791,7 +2971,8 @@
   "publicada": "2026-12-15T15:55:00-03:00",
   "cierre": "2026-12-18T15:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=625-422-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -2818,7 +2999,8 @@
   "publicada": "2026-12-16T15:18:00-03:00",
   "cierre": "2026-12-18T15:30:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=885-1038-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -2845,7 +3027,8 @@
   "publicada": "2026-12-16T18:49:00-03:00",
   "cierre": "2026-12-18T17:30:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3704-266-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -2871,7 +3054,8 @@
   "publicada": "2026-12-16T13:14:00-03:00",
   "cierre": "2026-12-19T09:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1271356-155-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -2882,6 +3066,62 @@
   },
   "recomendacion": "Revisar",
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "759-470-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DE ASEO - SEREMI VALPARAISO",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "SUBSECRETARIA DEL MINISTERIO DE JUSTICIA",
+  "region": "Región de Valparaíso",
+  "comuna": "",
+  "monto": 2320500,
+  "moneda": "CLP",
+  "publicada": "2026-12-17T09:39:00-03:00",
+  "cierre": "2026-12-21T08:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=759-470-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "servicio de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "1143-293-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "INSUMOS DE ASEO - DPR BIOBIO",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "DELEGACIÓN PRESIDENCIAL REGIONAL DEL BIOBÍO",
+  "region": "Región del Biobío",
+  "comuna": "",
+  "monto": 517853,
+  "moneda": "CLP",
+  "publicada": "2026-12-17T09:01:00-03:00",
+  "cierre": "2026-12-21T09:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1143-293-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "insumos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
   "codigo": "539119-212-COT26",
@@ -2897,7 +3137,8 @@
   "publicada": "2026-12-16T12:25:00-03:00",
   "cierre": "2026-12-21T10:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=539119-212-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -2923,7 +3164,8 @@
   "publicada": "2026-12-16T12:37:00-03:00",
   "cierre": "2026-12-21T10:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=539119-213-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -2949,7 +3191,8 @@
   "publicada": "2026-12-16T11:44:00-03:00",
   "cierre": "2026-12-21T12:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1475050-99-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 8,
@@ -2976,7 +3219,8 @@
   "publicada": "2026-12-16T15:54:00-03:00",
   "cierre": "2026-12-21T12:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1501-30-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -3002,7 +3246,8 @@
   "publicada": "2026-12-15T16:25:00-03:00",
   "cierre": "2026-12-21T12:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=5761-144-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -3028,7 +3273,8 @@
   "publicada": "2026-12-16T13:26:00-03:00",
   "cierre": "2026-12-21T14:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=4642-485-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 4,
@@ -3115,7 +3361,8 @@
   "publicada": "2026-12-16T12:34:00-03:00",
   "cierre": "2026-12-21T15:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=4839-15-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -3205,7 +3452,8 @@
   "publicada": "2026-12-16T20:12:00-03:00",
   "cierre": "2026-12-21T15:30:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1172239-115-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -3382,7 +3630,8 @@
   "publicada": "2026-12-16T12:11:00-03:00",
   "cierre": "2026-12-22T08:00:00-03:00",
   "ofertas": 0,
-  "url": "",
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=759-462-COT26",
   "rubros": {
    "aseo": {
     "puntaje": 6,
@@ -3484,6 +3733,34 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
+  "codigo": "891-71-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SUMINISTRO DE SERVICIO DE ASEO Y ESTAFETA EN DEPENDENCIAS DE LA DIRECCIÓN  GENERAL DE AGUAS, OFICINA PROVINCIAL BIOBÍO DGA REGIÓN DEL BIOBÍO, PARA EL AÑO  2027",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+  "region": "Región del Biobío",
+  "comuna": "",
+  "monto": 2460000,
+  "moneda": "CLP",
+  "publicada": "2026-12-17T09:35:00-03:00",
+  "cierre": "2026-12-22T15:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=891-71-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "servicio de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "1346279-16-L126",
   "tipo": "Licitación",
   "nombre": "P02 AHU SERVICIO DE “CONTROL DE PLAGAS (DESRATIZACION, DESINSECTACION Y DESOIFECCION) DEL CENTRO LAE-IP ARICA",
@@ -3513,6 +3790,33 @@
   },
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "1733-214-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Desratización perimetral Edificio INFOR Valdivia. Desde 04/01/2027 hasta 31/12/2027, de acuerdo a TDR adjunto.",
+  "descripcion": "Primer llamado",
+  "productos": [],
+  "organismo": "INSTITUTO FORESTAL",
+  "region": "Región de Los Ríos",
+  "comuna": "",
+  "monto": 1500000,
+  "moneda": "CLP",
+  "publicada": "2026-12-17T08:32:00-03:00",
+  "cierre": "2026-12-23T15:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "1",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1733-214-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "desratizacion"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
   "codigo": "1746-48-LE26",
@@ -4428,6 +4732,35 @@
   },
   "recomendacion": "Revisar",
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "2273-72-LE26",
+  "tipo": "Licitación",
+  "nombre": "SERVICIO DE PRODUCCIÓN DE EVENTOS DE PROGRAMA DE VERANO 2027",
+  "descripcion": "SERVICIO DE PRODUCCIÓN DE EVENTOS DE\r\nPROGRAMA DE VERANO 2027",
+  "productos": [
+   "Camping SEGÚN LAS BAE Y EETT."
+  ],
+  "organismo": "I MUNICIPALIDAD DE LA PINTANA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "La Pintana",
+  "monto": 15600000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-17T09:48:11.343000-03:00",
+  "cierre": "2026-12-28T16:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2273-72-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "produccion de eventos",
+     "eventos"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
   "codigo": "1057429-136-LE26",
