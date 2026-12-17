@@ -9,7 +9,7 @@ from .oportunidades import leer_fecha, normalizar
 DIAS = ["lun", "mar", "mié", "jue", "vie", "sáb", "dom"]
 MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
 
-SITIO = "https://dmotles95-png.github.io/oferta-lista/"
+SITIO = "https://ofertalista.github.io/oferta-lista/"
 FORMULARIO = "https://docs.google.com/forms/d/e/1FAIpQLScutPZaN6u9BPjESEaiCnEQ6wfg-EMu_vJ6bNJPMdN9sow_LQ/viewform"
 FUENTE = "Fuente: Dirección ChileCompra, con datos de la API pública de Mercado Público."
 INDEPENDIENTE = "Oferta Lista es un servicio independiente. No es parte de ChileCompra ni de Mercado Público."
