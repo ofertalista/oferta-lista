@@ -1,4 +1,4 @@
-# El informe gratis es uno solo por empresa (A-033)
+# El informe gratis es uno solo por empresa (A-035)
 
 Rama `informe-muestra`, 18 de diciembre de 2026. Va encima de `guias` (pull request #13): al fusionarla se fusionan las dos.
 
