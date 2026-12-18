@@ -1,3 +1,51 @@
+# El informe gratis es uno solo por empresa (A-035)
+
+Rama `informe-muestra`, 18 de diciembre de 2026. Va encima de `guias` (pull request #13): al fusionarla se fusionan las dos.
+
+## Por qué
+
+Daniel (18-dic, 10:20): que reciban el informe gratis una sola vez, explicándoles cómo funciona, y que después paguen, para que no se acostumbren a recibir gratis los lunes. Después del informe se les invita al plan Básico ($14.990 al mes; los primeros 10 pagan $9.990 el primer mes). El cobro es por transferencia con aviso por correo (A-010).
+
+## Qué cambió
+
+| Qué | Dónde |
+|---|---|
+| «Resumen gratis cada lunes» pasa a «Informe gratis», una vez por empresa: descripción, botón de la cabecera, portada, «Cómo funciona», tarjeta de planes, nota de pago, cierre y pie | `docs/index.html` |
+| Pregunta nueva «¿El informe gratis llega todas las semanas?» y el pago por transferencia en «¿Cómo pago y cómo cancelo?» | `docs/index.html` |
+| Botón, lista vacía, cierre y pie de las páginas por rubro y región; cierre de las guías; privacidad (para qué usamos los datos) | `oferta_lista/generar.py` |
+| Textos del botón y de la lista vacía que arma el navegador | `docs/lista.js` |
+
+No cambian los datos, la API, el workflow ni el ticket. Las páginas de `docs/oportunidades/` toman los textos nuevos en la primera corrida después de fusionar.
+
+## Pruebas
+
+`python -m unittest discover -s tests`: 45 de 45. Capturas en Chrome sin ventana a 1440 y 390 px: sin errores ni desborde.
+
+---
+
+# Guías para Google: Compra Ágil y letras de una licitación (T-37)
+
+Rama `guias`, 17 de diciembre de 2026. Plan para crecer (A-028): las piezas educativas de LinkedIn también como páginas del sitio, para que Google las muestre.
+
+## Qué cambió
+
+| Qué | Dónde |
+|---|---|
+| `GUIAS`: las dos piezas aprobadas por Daniel («¿Qué es una Compra Ágil?» y «¿Qué dicen las letras de una licitación?»), con sus datos fechados y su fuente, tal como en la hoja Contenido | `oferta_lista/generar.py` |
+| `pagina_guia()` y `pagina_guias()`: `docs/aprende/compra-agil.html`, `docs/aprende/letras-de-una-licitacion.html` y el índice `docs/aprende/`, con la misma plantilla que privacidad (un nivel bajo `docs/`) | `oferta_lista/generar.py`, `oferta_lista/main.py` |
+| Enlace «Guías» en el pie de todas las páginas | `oferta_lista/generar.py`, `docs/index.html` |
+| Tabla de letras, recuadro de cierre y lista de guías | `docs/estilo.css` |
+| Las tres páginas en el sitemap | `docs/sitemap.xml` |
+| Una prueba nueva | `tests/test_oferta_lista.py` |
+
+Las guías son texto fijo: no cambian entre corridas. Las páginas de `docs/oportunidades/` no se regeneran en la rama; la primera corrida después de fusionar les pone el enlace «Guías» en el pie.
+
+## Pruebas
+
+`python -m unittest discover -s tests`: 45 de 45. Capturas en Chrome sin ventana a 1440 y 390 px: sin errores ni desborde.
+
+---
+
 # Páginas por región, privacidad y una línea para preguntar (T-18, T-13, T-34)
 
 Rama `regiones-privacidad`, 17 de diciembre de 2026. Plan para crecer (A-028), con el sí de Daniel del 17-dic a las 20:12.
