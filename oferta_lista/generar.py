@@ -256,7 +256,7 @@ def _pagina(titulo, cuerpo, actual, rubros, descripcion, ruta=None, en_oportunid
 </main>
 <footer class="pie"><div class="contenedor">
 <a class="marca" href="../">{_logo("logo-fondo-oscuro.svg")}</a>
-<nav aria-label="Pie de página">{pie_rubros}<a href="../#planes">Planes</a><a href="{FORMULARIO}">Recibe el resumen gratis</a><a href="../privacidad/">Privacidad</a></nav>
+<nav aria-label="Pie de página">{pie_rubros}<a href="../#planes">Planes</a><a href="{FORMULARIO}">Recibe el resumen gratis</a><a href="../aprende/">Guías</a><a href="../privacidad/">Privacidad</a></nav>
 <div class="pie-texto"><p>{e(AVISO)}</p><p>{e(FUENTE)} {e(INDEPENDIENTE)}</p></div>
 </div></footer>
 <script src="../lista.js" defer></script>
@@ -380,6 +380,102 @@ def pagina_rubro(rubro, ops, rubros, ahora, horas_minimas=None, region=None, con
         ruta=f"oportunidades/{archivo_region(rubro.id, region)}" if region else None,
     )
 
+
+
+# Guías (T-37): las piezas educativas de LinkedIn, como páginas para Google.
+# Texto fijo con datos fechados y su fuente. Viven en docs/aprende/ (un nivel, como privacidad).
+GUIAS = [
+    {
+        "archivo": "compra-agil.html",
+        "titulo": "¿Qué es una Compra Ágil?",
+        "corto": "Compra Ágil",
+        "descripcion": "Qué es una Compra Ágil de Mercado Público, hasta qué monto cubre, quién puede cotizar en el primer llamado y por qué hay que revisarlas a diario.",
+        "entrada": "La forma más corta de venderle al Estado, explicada en simple.",
+        "cuerpo": (
+            "<h2>Qué es</h2>"
+            "<p>Un organismo público publica lo que necesita en Mercado Público, las empresas cotizan en línea y el organismo elige.</p>"
+            "<h2>Tres datos que conviene tener claros</h2>"
+            "<ol>"
+            "<li>Desde el 12 de diciembre de 2024 cubre compras de hasta 100 UTM. Antes eran 30.</li>"
+            "<li>El primer llamado de cada Compra Ágil es solo para empresas de menor tamaño.</li>"
+            "<li>Se cotiza en el mismo formulario: monto, plazo de entrega y ficha técnica, más una declaración de que no hay conflicto de interés.</li>"
+            "</ol>"
+            "<h2>Lo difícil es enterarse a tiempo</h2>"
+            "<p>En aseo, de las 67 Compras Ágiles abiertas el 16 de diciembre de 2026, 47 cerraban en menos de 24 horas: siete de cada diez. "
+            "La mitad pedía $600.000 o menos.</p>"
+            "<p>En nuestras listas, las que pasaron a segundo llamado llevan el aviso «Segundo llamado», con su nuevo cierre.</p>"
+        ),
+        "fuente": "Fuente: Dirección ChileCompra (chilecompra.cl). Conteo de Oferta Lista con su filtro de aseo, al 16 de diciembre de 2026 a las 19:46.",
+    },
+    {
+        "archivo": "letras-de-una-licitacion.html",
+        "titulo": "¿Qué dicen las letras de una licitación?",
+        "corto": "Letras de una licitación",
+        "descripcion": "Qué significan L1, LE, LP y LR en el código de una licitación de Mercado Público, sus tramos en UTM y el plazo mínimo para ofertar.",
+        "entrada": "El código de cada licitación dice de qué tamaño es la compra y cuánto tiempo hay para ofertar.",
+        "cuerpo": (
+            "<p>Cada licitación de Mercado Público tiene un código, como 2123-30-<strong>LE</strong>26. Las letras indican el tamaño de la compra, en UTM, "
+            "y el tamaño fija el plazo mínimo para ofertar.</p>"
+            '<div class="tabla-guia"><table>'
+            "<thead><tr><th>Letras</th><th>Tamaño de la compra</th><th>Plazo mínimo para ofertar</th></tr></thead>"
+            "<tbody>"
+            "<tr><td>L1</td><td>Menos de 100 UTM</td><td>5 días corridos</td></tr>"
+            "<tr><td>LE</td><td>Desde 100 y menos de 1.000 UTM</td><td>10 días corridos (se puede rebajar hasta 5)</td></tr>"
+            "<tr><td>LP</td><td>Desde 1.000 y menos de 5.000 UTM</td><td>20 días corridos (se puede rebajar hasta 10)</td></tr>"
+            "<tr><td>LR</td><td>5.000 UTM o más</td><td>30 días corridos</td></tr>"
+            "</tbody></table></div>"
+            "<p>La LQ ya no existe: ChileCompra la eliminó el 23 de octubre de 2025.</p>"
+            "<h2>En aseo, la mayoría son LE</h2>"
+            "<p>De las 39 licitaciones de aseo abiertas el 17 de diciembre de 2026, 26 eran LE, 5 LP, 4 L1 y 4 LR.</p>"
+            "<p>Mirar la letra es la forma más rápida de saber de qué tamaño es el contrato y cuánto tiempo hay para preparar la oferta.</p>"
+        ),
+        "fuente": "Fuente: Dirección ChileCompra (glosario de tipos de licitación y noticia del 24 de octubre de 2025) y Decreto 661 de 2024 de Hacienda, artículos 36 y 46. "
+                  "Conteo de Oferta Lista con su filtro de aseo, con datos al 17 de diciembre de 2026 a las 00:24.",
+    },
+]
+
+
+def _cierre_guia():
+    return (
+        '<div class="guia-sigue"><p>Mira las compras abiertas hoy: '
+        '<a href="../oportunidades/aseo.html">Aseo y limpieza</a> · '
+        '<a href="../oportunidades/produccion-eventos.html">Producción de eventos</a>.</p>'
+        f'<p>Cada lunes te mandamos gratis las de tu rubro y región: <a href="{FORMULARIO}">inscríbete en el formulario</a>.</p></div>'
+    )
+
+
+def pagina_guia(guia, rubros):
+    otras = "".join(
+        f'<a href="{e(g["archivo"])}">{e(g["titulo"])}</a>' for g in GUIAS if g is not guia
+    )
+    cuerpo = (
+        f'<div class="titular"><p class="etiqueta">Guías · {e(guia["corto"])}</p><h1>{e(guia["titulo"])}</h1>'
+        f'<p class="entrada">{e(guia["entrada"])}</p></div>'
+        f'<article class="texto-legal guia">{guia["cuerpo"]}{_cierre_guia()}'
+        f'<p class="nota">{e(guia["fuente"])} {e(INDEPENDIENTE)}</p>'
+        f'<p class="otras-guias">Otra guía: {otras}</p></article>'
+    )
+    return _pagina(
+        f"{guia['titulo']} | Oferta Lista", cuerpo, None, rubros, guia["descripcion"],
+        ruta=f"aprende/{guia['archivo']}", en_oportunidades=False,
+    )
+
+
+def pagina_guias(rubros):
+    items = "".join(
+        f'<li><a href="{e(g["archivo"])}"><strong>{e(g["titulo"])}</strong><span>{e(g["entrada"])}</span></a></li>'
+        for g in GUIAS
+    )
+    cuerpo = (
+        '<div class="titular"><p class="etiqueta">Guías</p><h1>Lo básico para venderle al Estado</h1>'
+        '<p class="entrada">Explicaciones cortas, con datos reales y su fuente.</p></div>'
+        f'<ul class="lista-guias">{items}</ul>'
+    )
+    return _pagina(
+        "Guías para venderle al Estado | Oferta Lista", cuerpo, None, rubros,
+        "Guías cortas sobre Mercado Público: qué es una Compra Ágil y qué dicen las letras de una licitación.",
+        ruta="aprende/", en_oportunidades=False,
+    )
 
 def pagina_privacidad(rubros):
     """docs/privacidad/: qué datos guardamos y para qué (T-13). Sin nombres ni correos personales."""

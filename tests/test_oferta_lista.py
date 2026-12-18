@@ -273,6 +273,19 @@ class TestProcesoCompleto(unittest.TestCase):
         for prohibido in ("dmotles", "@gmail.com", "Daniel"):
             self.assertNotIn(prohibido, pagina)
 
+    def test_guias(self):
+        """T-37: las guías salen con el resto, con su fuente, sin datos personales y enlazadas entre sí."""
+        carpeta = self.tmp / "docs" / "aprende"
+        indice = (carpeta / "index.html").read_text("utf-8")
+        for guia in generar.GUIAS:
+            self.assertIn(f'href="{guia["archivo"]}"', indice)
+            pagina = (carpeta / guia["archivo"]).read_text("utf-8")
+            self.assertIn("Fuente: Dirección ChileCompra", pagina)
+            self.assertIn(f'href="{generar.SITIO}aprende/{guia["archivo"]}"', pagina)
+            self.assertIn('href="../oportunidades/aseo.html"', pagina)
+            for prohibido in ("dmotles", "@gmail.com", "Daniel"):
+                self.assertNotIn(prohibido, pagina)
+
     def test_solo_paginas_no_toca_los_datos(self):
         carpeta = self.tmp / "docs" / "oportunidades"
         antes = {p.name: p.read_text("utf-8") for p in carpeta.iterdir()}
@@ -338,6 +351,8 @@ class TestDireccion(unittest.TestCase):
             for reg in generar.REGIONES:
                 self.assertIn(f"{generar.SITIO}oportunidades/{generar.archivo_region(rubro_id, reg)}", texto)
         self.assertIn(f"{generar.SITIO}privacidad/", texto)
+        for guia in generar.GUIAS:
+            self.assertIn(f"{generar.SITIO}aprende/{guia['archivo']}", texto)
 
     def test_sitemap_usa_el_sitio(self):
         direcciones = re.findall(r"<loc>([^<]+)</loc>", (RAIZ / "docs" / "sitemap.xml").read_text("utf-8"))

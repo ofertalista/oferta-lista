@@ -1,3 +1,26 @@
+# Guías para Google: Compra Ágil y letras de una licitación (T-37)
+
+Rama `guias`, 17 de diciembre de 2026. Plan para crecer (A-028): las piezas educativas de LinkedIn también como páginas del sitio, para que Google las muestre.
+
+## Qué cambió
+
+| Qué | Dónde |
+|---|---|
+| `GUIAS`: las dos piezas aprobadas por Daniel («¿Qué es una Compra Ágil?» y «¿Qué dicen las letras de una licitación?»), con sus datos fechados y su fuente, tal como en la hoja Contenido | `oferta_lista/generar.py` |
+| `pagina_guia()` y `pagina_guias()`: `docs/aprende/compra-agil.html`, `docs/aprende/letras-de-una-licitacion.html` y el índice `docs/aprende/`, con la misma plantilla que privacidad (un nivel bajo `docs/`) | `oferta_lista/generar.py`, `oferta_lista/main.py` |
+| Enlace «Guías» en el pie de todas las páginas | `oferta_lista/generar.py`, `docs/index.html` |
+| Tabla de letras, recuadro de cierre y lista de guías | `docs/estilo.css` |
+| Las tres páginas en el sitemap | `docs/sitemap.xml` |
+| Una prueba nueva | `tests/test_oferta_lista.py` |
+
+Las guías son texto fijo: no cambian entre corridas. Las páginas de `docs/oportunidades/` no se regeneran en la rama; la primera corrida después de fusionar les pone el enlace «Guías» en el pie.
+
+## Pruebas
+
+`python -m unittest discover -s tests`: 45 de 45. Capturas en Chrome sin ventana a 1440 y 390 px: sin errores ni desborde.
+
+---
+
 # Páginas por región, privacidad y una línea para preguntar (T-18, T-13, T-34)
 
 Rama `regiones-privacidad`, 17 de diciembre de 2026. Plan para crecer (A-028), con el sí de Daniel del 17-dic a las 20:12.

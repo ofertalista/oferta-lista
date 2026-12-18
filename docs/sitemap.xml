@@ -37,4 +37,7 @@
   <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/aseo-aysen.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://ofertalista.github.io/oferta-lista/oportunidades/aseo-magallanes.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://ofertalista.github.io/oferta-lista/privacidad/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/aprende/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/aprende/compra-agil.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://ofertalista.github.io/oferta-lista/aprende/letras-de-una-licitacion.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 </urlset>
