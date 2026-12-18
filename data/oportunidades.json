@@ -5225,6 +5225,37 @@
   "subtipo": "servicio"
  },
  {
+  "codigo": "1233829-16-LP26",
+  "tipo": "Licitación",
+  "nombre": "SERVICIO DE PRODUCCIÓN GENERAL FERIA DEL LIBRO DE VITACURA 2027",
+  "descripcion": "El objeto de la presente licitación es contratar a una persona natural o jurídica, para que preste el Servicio de Producción General del evento denominado Feria del Libro de Vitacura 2027, el cual se realizará en Lo Matta Cultural de Vitacura, ubicado en Avenida Kennedy N°9350, comuna de Vitacura, los días, viernes 2, sábado 3 y domingo 4 de abril de 2027, en horario de 10:00 a 19:00 horas, conforme a los requerimientos y exigencias que se describen en las BAE, BT y demás documentos del proceso licitatorio",
+  "productos": [
+   "Producción de eventos Servicio de Producción General del evento denominado Feria del Libro de Vitacura 2027, a realizar en Lo Matta Cultural, ubicado en Avenida Kennedy N°9350, comuna de Vitacura, los días, viernes 2, sábado 3 y domingo 4 de abril de 2027, en horario de 10:00 "
+  ],
+  "organismo": "CORPORACION CULTURAL DE VITACURA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Vitacura",
+  "monto": 125000000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-17T16:58:31.613000-03:00",
+  "cierre": "2027-01-15T11:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1233829-16-LP26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 7,
+    "terminos": [
+     "produccion de eventos",
+     "evento",
+     "eventos",
+     "feria"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "3935-144-LR26",
   "tipo": "Licitación",
   "nombre": "PROVISION DE MANO DE OBRA PARA SERVICIO DE ASEO MANTENIMIENTO DE AREAS VERDES Y OTROS SERVICIOS COMUNITARIOS EN LA COMUNA DE FREIRE",
@@ -5280,6 +5311,36 @@
      "limpieza",
      "desinfeccion",
      "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "servicio"
+ },
+ {
+  "codigo": "1069417-35-LR26",
+  "tipo": "Licitación",
+  "nombre": "LIMPIEZA Y DESINFECCIÓN DE SUPERFICIES - DISAMU.",
+  "descripcion": "La necesidad de contar con un Contrato de Suministro de SERVICIOS DE “LIMPIEZA Y DESINFECCIÓN DE SUPERFICIES” PARA ESTABLECIMIENTOS Y UNIDADES DEPENDIENTE DE LA DIRECCIÓN DE SALUD DE LA ILUSTRE MUNICIPALIDAD DE CHILLÁN.",
+  "productos": [
+   "Servicios de limpieza de edificios La necesidad de contar con un Contrato de Suministro de SERVICIOS DE “LIMPIEZA Y DESINFECCIÓN DE SUPERFICIES” PARA ESTABLECIMIENTOS Y UNIDADES DEPENDIENTE DE LA DIRECCIÓN DE SALUD DE LA ILUSTRE MUNICIPALIDAD DE CHILLÁN."
+  ],
+  "organismo": "I MUNICIPALIDAD DE CHILLAN",
+  "region": "Región del Ñuble",
+  "comuna": "Huechuraba",
+  "monto": 860000000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-17T14:10:52.920000-03:00",
+  "cierre": "2027-01-18T15:01:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1069417-35-LR26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 8,
+    "terminos": [
+     "limpieza",
+     "desinfeccion"
     ]
    }
   },
