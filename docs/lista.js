@@ -159,7 +159,7 @@
   function estado(titulo, texto, ...acciones) {
     return el("div", { class: "estado" }, el("h3", null, titulo), el("p", null, texto), el("div", { class: "acciones" }, ...acciones));
   }
-  const botonResumen = (clase) => el("a", { class: clase || "boton", href: formulario() }, "Recibe el resumen gratis");
+  const botonResumen = (clase) => el("a", { class: clase || "boton", href: formulario() }, "Pide tu informe gratis");
   function boton(texto, clase, alHacerClic) {
     const b = el("button", { type: "button", class: clase }, texto);
     b.addEventListener("click", alHacerClic);
@@ -302,7 +302,7 @@
 
     if (!unicas().length) {
       panel.replaceChildren(estado("Ahora no hay compras abiertas",
-        "La lista se renueva cada mañana con lo que se publica en Mercado Público. Con el resumen gratis te llegan los lunes las que estén abiertas.",
+        "La lista se renueva cada mañana con lo que se publica en Mercado Público. Pide un informe gratis y te mandamos las que estén abiertas en tu rubro y región.",
         botonResumen()));
       document.querySelectorAll("[data-total]").forEach((n) => { n.textContent = "0"; });
       return;

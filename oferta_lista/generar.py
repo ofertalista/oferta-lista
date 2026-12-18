@@ -248,7 +248,7 @@ def _pagina(titulo, cuerpo, actual, rubros, descripcion, ruta=None, en_oportunid
 <header class="cabecera"><div class="contenedor">
 <a class="marca" href="../">{_logo("logo-fondo-oscuro.svg")}</a>
 <nav class="menu" aria-label="Principal"><a href="{op or './'}"{actual_op}>Oportunidades</a><a href="../#mapa">Regiones</a><a href="../#como">Cómo funciona</a><a href="../#planes">Planes</a><a href="../#preguntas">Preguntas</a></nav>
-<a class="boton lima chico" href="{FORMULARIO}">Resumen gratis</a>
+<a class="boton lima chico" href="{FORMULARIO}">Informe gratis</a>
 </div></header>
 <main class="pagina contenedor" id="contenido">
 {nav_rubros}
@@ -256,7 +256,7 @@ def _pagina(titulo, cuerpo, actual, rubros, descripcion, ruta=None, en_oportunid
 </main>
 <footer class="pie"><div class="contenedor">
 <a class="marca" href="../">{_logo("logo-fondo-oscuro.svg")}</a>
-<nav aria-label="Pie de página">{pie_rubros}<a href="../#planes">Planes</a><a href="{FORMULARIO}">Recibe el resumen gratis</a><a href="../aprende/">Guías</a><a href="../privacidad/">Privacidad</a></nav>
+<nav aria-label="Pie de página">{pie_rubros}<a href="../#planes">Planes</a><a href="{FORMULARIO}">Pide tu informe gratis</a><a href="../aprende/">Guías</a><a href="../privacidad/">Privacidad</a></nav>
 <div class="pie-texto"><p>{e(AVISO)}</p><p>{e(FUENTE)} {e(INDEPENDIENTE)}</p></div>
 </div></footer>
 <script src="../lista.js" defer></script>
@@ -364,12 +364,12 @@ def pagina_rubro(rubro, ops, rubros, ahora, horas_minimas=None, region=None, con
         f'<div class="panel">{CABEZAL if lista else ""}'
         f'<ul class="lista" data-vivo data-limite="30" data-minimas="{e(json.dumps(horas_minimas or {}, ensure_ascii=False))}" aria-label="Compras abiertas de {e(rubro.nombre.lower())}">{filas}</ul>'
         f'<div class="estado" data-vacio{vacio}><h2>Ahora no hay compras abiertas de este rubro{" en esta región" if region else ""}</h2>'
-        "<p>La lista se renueva cada mañana. Con el resumen gratis te llegan los lunes las que estén abiertas.</p>"
-        f'<a class="boton" href="{FORMULARIO}">Recibe el resumen gratis</a></div></div>'
+        "<p>La lista se renueva cada mañana. Pide un informe gratis y te mandamos las que estén abiertas en tu rubro y región.</p>"
+        f'<a class="boton" href="{FORMULARIO}">Pide tu informe gratis</a></div></div>'
         f'<div class="pie-lista"><p>El disco se vacía durante las últimas 24 horas. Fuente: Dirección ChileCompra.</p>{PREGUNTA}</div>'
         f"{regiones_html(rubro, conteos_region, region) if conteos_region is not None else ''}"
-        f'<aside class="cierre"><h2>Recíbelas en tu correo</h2><p>Un resumen los lunes con las compras abiertas de tu rubro. Es gratis y sin llamadas.</p>'
-        f'<a class="boton lima" href="{FORMULARIO}">Recibe el resumen gratis</a></aside>'
+        f'<aside class="cierre"><h2>Recíbelas en tu correo</h2><p>Pide un informe gratis con las compras abiertas de tu rubro y región. Una vez, sin compromiso y sin llamadas.</p>'
+        f'<a class="boton lima" href="{FORMULARIO}">Pide tu informe gratis</a></aside>'
     )
     return _pagina(
         f"{nombre}: compras abiertas del Estado | Oferta Lista",
@@ -440,7 +440,7 @@ def _cierre_guia():
         '<div class="guia-sigue"><p>Mira las compras abiertas hoy: '
         '<a href="../oportunidades/aseo.html">Aseo y limpieza</a> · '
         '<a href="../oportunidades/produccion-eventos.html">Producción de eventos</a>.</p>'
-        f'<p>Cada lunes te mandamos gratis las de tu rubro y región: <a href="{FORMULARIO}">inscríbete en el formulario</a>.</p></div>'
+        f'<p>¿Quieres ver las de tu rubro y región? <a href="{FORMULARIO}">Pide un informe gratis en el formulario</a>.</p></div>'
     )
 
 
@@ -485,7 +485,7 @@ def pagina_privacidad(rubros):
         '<div class="texto-legal">'
         '<h2>Qué datos pedimos</h2>'
         '<p>En el formulario de inscripción, que es de Google Forms, pedimos el nombre de tu empresa, tu correo, tu rubro y tus regiones. '
-        'Los usamos solo para mandarte el resumen de los lunes y responder lo que nos preguntes, por ejemplo el análisis de unas bases.</p>'
+        'Los usamos solo para mandarte el informe que pediste, los avisos si contratas un plan y las respuestas a lo que nos preguntes, por ejemplo el análisis de unas bases.</p>'
         '<h2>Qué no hacemos</h2>'
         '<p>No vendemos ni compartimos tus datos. No te llamamos: todo es por escrito.</p>'
         '<h2>Cómo dejar de recibir correos</h2>'
@@ -524,8 +524,8 @@ def pagina_indice(rubros, conteos, ahora):
         '<p class="entrada">Compras Ágiles y licitaciones de Mercado Público que siguen abiertas.</p>'
         f'<p class="nota">Actualizado el {e(_actualizado(ahora))}. Fuente: Dirección ChileCompra.</p></div>'
         f'<ul class="rubros">{filas}</ul>'
-        '<aside class="cierre"><h2>Recíbelas en tu correo</h2><p>Un resumen los lunes con las compras abiertas de tu rubro. Es gratis y sin llamadas.</p>'
-        f'<a class="boton lima" href="{FORMULARIO}">Recibe el resumen gratis</a></aside>'
+        '<aside class="cierre"><h2>Recíbelas en tu correo</h2><p>Pide un informe gratis con las compras abiertas de tu rubro y región. Una vez, sin compromiso y sin llamadas.</p>'
+        f'<a class="boton lima" href="{FORMULARIO}">Pide tu informe gratis</a></aside>'
     )
     return _pagina(
         "Compras del Estado abiertas por rubro | Oferta Lista",
