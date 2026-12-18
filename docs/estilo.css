@@ -343,6 +343,20 @@ p.ficha { font-size: .875rem; color: var(--gris); max-width: 520px; }
 }
 .pie-lista { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
 .pie-lista p { max-width: 640px; font-size: .8125rem; line-height: 1.5; color: var(--gris); }
+.pie-lista .pregunta a { color: var(--verde); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+/* Páginas por región (T-18): enlaces chicos, una franja que no compite con la lista */
+.por-region { margin-top: 28px; }
+.por-region h2 { font-size: .8125rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--gris); margin-bottom: 10px; }
+.por-region div { display: flex; flex-wrap: wrap; gap: 6px; }
+.por-region a { text-decoration: none; display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 6px 12px; border: 1px solid var(--linea); border-radius: 999px; font-size: .875rem; color: var(--negro); }
+.por-region a span { color: var(--gris); font-variant-numeric: tabular-nums; }
+.por-region a[aria-current="page"] { background: var(--verde); border-color: var(--verde); color: var(--crema); }
+.por-region a[aria-current="page"] span { color: var(--crema); }
+/* Privacidad (T-13) */
+.texto-legal { max-width: 680px; margin-top: 8px; }
+.texto-legal h2 { font-size: 1.125rem; margin: 28px 0 8px; }
+.texto-legal p { line-height: 1.65; margin-bottom: 8px; }
+.texto-legal a { color: var(--verde); text-decoration: underline; }
 .mas { padding: 12px 18px; border-top: 1px solid var(--linea); }
 @media (max-width: 640px) {
   .pestana { flex: 1 1 0; min-width: 0; padding-inline: 12px; }

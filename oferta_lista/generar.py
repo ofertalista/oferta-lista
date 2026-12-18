@@ -2,6 +2,7 @@
 import html
 import json
 import re
+import unicodedata
 from zoneinfo import ZoneInfo
 
 from .oportunidades import leer_fecha, normalizar
@@ -76,6 +77,41 @@ def region_corta(region):
             r = r[: -len(sufijo)]
     return REGIONES_CORTAS.get(r, r[:1].upper() + r[1:])
 
+
+
+# Las 16 regiones, en orden de norte a sur, con el nombre corto que usa el sitio (T-18).
+REGIONES = [
+    "Arica y Parinacota", "Tarapacá", "Antofagasta", "Atacama", "Coquimbo", "Valparaíso",
+    "Metropolitana", "O'Higgins", "Maule", "Ñuble", "Biobío", "Araucanía",
+    "Los Ríos", "Los Lagos", "Aysén", "Magallanes",
+]
+EN_REGION = {"Metropolitana": "la Región Metropolitana", "Araucanía": "La Araucanía"}
+
+
+def slug(texto):
+    """«O'Higgins» → «o-higgins», «Ñuble» → «nuble»: para los nombres de archivo de las páginas por región."""
+    plano = unicodedata.normalize("NFKD", str(texto)).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", plano.lower()).strip("-")
+
+
+def archivo_region(rubro_id, region):
+    return f"{rubro_id}-{slug(region)}.html"
+
+
+def regiones_html(rubro, conteos, actual=None):
+    """Enlaces chicos a las 16 páginas por región del rubro, con cuántas compras abiertas tiene cada una."""
+    enlaces = "".join(
+        f'<a href="{e(archivo_region(rubro.id, r))}"{" aria-current=" + chr(34) + "page" + chr(34) if r == actual else ""}>'
+        f'{e(r)} <span>{conteos.get(r, 0)}</span></a>'
+        for r in REGIONES
+    )
+    return f'<nav class="por-region" aria-label="{e(rubro.nombre)} por región"><h2>Por región</h2><div>{enlaces}</div></nav>'
+
+
+PREGUNTA = (
+    '<p class="pregunta">¿Dudas con unas bases? '
+    f'<a href="{FORMULARIO}">Mándanos el código</a> y te respondemos por escrito, sin costo.</p>'
+)
 
 # Nombres legibles: muchos organismos publican todo en mayúsculas. Solo cambian las
 # mayúsculas y minúsculas al mostrar; las palabras y los datos guardados quedan igual.
@@ -167,15 +203,19 @@ def _logo(archivo="logo-principal.svg"):
     return f'<img src="../marca/{archivo}" alt="Oferta Lista" width="{ANCHO_LOGO}" height="{ALTO_LOGO}">'
 
 
-def _pagina(titulo, cuerpo, actual, rubros, descripcion):
-    ruta = "oportunidades/" + (f"{actual}.html" if actual else "")
+def _pagina(titulo, cuerpo, actual, rubros, descripcion, ruta=None, en_oportunidades=True):
+    """Toda página generada vive a un nivel de docs/: en oportunidades/ (las listas) o en privacidad/."""
+    ruta = ruta or "oportunidades/" + (f"{actual}.html" if actual else "")
+    op = "" if en_oportunidades else "../oportunidades/"
     pestanas = [("./", "Todos", actual is None)]
     pestanas += [(f"{r.id}.html", r.nombre, actual == r.id) for r in rubros]
     enlaces = "".join(
         f'<a href="{e(url)}"{" aria-current=" + chr(34) + "page" + chr(34) if es_actual else ""}>{e(nombre)}</a>'
         for url, nombre, es_actual in pestanas
     )
-    pie_rubros = "".join(f'<a href="{e(r.id)}.html">{e(r.nombre)}</a>' for r in rubros)
+    nav_rubros = f'<nav class="pestanas" aria-label="Rubros">{enlaces}</nav>' if en_oportunidades else ""
+    actual_op = ' aria-current="true"' if en_oportunidades else ""
+    pie_rubros = "".join(f'<a href="{op}{e(r.id)}.html">{e(r.nombre)}</a>' for r in rubros)
     return f"""<!DOCTYPE html>
 <html lang="es-CL">
 <head>
@@ -207,16 +247,16 @@ def _pagina(titulo, cuerpo, actual, rubros, descripcion):
 <a class="saltar" href="#contenido">Ir al contenido</a>
 <header class="cabecera"><div class="contenedor">
 <a class="marca" href="../">{_logo("logo-fondo-oscuro.svg")}</a>
-<nav class="menu" aria-label="Principal"><a href="./" aria-current="true">Oportunidades</a><a href="../#mapa">Regiones</a><a href="../#como">Cómo funciona</a><a href="../#planes">Planes</a><a href="../#preguntas">Preguntas</a></nav>
+<nav class="menu" aria-label="Principal"><a href="{op or './'}"{actual_op}>Oportunidades</a><a href="../#mapa">Regiones</a><a href="../#como">Cómo funciona</a><a href="../#planes">Planes</a><a href="../#preguntas">Preguntas</a></nav>
 <a class="boton lima chico" href="{FORMULARIO}">Resumen gratis</a>
 </div></header>
 <main class="pagina contenedor" id="contenido">
-<nav class="pestanas" aria-label="Rubros">{enlaces}</nav>
+{nav_rubros}
 {cuerpo}
 </main>
 <footer class="pie"><div class="contenedor">
 <a class="marca" href="../">{_logo("logo-fondo-oscuro.svg")}</a>
-<nav aria-label="Pie de página">{pie_rubros}<a href="../#planes">Planes</a><a href="{FORMULARIO}">Recibe el resumen gratis</a></nav>
+<nav aria-label="Pie de página">{pie_rubros}<a href="../#planes">Planes</a><a href="{FORMULARIO}">Recibe el resumen gratis</a><a href="../privacidad/">Privacidad</a></nav>
 <div class="pie-texto"><p>{e(AVISO)}</p><p>{e(FUENTE)} {e(INDEPENDIENTE)}</p></div>
 </div></footer>
 <script src="../lista.js" defer></script>
@@ -307,32 +347,74 @@ def _actualizado(ahora):
     return f"{DIAS[ahora.weekday()]} {ahora.day} {MESES[ahora.month - 1]} {ahora:%Y} a las {ahora:%H:%M}"
 
 
-def pagina_rubro(rubro, ops, rubros, ahora, horas_minimas=None):
-    """horas_minimas viene de config/rubros.json: con menos tiempo que eso, lista.js cambia la lectura a «No postular»."""
+def pagina_rubro(rubro, ops, rubros, ahora, horas_minimas=None, region=None, conteos_region=None):
+    """horas_minimas viene de config/rubros.json: con menos tiempo que eso, lista.js cambia la lectura a «No postular».
+    Con region, es la página de ese rubro en esa región (T-18): ops ya viene filtrada."""
     lista = ordenar(ops)
+    donde = f" en {EN_REGION.get(region, region)}" if region else ""
+    nombre = f"{rubro.nombre}{donde}"
     filas = "\n".join(fila(op, rubro.nombre) for op in lista)
     vacio = "" if not lista else " hidden"
     cuerpo = (
-        f'<div class="titular"><p class="etiqueta">Compras abiertas · {e(rubro.nombre)}</p>'
-        f'<h1>{e(rubro.nombre)}: <span data-cuenta-pagina>{len(lista)}</span> compras abiertas</h1>'
+        f'<div class="titular"><p class="etiqueta">Compras abiertas · {e(rubro.nombre)}{" · " + e(region) if region else ""}</p>'
+        f'<h1>{e(nombre)}: <span data-cuenta-pagina>{len(lista)}</span> compras abiertas</h1>'
         '<p class="entrada">Compras Ágiles y licitaciones de Mercado Público que siguen abiertas, de la que cierra '
         f"primero a la última.</p><p class=\"nota\">Actualizado el {e(_actualizado(ahora))}. Fuente: Dirección ChileCompra.</p></div>"
         f"{filtros_html(getattr(rubro, 'subtipos', None)) if lista else ''}"
         f'<div class="panel">{CABEZAL if lista else ""}'
         f'<ul class="lista" data-vivo data-limite="30" data-minimas="{e(json.dumps(horas_minimas or {}, ensure_ascii=False))}" aria-label="Compras abiertas de {e(rubro.nombre.lower())}">{filas}</ul>'
-        f'<div class="estado" data-vacio{vacio}><h2>Ahora no hay compras abiertas de este rubro</h2>'
+        f'<div class="estado" data-vacio{vacio}><h2>Ahora no hay compras abiertas de este rubro{" en esta región" if region else ""}</h2>'
         "<p>La lista se renueva cada mañana. Con el resumen gratis te llegan los lunes las que estén abiertas.</p>"
         f'<a class="boton" href="{FORMULARIO}">Recibe el resumen gratis</a></div></div>'
-        f'<div class="pie-lista"><p>El disco se vacía durante las últimas 24 horas. Fuente: Dirección ChileCompra.</p></div>'
+        f'<div class="pie-lista"><p>El disco se vacía durante las últimas 24 horas. Fuente: Dirección ChileCompra.</p>{PREGUNTA}</div>'
+        f"{regiones_html(rubro, conteos_region, region) if conteos_region is not None else ''}"
         f'<aside class="cierre"><h2>Recíbelas en tu correo</h2><p>Un resumen los lunes con las compras abiertas de tu rubro. Es gratis y sin llamadas.</p>'
         f'<a class="boton lima" href="{FORMULARIO}">Recibe el resumen gratis</a></aside>'
     )
     return _pagina(
-        f"{rubro.nombre}: compras abiertas del Estado | Oferta Lista",
+        f"{nombre}: compras abiertas del Estado | Oferta Lista",
         cuerpo,
         rubro.id,
         rubros,
-        f"Compras Ágiles y licitaciones abiertas de {rubro.nombre.lower()} en Mercado Público, actualizadas cada mañana.",
+        f"Compras Ágiles y licitaciones abiertas de {rubro.nombre.lower()}{donde} en Mercado Público, actualizadas cada mañana.",
+        ruta=f"oportunidades/{archivo_region(rubro.id, region)}" if region else None,
+    )
+
+
+def pagina_privacidad(rubros):
+    """docs/privacidad/: qué datos guardamos y para qué (T-13). Sin nombres ni correos personales."""
+    cuerpo = (
+        '<div class="titular"><p class="etiqueta">Privacidad</p><h1>Tus datos, en simple</h1>'
+        '<p class="entrada">Qué guardamos, para qué y cómo dejar de recibir correos.</p></div>'
+        '<div class="texto-legal">'
+        '<h2>Qué datos pedimos</h2>'
+        '<p>En el formulario de inscripción, que es de Google Forms, pedimos el nombre de tu empresa, tu correo, tu rubro y tus regiones. '
+        'Los usamos solo para mandarte el resumen de los lunes y responder lo que nos preguntes, por ejemplo el análisis de unas bases.</p>'
+        '<h2>Qué no hacemos</h2>'
+        '<p>No vendemos ni compartimos tus datos. No te llamamos: todo es por escrito.</p>'
+        '<h2>Cómo dejar de recibir correos</h2>'
+        '<p>Responde «no» a cualquiera de nuestros correos y te sacamos de la lista. No te volvemos a escribir.</p>'
+        '<h2>Correos a empresas</h2>'
+        '<p>A veces escribimos a una empresa a su correo de contacto, publicado en su propio sitio, para contarle de una compra pública abierta que puede servirle. '
+        'Si responde «no», no le volvemos a escribir.</p>'
+        '<h2>Visitas al sitio</h2>'
+        '<p>Contamos las visitas con Cloudflare Web Analytics, que no usa cookies, no guarda nada en tu navegador y no sigue a cada persona. '
+        'Solo vemos totales: qué páginas se visitan y desde dónde llegan.</p>'
+        '<h2>De dónde salen las compras</h2>'
+        f'<p>{e(FUENTE)} {e(INDEPENDIENTE)}</p>'
+        '<h2>Preguntas o borrar tus datos</h2>'
+        f'<p>Escríbenos por el <a href="{FORMULARIO}">formulario</a> o responde a uno de nuestros correos, y borramos tus datos.</p>'
+        '<p class="nota">Actualizada el 17 de diciembre de 2026.</p>'
+        '</div>'
+    )
+    return _pagina(
+        "Privacidad | Oferta Lista",
+        cuerpo,
+        None,
+        rubros,
+        "Qué datos guarda Oferta Lista, para qué los usa y cómo dejar de recibir correos.",
+        ruta="privacidad/",
+        en_oportunidades=False,
     )
 
 
