@@ -1,35 +1,5 @@
 Resumen de Producción de eventos — 2026-12-18
-69 oportunidades abiertas; se muestran 15, por fecha de cierre.
-
-- [No postular] PEDIDOS N°1626 eventos- SERVICIO DE PRODUCCION INTEGRAL ALIMENTACION/ ADJUDICACIÓN CONDICIONADA A DISPONIBILIDAD Y REQUISITOS
-  Compra Ágil · I MUNICIPALIDAD DE VILLA ALEMANA · Región de Valparaíso
-  Cierra en 1 horas (vie 18 dic, 11:00) · $1 · Código 316-643-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=316-643-COT26
-
-- [No postular] ADQUISICIÓN DE ESCENARIO MODULAR
-  Compra Ágil · FUNDACION MUNICIPAL DE CULTURA DE PROVIDENCIA · Región Metropolitana de Santiago
-  Cierra en 1 horas (vie 18 dic, 11:06) · $7.000.000 · Código 1238167-424-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=1238167-424-COT26
-
-- [No postular] Servicio pantalla led 2x4 metros SA N°350 DDC
-  Compra Ágil · I MUNICIPALIDAD DE PITRUFQUEN · Región de la Araucanía
-  Cierra en 1 horas (vie 18 dic, 11:20) · $500.000 · Código 5066-326-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=5066-326-COT26
-
-- [No postular] PEDIDO N°1618 EVENTOS Y COMUNICACIONES PRODUCCIÓN INTEGRAL / ADJUDICACIÓN CONDICIONADA A DISPONIBILIDAD Y REQUISITOS
-  Compra Ágil · I MUNICIPALIDAD DE VILLA ALEMANA · Región de Valparaíso
-  Cierra en 1 horas (vie 18 dic, 11:30) · $1 · Código 316-629-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=316-629-COT26
-
-- [No postular] SERVICIO DE AMPLIFICACIÓN, ILUMINACION Y SONIDO PARA ACTIVIDAD "CELEBRACIÓN DE NAVIDAD EN LA COMUNA DE VILLA ALEGRE" 19 DE DICIEMBRE 2026
-  Compra Ágil · I MUNICIPALIDAD DE VILLA ALEGRE · Región del Maule
-  Cierra en 1 horas (vie 18 dic, 11:50) · $700.000 · Código 1738-485-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=1738-485-COT26
+67 oportunidades abiertas; se muestran 15, por fecha de cierre.
 
 - [No postular] Servicio de iluminación, efectos y amplificación Programa Gala de Celebración Escuela de Danza Isadora Ducan
   Compra Ágil · I MUNICIPALIDAD DE VALLENAR · Región de Atacama
@@ -49,18 +19,6 @@ Resumen de Producción de eventos — 2026-12-18
   Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=4454-932-COT26
 
-- [No postular] SHOW ARTISTICO PARA ANIVERSARIO N°135 DE LA COMUNA DE QUINTA DE TILCOCO
-  Compra Ágil · I MUNICIPALIDAD DE QUINTA DE TILCOCO · Región del Libertador General Bernardo O´Higgins
-  Cierra en 1 horas (vie 18 dic, 12:10) · $4.600.000 · Código 3478-388-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=3478-388-COT26
-
-- [No postular] SHOW ARTISTICO DE APERTURA DEL EVENTO DE CELEBRACIÓN DEL AÑO NUEVO DE LA MUNICIPALIDAD DE LAS CONDES,EL 31 DE DICIEMBRE DE 2026
-  Compra Ágil · I MUNICIPALIDAD DE LAS CONDES · Región Metropolitana de Santiago
-  Cierra en 1 horas (vie 18 dic, 12:30) · $4.800.000 · Código 2345-373-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=2345-373-COT26
-
 - [No postular] Servicio y desarrollo de Producción de Eventos para el "Concierto de cierre Caravana Coca-cola 2026"
   Compra Ágil · I MUNICIPALIDAD DE PROVIDENCIA · Región Metropolitana de Santiago
   Cierra en 1 horas (vie 18 dic, 12:40) · $7.000.000 · Código 2460-1214-COT26
@@ -69,27 +27,69 @@ Resumen de Producción de eventos — 2026-12-18
 
 - [No postular] SERVICIO DE RECREACIÓN, ALIMENTACIÓN Y USO DE INSTALACIONES RECREATIVAS FIESTA NAVIDAD AÑO 2026 DESTINADA A LOS HIJOS DEL PERSONAL DE LA PREFECTURA DE CARABINEROS TALCA Y UNIDAD POL.
   Compra Ágil · SECCIÓN COMPRAS VII ZONA · Región del Maule
-  Cierra en 2 horas (vie 18 dic, 13:00) · $7.200.000 · Código 1079566-224-COT26
-  Motivo: Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 1 horas (vie 18 dic, 13:00) · $7.200.000 · Código 1079566-224-COT26
+  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1079566-224-COT26
 
 - [No postular] Servicio de Confección de fundas para tarima
   Compra Ágil · SUBSECRETARIA DEL MINISTERIO DE HACIENDA · Región Metropolitana de Santiago
-  Cierra en 2 horas (vie 18 dic, 13:00) · $800.000 · Código 1216094-92-COT26
-  Motivo: Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 1 horas (vie 18 dic, 13:00) · $800.000 · Código 1216094-92-COT26
+  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1216094-92-COT26
 
 - [No postular] SERVICIO DE CÓCTEL PARA LA CEREMONIA DE RECONOCIMIENTO POR RETIRO VOLUNTARIO
   Compra Ágil · CORP ADMINISTRATIVA DEL PODER JUDICIAL · Región del Maule
-  Cierra en 2 horas (vie 18 dic, 13:00) · $500.000 · Código 2177-134-COT26
-  Motivo: Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 1 horas (vie 18 dic, 13:00) · $500.000 · Código 2177-134-COT26
+  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2177-134-COT26
 
 - [No postular] Amplificacion Feria Navideña Fomento
   Compra Ágil · Ilustre Municipalidad de San Juan de la Costa · Región de los Lagos
-  Cierra en 2 horas (vie 18 dic, 13:00) · $1.000.000 · Código 3888-1358-COT26
-  Motivo: Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 1 horas (vie 18 dic, 13:00) · $1.000.000 · Código 3888-1358-COT26
+  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=3888-1358-COT26
+
+- [No postular] Producción de evento Lanzamiento de Verano
+  Compra Ágil · CORPORACION REGIONAL DE TURISMO DE LA REGION DE VALPARAISO · Región de Valparaíso
+  Cierra en 3 horas (vie 18 dic, 15:00) · $3.150.000 · Código 1422041-71-COT26
+  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=1422041-71-COT26
+
+- [No postular] KIT DE AMPLIFICACIÓN Y DETECCIÓN PARA PCR MULTIPLEX PANEL ITS
+  Compra Ágil · SERVICIO NACIONAL DE SALUD HOSPITAL DE C · Región del Biobío
+  Cierra en 3 horas (vie 18 dic, 15:30) · $7.280.000 · Código 2098-906-COT26
+  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=2098-906-COT26
+
+- [No postular] Maestro de ceremonia Lanzamiento de verano
+  Compra Ágil · CORPORACION REGIONAL DE TURISMO DE LA REGION DE VALPARAISO · Región de Valparaíso
+  Cierra en 4 horas (vie 18 dic, 16:00) · $160.000 · Código 1422041-73-COT26
+  Motivo: Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=1422041-73-COT26
+
+- [No postular] 1. SERVICIO DE AMPLIFICACION,ILUMINACION,CULTURA
+  Compra Ágil · I MUNICIPALIDAD DE CURANILAHUE · Región del Biobío
+  Cierra en 4 horas (vie 18 dic, 16:00) · $2.000.000 · Código 4236-763-COT26
+  Motivo: Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=4236-763-COT26
+
+- [No postular] 263-2640 KIT AMPLIFICACION ARBOVIROSIS
+  Compra Ágil · SERVICIO DE SALUD METROPOLITANA NORTE HOSPITAL SAN JOSE · Región Metropolitana de Santiago
+  Cierra en 4 horas (vie 18 dic, 16:19) · $6.000.000 · Código 1549-5114-COT26
+  Motivo: Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=1549-5114-COT26
+
+- [No postular] Servicio de producción ceremonia premiación campeonato austral
+  Compra Ágil · Ilustre Municipalidad de Cabo de Hornos · Región de Magallanes y de la Antártica
+  Cierra en 5 horas (vie 18 dic, 17:30) · $1.600.000 · Código 3704-266-COT26
+  Motivo: Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=3704-266-COT26
+
+- [Revisar] Musicalización Ceremonia MBA
+  Compra Ágil · UNIVERSIDAD DE CHILE · Región Metropolitana de Santiago
+  Cierra en 6 horas (vie 18 dic, 18:00) · $700.000 · Código 5531-226-COT26
+  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=5531-226-COT26
 
 Fuente: Dirección ChileCompra, con datos de la API pública de Mercado Público.
 Oferta Lista es un servicio independiente. No es parte de ChileCompra ni de Mercado Público.
