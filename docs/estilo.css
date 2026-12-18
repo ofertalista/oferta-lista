@@ -517,3 +517,20 @@ p.ficha { font-size: .875rem; color: var(--gris); max-width: 520px; }
 .cierre { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding: 32px; background: var(--verde); color: var(--crema); }
 .cierre h2 { font: 800 clamp(2rem, 3.4vw, 2.75rem)/.95 var(--titular); text-transform: uppercase; }
 .cierre p { flex: 1 1 320px; color: var(--gris-claro); }
+
+/* Guías (T-37) */
+.guia ol { margin: 0 0 8px 1.25rem; }
+.guia ol li { line-height: 1.65; margin-bottom: 6px; }
+.tabla-guia { overflow-x: auto; margin: 16px 0; }
+.tabla-guia table { width: 100%; border-collapse: collapse; font-size: .9375rem; }
+.tabla-guia th { text-align: left; font-size: .75rem; letter-spacing: .04em; text-transform: uppercase; color: var(--gris); border-bottom: 2px solid var(--negro); padding: 8px 10px; }
+.tabla-guia td { border-bottom: 1px solid var(--linea); padding: 10px; vertical-align: top; }
+.tabla-guia td:first-child { font-weight: 700; color: var(--verde); }
+.guia-sigue { margin: 28px 0 16px; padding: 16px 18px; border-left: 4px solid var(--lima); background: rgba(216, 255, 53, .12); }
+.guia-sigue p { margin-bottom: 4px; }
+.otras-guias a { margin-left: 4px; }
+.lista-guias { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 12px; max-width: 760px; }
+.lista-guias a { display: block; padding: 18px 20px; border: 1px solid var(--linea); text-decoration: none; color: var(--negro); }
+.lista-guias a:hover { border-color: var(--verde); }
+.lista-guias strong { display: block; font-size: 1.125rem; margin-bottom: 4px; color: var(--verde); }
+.lista-guias span { color: var(--gris); }

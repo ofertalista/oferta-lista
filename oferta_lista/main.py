@@ -108,6 +108,9 @@ def publicar(raiz, rubros, abiertas, ahora, cfg, revisadas=None):
     conteos = {k: len(v) for k, v in por_rubro.items()}
     guardar(carpeta / "index.html", generar.pagina_indice(rubros, conteos, ahora))
     guardar(raiz / "docs" / "privacidad" / "index.html", generar.pagina_privacidad(rubros))
+    guardar(raiz / "docs" / "aprende" / "index.html", generar.pagina_guias(rubros))
+    for guia in generar.GUIAS:
+        guardar(raiz / "docs" / "aprende" / guia["archivo"], generar.pagina_guia(guia, rubros))
     datos = generar.datos_portada(rubros, por_rubro, ahora, horas_minimas=minimas, revisadas=revisadas)
     guardar(carpeta / "hoy.json", json.dumps(datos, ensure_ascii=False, separators=(",", ":")))
     return por_rubro
