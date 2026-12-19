@@ -1,121 +1,5 @@
 [
  {
-  "codigo": "2862-144-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "CENTRO DE EVENTOS CON SERVICIO DE BANQUETERÍA /CATERING.",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD PUERTO OCTAY",
-  "region": "Región de los Lagos",
-  "comuna": "",
-  "monto": 620000,
-  "moneda": "CLP",
-  "publicada": "2026-12-17T12:48:00-03:00",
-  "cierre": "2026-12-18T23:55:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2862-144-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "eventos",
-     "banqueteria"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "4066-616-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE PRODUCCIÓN DE EVENTOS PARA LA AMPLIFICACIÓN, EL SONIDO, LA ILUMINACIÓN Y PRESENTACIÓN DE ARTISTAS, ACTIVIDAD FERIA PRODUCTIVA FESTIVAL CHIVERO, AÑO 2027 COD. BIP 40066883-0",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD RIO IBANEZ",
-  "region": "Región Aysén del General Carlos Ibáñez del Campo",
-  "comuna": "",
-  "monto": 6000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-17T15:11:00-03:00",
-  "cierre": "2026-12-19T08:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=4066-616-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 16,
-    "terminos": [
-     "produccion de eventos",
-     "amplificacion",
-     "eventos",
-     "sonido",
-     "iluminacion",
-     "feria"
-    ]
-   }
-  },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
- },
- {
-  "codigo": "1271356-155-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "MEMO 85/ ESCENARIO ABATIBLE/ SALUD",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "Salud",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 2447715,
-  "moneda": "CLP",
-  "publicada": "2026-12-16T13:14:00-03:00",
-  "cierre": "2026-12-19T09:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1271356-155-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "escenario"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
-  "codigo": "2345-373-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SHOW ARTISTICO DE APERTURA DEL EVENTO DE CELEBRACIÓN DEL AÑO NUEVO DE LA MUNICIPALIDAD DE LAS CONDES,EL 31 DE DICIEMBRE DE 2026",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE LAS CONDES",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 4800000,
-  "moneda": "CLP",
-  "publicada": "2026-12-17T12:18:00-03:00",
-  "cierre": "2026-12-19T09:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2345-373-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 8,
-    "terminos": [
-     "show artistico",
-     "evento",
-     "celebracion"
-    ]
-   }
-  },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
- },
- {
   "codigo": "3904-1181-COT26",
   "tipo": "Compra Ágil",
   "nombre": "OP26-1829 SERVICIO DE ANIMACIÓN PARA ENCUENTRO NAVIDEÑO COMUNITARIO PQMB",
@@ -139,8 +23,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2436-1992-COT26",
@@ -167,8 +51,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -196,8 +80,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -224,8 +108,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -253,8 +137,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1692-697-COT26",
@@ -281,8 +165,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -310,8 +194,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3850-455-COT26",
@@ -339,8 +223,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -367,8 +251,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4706-82-COT26",
@@ -394,8 +278,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -423,8 +307,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -452,8 +336,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2098-906-COT26",
@@ -479,8 +363,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2591-2823-COT26",
@@ -507,8 +391,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2905-802-COT26",
@@ -4736,6 +4620,37 @@
     "terminos": [
      "produccion de eventos",
      "eventos"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "2401-132-LE26",
+  "tipo": "Licitación",
+  "nombre": "PRODUCCIÓN TÉCNICA FIESTA VIVA AÑO 2027",
+  "descripcion": "El servicio requerido corresponde a la producción técnica de evento a realizarse en el Parque Comunal, en el mes marzo de 2027, con el objetivo de generar instancias que permitan a la comunidad rancagüina, especialmente a las\r\nfamilias, una instancia recreativa, de esparcimiento, que genere convivencia y relajo a través de un show al aire libre.",
+  "productos": [
+   "Producción de eventos PRODUCCIÓN TÉCNICA FIESTA VIVA AÑO 2027"
+  ],
+  "organismo": "I MUNICIPALIDAD DE RANCAGUA",
+  "region": "Región del Libertador General Bernardo O´Higgins",
+  "comuna": "Rancagua",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-18T23:56:12.157000-03:00",
+  "cierre": "2026-12-29T15:30:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2401-132-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 7,
+    "terminos": [
+     "produccion de eventos",
+     "evento",
+     "eventos",
+     "fiesta"
     ]
    }
   },
