@@ -223,7 +223,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -308,7 +308,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2591-2823-COT26",
@@ -336,7 +336,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2905-802-COT26",
@@ -391,8 +391,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1214053-73-COT26",
@@ -3787,6 +3787,35 @@
      "evento",
      "eventos",
      "fiesta"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "4454-42-LE26",
+  "tipo": "Licitación",
+  "nombre": "PRODUCCIÓN DE EVENTOS - ACTIVIDAD MUNICIPAL",
+  "descripcion": "PRODUCCION DE EVENTOS PARA ACTIVIDAD MUNICIPAL  \"ENCUENTRO CAMPESINO 2026\" DEL PROGRAMA APOYO AL DESARROLLO RURAL",
+  "productos": [
+   "Producción de eventos Producción de eventos - Actividad Municipal Encuentro Campesino 2026 - DIDEL, de acuerdo a especificaciones técnicas adjuntas."
+  ],
+  "organismo": "I MUNICIPALIDAD DE HUALQUI",
+  "region": "Región del Biobío",
+  "comuna": "Hualqui",
+  "monto": 24300000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-18T14:05:32.527000-03:00",
+  "cierre": "2026-12-28T15:01:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4454-42-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "produccion de eventos",
+     "eventos"
     ]
    }
   },
