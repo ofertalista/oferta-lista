@@ -1,61 +1,5 @@
 [
  {
-  "codigo": "3904-1181-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "OP26-1829 SERVICIO DE ANIMACIÓN PARA ENCUENTRO NAVIDEÑO COMUNITARIO PQMB",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE BULNES",
-  "region": "Región del Ñuble",
-  "comuna": "",
-  "monto": 500000,
-  "moneda": "CLP",
-  "publicada": "2026-12-17T09:53:00-03:00",
-  "cierre": "2026-12-19T10:36:00-03:00",
-  "ofertas": 0,
-  "llamado": "segundo_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=3904-1181-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "animacion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "2436-1992-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQUISICION DE INSUMOS DE ASEO NECESARIOS PARA TEATRO PROVINCIAL DE CURICO",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE CURICO",
-  "region": "Región del Maule",
-  "comuna": "",
-  "monto": 260000,
-  "moneda": "CLP",
-  "publicada": "2026-12-18T10:32:00-03:00",
-  "cierre": "2026-12-19T11:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2436-1992-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "insumos de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "insumos"
- },
- {
   "codigo": "1413-723-COT26",
   "tipo": "Compra Ágil",
   "nombre": "CP PTO MONTT REQUIERE ARTICULOS DE ASEO  Y PAÑALES PARA EL PCJ",
@@ -224,7 +168,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -252,7 +196,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4706-82-COT26",
@@ -308,7 +252,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -337,7 +281,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2098-906-COT26",
@@ -364,7 +308,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2591-2823-COT26",
@@ -418,8 +362,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
