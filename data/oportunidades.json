@@ -1,147 +1,5 @@
 [
  {
-  "codigo": "1413-723-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "CP PTO MONTT REQUIERE ARTICULOS DE ASEO  Y PAÑALES PARA EL PCJ",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "Dirección Regional de Gendarmeria - Puerto Montt",
-  "region": "Región de los Lagos",
-  "comuna": "",
-  "monto": 1850000,
-  "moneda": "CLP",
-  "publicada": "2026-12-18T11:02:00-03:00",
-  "cierre": "2026-12-19T12:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1413-723-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "articulos de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "insumos"
- },
- {
-  "codigo": "2069-3180-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "CGM ADQUISCIÓN DE KIT CONTENEDOR DE LIMPIEZA DE AGUAS – PAQUETE DE 2 PARA MONTADOR AUTOMATICO LEICA SPECTRA (REF: 14051454195)",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "SERVICIO DE SALUD METROPOLITANO SUR HOSP",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 250000,
-  "moneda": "CLP",
-  "publicada": "2026-12-16T14:59:00-03:00",
-  "cierre": "2026-12-19T12:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "segundo_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2069-3180-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "insumos"
- },
- {
-  "codigo": "3478-388-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SHOW ARTISTICO PARA ANIVERSARIO N°135 DE LA COMUNA DE QUINTA DE TILCOCO",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE QUINTA DE TILCOCO",
-  "region": "Región del Libertador General Bernardo O´Higgins",
-  "comuna": "",
-  "monto": 4600000,
-  "moneda": "CLP",
-  "publicada": "2026-12-17T11:59:00-03:00",
-  "cierre": "2026-12-19T12:00:00-03:00",
-  "ofertas": 2,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=3478-388-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 6,
-    "terminos": [
-     "show artistico",
-     "aniversario"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "1692-697-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIOS DE LIMPIEZA, DESINFECCION Y SERVICIOS GENERALES PARA LA POSTA DE PUERTO GUADAL",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE COCHRANE",
-  "region": "Región Aysén del General Carlos Ibáñez del Campo",
-  "comuna": "",
-  "monto": 233333,
-  "moneda": "CLP",
-  "publicada": "2026-12-17T11:57:00-03:00",
-  "cierre": "2026-12-19T12:02:00-03:00",
-  "ofertas": 0,
-  "llamado": "segundo_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1692-697-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 8,
-    "terminos": [
-     "limpieza",
-     "desinfeccion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "2432-1106-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SEGURIDAD-SOL-977-PRODUCCION DE EVENTOS",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD ESTACION CENTRAL",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 3593800,
-  "moneda": "CLP",
-  "publicada": "2026-12-18T11:47:00-03:00",
-  "cierre": "2026-12-19T12:15:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2432-1106-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 6,
-    "terminos": [
-     "produccion de eventos",
-     "eventos"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
   "codigo": "3850-455-COT26",
   "tipo": "Compra Ágil",
   "nombre": "Adquisición de materiales de aseo, higiene y desinfección – Jardín Infantil y Sala Cuna Padre Hurtado.",
@@ -252,7 +110,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -281,7 +139,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2098-906-COT26",
@@ -336,7 +194,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2905-802-COT26",
@@ -363,7 +221,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -392,7 +250,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1214053-73-COT26",
@@ -4752,6 +4610,96 @@
   },
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "servicio"
+ },
+ {
+  "codigo": "2564-51-LE26",
+  "tipo": "Licitación",
+  "nombre": "Aseo y Mantención Gimnasio",
+  "descripcion": "ASEO Y MANTENCIÓN GIMNASIO MUNICIPAL DE CHEPICA 2027",
+  "productos": [
+   "Servicios de limpieza de edificios ASEO Y MANTENCIÓN GIMNASIO MUNICIPAL DE CHEPICA 2027"
+  ],
+  "organismo": "I MUNICIPALIDAD DE CHEPICA",
+  "region": "Región del Libertador General Bernardo O´Higgins",
+  "comuna": "",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-19T12:04:37.457000-03:00",
+  "cierre": "2026-12-30T15:31:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2564-51-LE26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 5,
+    "terminos": [
+     "limpieza",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "subtipo": "servicio"
+ },
+ {
+  "codigo": "2564-49-LE26",
+  "tipo": "Licitación",
+  "nombre": "Arriendo de Toldos y Otros Fiesta Chepicana.",
+  "descripcion": "ARRIENDO DE TOLDOS, MOBILIARIO Y OTROS, FIESTA CHEPICANA 2027",
+  "productos": [
+   "Toldos ARRIENDO DE TOLDOS, MOBILIARIO Y OTROS, FIESTA CHEPICANA 2027"
+  ],
+  "organismo": "I MUNICIPALIDAD DE CHEPICA",
+  "region": "Región del Libertador General Bernardo O´Higgins",
+  "comuna": "",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-19T12:04:25.833000-03:00",
+  "cierre": "2026-12-30T17:46:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2564-49-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 8,
+    "terminos": [
+     "arriendo de toldos",
+     "toldos",
+     "fiesta"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "2564-50-LE26",
+  "tipo": "Licitación",
+  "nombre": "Aseo y Mantención Teatro 2027",
+  "descripcion": "“ASEO Y MANTENCION TEATRO MUNICIPAL 2027”.",
+  "productos": [
+   "Servicios de limpieza de edificios “ASEO Y MANTENCION TEATRO MUNICIPAL 2027”."
+  ],
+  "organismo": "I MUNICIPALIDAD DE CHEPICA",
+  "region": "Región del Libertador General Bernardo O´Higgins",
+  "comuna": "",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-19T12:04:31.707000-03:00",
+  "cierre": "2026-12-30T18:48:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2564-50-LE26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 5,
+    "terminos": [
+     "limpieza",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
   "subtipo": "servicio"
  },
  {
