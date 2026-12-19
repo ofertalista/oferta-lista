@@ -1,202 +1,5 @@
 [
  {
-  "codigo": "3850-455-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Adquisición de materiales de aseo, higiene y desinfección – Jardín Infantil y Sala Cuna Padre Hurtado.",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE RIO BUENO",
-  "region": "Región de Los Ríos",
-  "comuna": "",
-  "monto": 1810000,
-  "moneda": "CLP",
-  "publicada": "2026-12-18T12:28:00-03:00",
-  "cierre": "2026-12-19T12:33:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=3850-455-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 8,
-    "terminos": [
-     "desinfeccion",
-     "aseo",
-     "higiene"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "insumos"
- },
- {
-  "codigo": "1316747-241-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Adquisición de manta térmica para escenario",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "CORPORACION CULTURAL MUNICIPAL DE LOS ANGELES",
-  "region": "Región del Biobío",
-  "comuna": "",
-  "monto": 300000,
-  "moneda": "CLP",
-  "publicada": "2026-12-18T12:36:00-03:00",
-  "cierre": "2026-12-19T13:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1316747-241-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "escenario"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "4706-82-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Mantención y limpieza Inyectoras MEDRAD, modelo: STELLANT DUAL serie:40934/200758 y modelo: SPECTRIS SOLARIS",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "Instituto de Neurocirugía",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 762000,
-  "moneda": "CLP",
-  "publicada": "2026-12-17T10:48:00-03:00",
-  "cierre": "2026-12-19T13:11:00-03:00",
-  "ofertas": 0,
-  "llamado": "segundo_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=4706-82-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "2733-684-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SC 42621 / SERVICIO DE DESRATIZACIÓN, FUMIGACIÓN Y DESINSECTACIÓN DE ESTABLECIMIENTOS EDUCACIONALES Y DAEM.",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE PENAFLOR",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 4000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-18T10:04:00-03:00",
-  "cierre": "2026-12-19T15:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2733-684-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 8,
-    "terminos": [
-     "desratizacion",
-     "fumigacion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "3477-701-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "CONTRATACIÓN DE PRODUCTORA DE EVENTOS PARA REALIZACIÓN DE PROGRAMA Nº 11. ANIVERSARIO Nº 101 DE VILCÚN / UNIDAD CULTURA",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE VILCUN",
-  "region": "Región de la Araucanía",
-  "comuna": "",
-  "monto": 6000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-18T13:38:00-03:00",
-  "cierre": "2026-12-19T15:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=3477-701-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "eventos",
-     "aniversario"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "2098-906-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "KIT DE AMPLIFICACIÓN Y DETECCIÓN PARA PCR MULTIPLEX PANEL ITS",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
-  "region": "Región del Biobío",
-  "comuna": "",
-  "monto": 7280000,
-  "moneda": "CLP",
-  "publicada": "2026-12-17T15:19:00-03:00",
-  "cierre": "2026-12-19T15:40:00-03:00",
-  "ofertas": 0,
-  "llamado": "segundo_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2098-906-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "amplificacion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "2591-2823-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQUISICIÓN DE TELAS PARA LA ORNAMENTACIÓN Y DECORACIÓN DE ESPACIOS  MUNICIPALES Y LOCALIDADES DE LA COMUNA CON MOTIVO DE LA CELEBRACIÓN DE  NAVIDAD",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "ILUSTRE MUNICIPALIDAD DE POZO ALMONTE",
-  "region": "Región de Tarapacá",
-  "comuna": "",
-  "monto": 1500000,
-  "moneda": "CLP",
-  "publicada": "2026-12-18T16:07:00-03:00",
-  "cierre": "2026-12-19T16:09:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2591-2823-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "celebracion",
-     "navidad"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
   "codigo": "2905-802-COT26",
   "tipo": "Compra Ágil",
   "nombre": "LIMPIEZA RÍO CRUCE LANCO",
@@ -221,7 +24,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -250,7 +53,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1214053-73-COT26",
@@ -276,8 +79,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -305,8 +108,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4377-695-COT26",
@@ -1722,8 +1525,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 46 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4247-15-LE26",
@@ -1753,8 +1556,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 46 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4839-15-COT26",
@@ -1841,8 +1644,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 46 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1872,8 +1675,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 46 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1930,8 +1733,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 47 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1057440-76-COT26",
@@ -2017,8 +1820,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 47 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3149-37-LE26",
@@ -2049,8 +1852,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 47 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2389-20-L126",
@@ -2109,6 +1912,34 @@
   "recomendacion": "Revisar",
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
   "subtipo": "insumos"
+ },
+ {
+  "codigo": "1195-663-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "servicio producción integral evento “Herencia Campera, 110 años de Tradición en Balmaceda”",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+  "region": "Región Aysén del General Carlos Ibáñez del Campo",
+  "comuna": "",
+  "monto": 6000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-19T14:58:00-03:00",
+  "cierre": "2026-12-21T18:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1195-663-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "produccion integral",
+     "evento"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
   "codigo": "3607-15-LE26",
