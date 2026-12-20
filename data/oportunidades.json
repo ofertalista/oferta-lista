@@ -1,32 +1,5 @@
 [
  {
-  "codigo": "1214103-373-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "MANTENIMIENTO PREVENTIVO DE PANTALLA LED EXTERIOR",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "Corporación Cultural Municipal de Puente Alto",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 1800000,
-  "moneda": "CLP",
-  "publicada": "2026-12-17T11:22:00-03:00",
-  "cierre": "2026-12-20T15:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1214103-373-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "pantalla led"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
   "codigo": "2905-802-COT26",
   "tipo": "Compra Ágil",
   "nombre": "LIMPIEZA RÍO CRUCE LANCO",
@@ -51,7 +24,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -78,8 +51,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -1331,6 +1304,33 @@
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
+  "codigo": "4100-263-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQUISICIÓN SERV. GASTRONÓMICO CEREMONIA ASCENSO Y RETIRO DE CORONELES",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "Dirección General de Carabineros de Chile",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 1200000,
+  "moneda": "CLP",
+  "publicada": "2026-12-20T12:43:00-03:00",
+  "cierre": "2026-12-21T12:45:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=4100-263-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "ceremonia"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
   "codigo": "4642-485-COT26",
   "tipo": "Compra Ágil",
   "nombre": "Contratacion del Servicio de Limpieza y Retiro de Escombros para las nueva dependencia que se habilitara el consultorio curico, perteneciente a la red salud de carabineros de chile.",
@@ -1471,7 +1471,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 26 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4247-15-LE26",
@@ -1502,7 +1502,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 26 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4839-15-COT26",
@@ -1590,7 +1590,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 26 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1621,7 +1621,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 26 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1679,7 +1679,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 26 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1057440-76-COT26",
@@ -1766,7 +1766,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 23 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3149-37-LE26",
@@ -1798,7 +1798,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 23 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2389-20-L126",
@@ -1826,7 +1826,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 28 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 24 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1914,7 +1914,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 29 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 25 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "759-462-COT26",
@@ -1972,7 +1972,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 45 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -2142,8 +2142,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 46 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3890-279-E226",
@@ -2172,8 +2172,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 46 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "891-71-COT26",
