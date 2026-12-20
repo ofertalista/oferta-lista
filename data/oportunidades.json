@@ -1,117 +1,5 @@
 [
  {
-  "codigo": "2905-802-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "LIMPIEZA RÍO CRUCE LANCO",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE LANCO",
-  "region": "Región de Los Ríos",
-  "comuna": "",
-  "monto": 1300000,
-  "moneda": "CLP",
-  "publicada": "2026-12-18T16:44:00-03:00",
-  "cierre": "2026-12-19T17:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2905-802-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "2676-1002-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE PRODUCCIÓN DE EVENTO \"ORQUESTA SINFÓNICA 22/12 MONTAJE A MAS TARDAR 16HRS - COMUNICACIONES",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE INDEPENDENCIA",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 2500000,
-  "moneda": "CLP",
-  "publicada": "2026-12-18T17:15:00-03:00",
-  "cierre": "2026-12-19T17:20:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2676-1002-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "evento",
-     "montaje"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "1214053-73-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "LIMPIEZA DE ALFOMBRA TEATRO MUNICIPAL",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "Corporación Municipal de Cultura de Paine",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 500000,
-  "moneda": "CLP",
-  "publicada": "2026-12-18T18:35:00-03:00",
-  "cierre": "2026-12-19T19:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1214053-73-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "4066-617-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE PRODUCCIÓN EVENTOS PARA IMPLEMENTACIÓN DE CARABANA NAVIDEÑA, ACTIVIDAD MUNICIPAL “NAVIDAD CULTURAL EN RÍO IBÁÑEZ 2026”",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD RIO IBANEZ",
-  "region": "Región Aysén del General Carlos Ibáñez del Campo",
-  "comuna": "",
-  "monto": 1390000,
-  "moneda": "CLP",
-  "publicada": "2026-12-18T15:04:00-03:00",
-  "cierre": "2026-12-19T20:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=4066-617-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "eventos",
-     "navidad"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
   "codigo": "4377-695-COT26",
   "tipo": "Compra Ágil",
   "nombre": "SERVICIO DE ALIMENTACIÓN PARA CEREMONIA DE ENTREGA DE BECAS DEPORTIVAS MUNICIPAL.-",
@@ -135,8 +23,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1214103-373-COT26",
@@ -164,6 +52,62 @@
   },
   "recomendacion": "Revisar",
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "2905-802-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "LIMPIEZA RÍO CRUCE LANCO",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE LANCO",
+  "region": "Región de Los Ríos",
+  "comuna": "",
+  "monto": 1300000,
+  "moneda": "CLP",
+  "publicada": "2026-12-18T16:44:00-03:00",
+  "cierre": "2026-12-20T17:15:00-03:00",
+  "ofertas": 0,
+  "llamado": "segundo_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2905-802-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "subtipo": "servicio"
+ },
+ {
+  "codigo": "1057491-2305-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQUISICIÓN DE INSUMOS PARA DESINFECCIÓN Y ESTERILIZACIÓN DE INSTRUMENTAL CLÍNICO",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 3600000,
+  "moneda": "CLP",
+  "publicada": "2026-12-19T20:25:00-03:00",
+  "cierre": "2026-12-20T20:30:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1057491-2305-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "desinfeccion"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "subtipo": "insumos"
  },
  {
   "codigo": "1464-634-COT26",
@@ -677,6 +621,34 @@
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
   "subtipo": "insumos"
+ },
+ {
+  "codigo": "1613-63-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "E91280/2026 Servicio de traslado, limpieza, desmanchado, mantención y pintura de sillas FONASA DZN",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "FONDO NACIONAL DE SALUD",
+  "region": "Región de Antofagasta",
+  "comuna": "",
+  "monto": 1800000,
+  "moneda": "CLP",
+  "publicada": "2026-12-19T19:57:00-03:00",
+  "cierre": "2026-12-21T10:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1613-63-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "subtipo": "servicio"
  },
  {
   "codigo": "2359-177-COT26",
@@ -1526,7 +1498,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 46 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4247-15-LE26",
@@ -1557,7 +1529,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 46 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4839-15-COT26",
@@ -1645,7 +1617,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 46 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 42 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1676,7 +1648,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 46 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 42 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1734,7 +1706,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 47 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 42 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1057440-76-COT26",
@@ -1821,7 +1793,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 47 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 42 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3149-37-LE26",
@@ -1853,7 +1825,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 47 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 43 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2389-20-L126",
@@ -1880,8 +1852,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 43 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1968,8 +1940,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 45 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "759-462-COT26",
@@ -4098,6 +4070,38 @@
      "pantalla led",
      "eventos",
      "sonido",
+     "iluminacion"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "906816-28-LE26",
+  "tipo": "Licitación",
+  "nombre": "LICITACIÓN DE ILUMINACIÓN ESCENARIO BACKLINE Y",
+  "descripcion": "LICITACIÓN DE ILUMINACIÓN, ESCENARIO, BACKLINE, Y AMPLIFICACIÓN MUNICIPAL VERANO 2027 COMUNA DE TALTAL",
+  "productos": [
+   "Producción de eventos LICITACIÓN DE ILUMINACIÓN, ESCENARIO, BACKLINE, Y AMPLIFICACIÓN MUNICIPAL VERANO 2027 COMUNA DE TALTAL"
+  ],
+  "organismo": "I MUNICIPALIDAD DE TALTAL",
+  "region": "Región de Antofagasta",
+  "comuna": "Taltal",
+  "monto": 55000000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-18T17:09:00-03:00",
+  "cierre": "2026-12-28T17:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=906816-28-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 13,
+    "terminos": [
+     "produccion de eventos",
+     "amplificacion",
+     "escenario",
+     "eventos",
      "iluminacion"
     ]
    }

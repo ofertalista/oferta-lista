@@ -1,19 +1,13 @@
 Resumen de Aseo y limpieza — 2026-12-19
-105 oportunidades abiertas, separadas en servicio y insumos.
+106 oportunidades abiertas, separadas en servicio y insumos.
 
 ## Servicio: 76 abiertas; se muestran 15, por fecha de cierre.
 
-- [No postular] LIMPIEZA RÍO CRUCE LANCO
+- [Revisar] LIMPIEZA RÍO CRUCE LANCO
   Compra Ágil · I MUNICIPALIDAD DE LANCO · Región de Los Ríos
-  Cierra en 1 horas (sáb 19 dic, 17:00) · $1.300.000 · Código 2905-802-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 20 horas (dom 20 dic, 17:15) · $1.300.000 · Código 2905-802-COT26
+  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2905-802-COT26
-
-- [No postular] LIMPIEZA DE ALFOMBRA TEATRO MUNICIPAL
-  Compra Ágil · Corporación Municipal de Cultura de Paine · Región Metropolitana de Santiago
-  Cierra en 2 horas (sáb 19 dic, 19:00) · $500.000 · Código 1214053-73-COT26
-  Motivo: Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=1214053-73-COT26
 
 - [Postular] SERVICIO DE ASEO - SEREMI VALPARAISO
   Compra Ágil · SUBSECRETARIA DEL MINISTERIO DE JUSTICIA · Región de Valparaíso
@@ -26,6 +20,12 @@ Resumen de Aseo y limpieza — 2026-12-19
   Cierra en 1 días (lun 21 dic, 09:00) · $2.000.000 · Código 3017-956-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=3017-956-COT26
+
+- [Revisar] E91280/2026 Servicio de traslado, limpieza, desmanchado, mantención y pintura de sillas FONASA DZN
+  Compra Ágil · FONDO NACIONAL DE SALUD · Región de Antofagasta
+  Cierra en 1 días (lun 21 dic, 10:00) · $1.800.000 · Código 1613-63-COT26
+  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=1613-63-COT26
 
 - [Revisar] SERVICIO DE PREVENCION Y CONTROL INTEGRADO DE PLAGAS Y SANITIZACION
   Compra Ágil · DEPTO. BIENESTAR SOCIAL DE LA ARMADA (I) · Región de Tarapacá
@@ -93,7 +93,13 @@ Resumen de Aseo y limpieza — 2026-12-19
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1375753-185-COT26
 
-## Insumos: 29 abiertas; se muestran 15, por fecha de cierre.
+## Insumos: 30 abiertas; se muestran 15, por fecha de cierre.
+
+- [Revisar] ADQUISICIÓN DE INSUMOS PARA DESINFECCIÓN Y ESTERILIZACIÓN DE INSTRUMENTAL CLÍNICO
+  Compra Ágil · SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA · Región Metropolitana de Santiago
+  Cierra en 23 horas (dom 20 dic, 20:30) · $3.600.000 · Código 1057491-2305-COT26
+  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=1057491-2305-COT26
 
 - [Postular] ADQUISICION DE ARTICULOS DE ASEO HOSPITAL DE PARRAL DICIEMBRE 2026.
   Compra Ágil · SERVICIO DE SALUD DEL MAULE HOSPITAL DE PARRAL · Región del Maule
@@ -178,12 +184,6 @@ Resumen de Aseo y limpieza — 2026-12-19
   Cierra en 1 días (lun 21 dic, 11:00) · $2.500.000 · Código 1214102-1633-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1214102-1633-COT26
-
-- [Revisar] Insumos de limpieza y cuidado automotriz - Cesfam Ariztía 844 & Apoquindo 865
-  Compra Ágil · CORP DE EDUCACION Y SALUD DE LAS CONDES · Región Metropolitana de Santiago
-  Cierra en 1 días (lun 21 dic, 11:30) · $950.000 · Código 564953-1099-COT26
-  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=564953-1099-COT26
 
 Fuente: Dirección ChileCompra, con datos de la API pública de Mercado Público.
 Oferta Lista es un servicio independiente. No es parte de ChileCompra ni de Mercado Público.
