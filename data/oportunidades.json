@@ -1,32 +1,5 @@
 [
  {
-  "codigo": "4377-695-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE ALIMENTACIÓN PARA CEREMONIA DE ENTREGA DE BECAS DEPORTIVAS MUNICIPAL.-",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE SAN ROSENDO",
-  "region": "Región del Biobío",
-  "comuna": "",
-  "monto": 300000,
-  "moneda": "CLP",
-  "publicada": "2026-12-16T17:24:00-03:00",
-  "cierre": "2026-12-20T00:35:00-03:00",
-  "ofertas": 0,
-  "llamado": "segundo_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=4377-695-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "ceremonia"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
   "codigo": "1214103-373-COT26",
   "tipo": "Compra Ágil",
   "nombre": "MANTENIMIENTO PREVENTIVO DE PANTALLA LED EXTERIOR",
@@ -50,8 +23,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2905-802-COT26",
@@ -1498,7 +1471,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 28 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4247-15-LE26",
@@ -1529,7 +1502,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 28 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4839-15-COT26",
@@ -1617,7 +1590,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 42 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 28 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1648,7 +1621,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 42 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 28 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1706,7 +1679,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 42 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 29 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1057440-76-COT26",
@@ -1793,7 +1766,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 42 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 29 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3149-37-LE26",
@@ -1825,7 +1798,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 43 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 29 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2389-20-L126",
@@ -1853,7 +1826,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 43 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 30 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1941,7 +1914,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 45 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 31 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "759-462-COT26",
@@ -1998,8 +1971,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 47 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -2313,6 +2286,34 @@
     "puntaje": 4,
     "terminos": [
      "desratizacion"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "subtipo": "servicio"
+ },
+ {
+  "codigo": "4887-63-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIOS   DE MANTENIMIENTO, RESTAURACION, LIMPIEZA Y REPARACION DE PARQUET, Y ALFOMBRA CUBREPISO  CORRESPONDIENTE A  DEPENDENCIAS, DE LA SECRETARÍA REGIONAL MINISTERIAL DE LAS CULTURAS Y LAS ARTES,",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "Subsecretaria de las Culturas y las Artes Region de la Araucania",
+  "region": "Región de la Araucanía",
+  "comuna": "",
+  "monto": 1400000,
+  "moneda": "CLP",
+  "publicada": "2026-12-20T01:20:00-03:00",
+  "cierre": "2026-12-23T09:01:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=4887-63-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
     ]
    }
   },
