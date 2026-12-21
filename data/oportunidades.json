@@ -1,61 +1,5 @@
 [
  {
-  "codigo": "2905-802-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "LIMPIEZA RÍO CRUCE LANCO",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE LANCO",
-  "region": "Región de Los Ríos",
-  "comuna": "",
-  "monto": 1300000,
-  "moneda": "CLP",
-  "publicada": "2026-12-18T16:44:00-03:00",
-  "cierre": "2026-12-20T17:15:00-03:00",
-  "ofertas": 0,
-  "llamado": "segundo_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2905-802-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "1057491-2305-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQUISICIÓN DE INSUMOS PARA DESINFECCIÓN Y ESTERILIZACIÓN DE INSTRUMENTAL CLÍNICO",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 3600000,
-  "moneda": "CLP",
-  "publicada": "2026-12-19T20:25:00-03:00",
-  "cierre": "2026-12-20T20:30:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1057491-2305-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "desinfeccion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "insumos"
- },
- {
   "codigo": "1464-634-COT26",
   "tipo": "Compra Ágil",
   "nombre": "ADQUISICION DE ARTICULOS DE ASEO HOSPITAL DE PARRAL DICIEMBRE 2026.",
@@ -1471,7 +1415,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4247-15-LE26",
@@ -1502,7 +1446,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4839-15-COT26",
@@ -1590,7 +1534,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1621,7 +1565,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1679,7 +1623,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1057440-76-COT26",
@@ -1766,7 +1710,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 23 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 18 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3149-37-LE26",
@@ -1798,7 +1742,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 23 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 18 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2389-20-L126",
@@ -1826,7 +1770,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 24 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 19 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1914,7 +1858,63 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 25 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 20 horas: muy poco tiempo para preparar una buena oferta."
+ },
+ {
+  "codigo": "2676-1003-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "2 SERVICIO DE PRODUCCIÓN DE EVENTO \" INAUGURACIÓN LUCES ORNAMENTALES 22 DIC - COMUNICACIONES",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE INDEPENDENCIA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 3000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-20T18:06:00-03:00",
+  "cierre": "2026-12-21T18:10:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2676-1003-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "evento",
+     "inauguracion"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "1057491-2305-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQUISICIÓN DE INSUMOS PARA DESINFECCIÓN Y ESTERILIZACIÓN DE INSTRUMENTAL CLÍNICO",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 3600000,
+  "moneda": "CLP",
+  "publicada": "2026-12-19T20:25:00-03:00",
+  "cierre": "2026-12-21T20:44:00-03:00",
+  "ofertas": 2,
+  "llamado": "segundo_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1057491-2305-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "desinfeccion"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "subtipo": "insumos"
  },
  {
   "codigo": "759-462-COT26",
@@ -1972,7 +1972,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 36 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -2143,7 +2143,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 46 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3890-279-E226",
@@ -2173,7 +2173,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 46 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "891-71-COT26",
@@ -2232,8 +2232,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 44 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
