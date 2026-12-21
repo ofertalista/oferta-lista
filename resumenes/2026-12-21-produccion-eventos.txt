@@ -1,76 +1,76 @@
 Resumen de Producción de eventos — 2026-12-21
-47 oportunidades abiertas; se muestran 15, por fecha de cierre.
-
-- [No postular] SERVICIO DE PRODUCCIÓN Y DESARROLLO DE EVENTOS PARA FIESTA ANIVERSARIO DE LA COMUNA
-  Licitación · I MUNICIPALIDAD DE LOS SAUCES · Región de la Araucanía
-  Cierra en 1 horas (lun 21 dic, 16:00) · Monto no informado · Código 3705-61-LE26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3705-61-LE26
-
-- [No postular] producción general celebracion fin de año 2026.
-  Licitación · I MUNICIPALIDAD DE MARIA ELENA · Región de Antofagasta
-  Cierra en 1 horas (lun 21 dic, 16:11) · $25.000.000 · Código 3149-37-LE26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3149-37-LE26
+48 oportunidades abiertas; se muestran 15, por fecha de cierre.
 
 - [No postular] servicio producción integral evento “Herencia Campera, 110 años de Tradición en Balmaceda”
   Compra Ágil · I MUNICIPALIDAD DE COYHAIQUE · Región Aysén del General Carlos Ibáñez del Campo
-  Cierra en 2 horas (lun 21 dic, 18:00) · $6.000.000 · Código 1195-663-COT26
-  Motivo: Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 1 horas (lun 21 dic, 18:00) · $6.000.000 · Código 1195-663-COT26
+  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1195-663-COT26
 
 - [No postular] SERVICIOS PRODUCCIÓN EVENTOS ANIVERSARIO MULCHEN
   Licitación · I MUNICIPALIDAD DE MULCHEN · Región del Biobío
-  Cierra en 2 horas (lun 21 dic, 18:01) · $16.000.000 · Código 3607-15-LE26
-  Motivo: Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 1 horas (lun 21 dic, 18:01) · $16.000.000 · Código 3607-15-LE26
+  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3607-15-LE26
 
 - [No postular] 2 SERVICIO DE PRODUCCIÓN DE EVENTO " INAUGURACIÓN LUCES ORNAMENTALES 22 DIC - COMUNICACIONES
   Compra Ágil · I MUNICIPALIDAD DE INDEPENDENCIA · Región Metropolitana de Santiago
-  Cierra en 2 horas (lun 21 dic, 18:10) · $3.000.000 · Código 2676-1003-COT26
-  Motivo: Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 1 horas (lun 21 dic, 18:10) · $3.000.000 · Código 2676-1003-COT26
+  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2676-1003-COT26
 
 - [Revisar] ADQUISICION DE INSUMOS PARA CELEBRACION NAVIDAD HIJOS DE SOCIOS DE BIENESTAR
   Compra Ágil · SERVICIO DE SALUD NUBLE · Región del Ñuble
-  Cierra en 18 horas (mar 22 dic, 10:00) · $1.387.000 · Código 1057702-27-COT26
+  Cierra en 17 horas (mar 22 dic, 10:00) · $1.387.000 · Código 1057702-27-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1057702-27-COT26
 
 - [Revisar] Servicio de vino de honor Seminario de Cierre EducadoresTradicionales.cl
   Compra Ágil · UNIVERSIDAD DE CHILE · Región Metropolitana de Santiago
-  Cierra en 18 horas (mar 22 dic, 10:00) · $700.000 · Código 5537-377-COT26
+  Cierra en 17 horas (mar 22 dic, 10:00) · $700.000 · Código 5537-377-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=5537-377-COT26
 
 - [Revisar] SERVIVIO DE AMPLIFICACIÓN Y OTROS NECESARIOS PARA ACTIVIDAD EN ANFITEATRO ALAMEDA
   Compra Ágil · I MUNICIPALIDAD DE CURICO · Región del Maule
-  Cierra en 19 horas (mar 22 dic, 11:00) · $1.300.000 · Código 2436-1996-COT26
+  Cierra en 18 horas (mar 22 dic, 11:00) · $1.300.000 · Código 2436-1996-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2436-1996-COT26
 
 - [Revisar] Servicio de Producción Integral Cierre de año Nuevo 2026-2027
   Compra Ágil · I MUNICIPALIDAD DE ANGOL · Región de la Araucanía
-  Cierra en 20 horas (mar 22 dic, 12:00) · $3.000.000 · Código 2743-15-COT26
+  Cierra en 19 horas (mar 22 dic, 12:00) · $3.000.000 · Código 2743-15-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2743-15-COT26
 
 - [Revisar] SERVICIO DE ALIMENTACIÓN PARA CEREMONIA DE ENTREGA DE BECAS DEPORTIVAS MUNICIPAL.-
   Compra Ágil · I MUNICIPALIDAD DE SAN ROSENDO · Región del Biobío
-  Cierra en 22 horas (mar 22 dic, 14:15) · $300.000 · Código 4377-712-COT26
+  Cierra en 21 horas (mar 22 dic, 14:15) · $300.000 · Código 4377-712-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=4377-712-COT26
 
 - [No postular] Convenio Suministro de Servicios de Banquetería Coffe break y Cóctel para ceremonias y Eventos comunitarios
   Licitación · I MUNICIPALIDAD DE PANGUIPULLI · Región de Los Ríos
-  Cierra en 23 horas (mar 22 dic, 15:00) · Monto no informado · Código 3568-52-LE26
-  Motivo: Cierra en 23 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 22 horas (mar 22 dic, 15:00) · Monto no informado · Código 3568-52-LE26
+  Motivo: Cierra en 22 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3568-52-LE26
+
+- [Revisar] Escenario para Cascanueces
+  Compra Ágil · CORPORACIÓN CULTURAL DE ÑUÑOA · Región Metropolitana de Santiago
+  Cierra en 23 horas (mar 22 dic, 16:10) · $7.200.000 · Código 1430396-116-COT26
+  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=1430396-116-COT26
+
+- [Revisar] S250-26/CORPORACION/PRODUCCION/ARRIENDO DE ESCENARIO PARA TMT AL AIRE LIBRE 2026
+  Compra Ágil · CORPORACION MUNICIPAL PARA EL DESARROLLO CULTURAL DE TEMUCO · Región de la Araucanía
+  Cierra en 1 días (mié 23 dic, 12:00) · $4.000.000 · Código 1214071-92-COT26
+  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=1214071-92-COT26
 
 - [No postular] FIESTA DE LA CERVEZA AÑO 2027 CHILLÁN VIEJO
   Licitación · ILUSTRE MUNICIPALIDAD DE CHILLAN VIEJO · Región del Ñuble
   Cierra en 1 días (mié 23 dic, 15:00) · Monto no informado · Código 3671-104-LE26
-  Motivo: Cierra en 47 horas: muy poco tiempo para preparar una buena oferta.
+  Motivo: Cierra en 46 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3671-104-LE26
 
 - [Postular] PROVISIÓN DE ESCENARIO ESTRUCTURAS PANTALLAS Y AUDIO FIESTA AÑO NUEVO QUINTERO 2027

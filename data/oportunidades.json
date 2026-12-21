@@ -1,124 +1,5 @@
 [
  {
-  "codigo": "1057440-76-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE LIMPIEZA Y MANTENCIÓN DE FOSAS 1°TRIMESTRE AÑO 2027",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "SERVICIO DE SALUD COQUIMBO HOSPITAL DE COQUIMBO",
-  "region": "Región de Coquimbo",
-  "comuna": "",
-  "monto": 3900000,
-  "moneda": "CLP",
-  "publicada": "2026-12-17T16:38:00-03:00",
-  "cierre": "2026-12-21T16:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1057440-76-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "1494998-33-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE LIMPIEZA, EXTRACCIÓN Y DISPOSICIÓN FINAL DE RESIDUOS DE (2) FOSAS SÉPTICAS PERTENECIENTES AL PARQUE NACIONAL CERRO CASTILLO, CONVENIO SBAP-CONAF",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "Servicio de Biodiversidad y Áreas Protegidas",
-  "region": "Región Aysén del General Carlos Ibáñez del Campo",
-  "comuna": "",
-  "monto": 1300000,
-  "moneda": "CLP",
-  "publicada": "2026-12-18T16:54:00-03:00",
-  "cierre": "2026-12-21T16:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1494998-33-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "3705-61-LE26",
-  "tipo": "Licitación",
-  "nombre": "SERVICIO DE PRODUCCIÓN Y DESARROLLO DE EVENTOS PARA FIESTA ANIVERSARIO DE LA COMUNA",
-  "descripcion": "SERVICIO DE PRODUCCIÓN Y DESARROLLO DE EVENTOS PARA FIESTA ANIVERSARIO DE LA COMUNA",
-  "productos": [
-   "Producción de eventos SERVICIO DE PRODUCIÓN Y DESARROLLO DE LA FIESTA DE ANIVERSARIO DE LA COMUNA "
-  ],
-  "organismo": "I MUNICIPALIDAD DE LOS SAUCES",
-  "region": "Región de la Araucanía",
-  "comuna": "Los Sauces",
-  "monto": null,
-  "moneda": "CLP",
-  "publicada": "2026-12-15T17:59:40.717000-03:00",
-  "cierre": "2026-12-21T16:00:00-03:00",
-  "ofertas": null,
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3705-61-LE26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 9,
-    "terminos": [
-     "produccion de eventos",
-     "eventos",
-     "fiesta",
-     "aniversario"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "3149-37-LE26",
-  "tipo": "Licitación",
-  "nombre": "producción general celebracion fin de año 2026.",
-  "descripcion": "“SERVICIO DE PRODUCCIÓN FIESTA DE FIN DE AÑO BIENVENIDO 2027, MARÍA ELENA Y QUILLAGUA”, La necesidad se enmarca en el Programa Municipal de Navidad 2026, por Memorándum N.º 7532026. El proveedor deberá ejecutar íntegra y simultáneamente ambas celebraciones , sin compartir recursos indispensables.\r\nLas celebraciones se desarrollarán simultáneamente en las localidades de Quillagua y Maria Elena.",
-  "productos": [
-   "Producción de eventos servicio integral de producción\r\nartística, técnica y logística para las celebraciones de fin de año 2026 Maria elena y Quillagua."
-  ],
-  "organismo": "I MUNICIPALIDAD DE MARIA ELENA",
-  "region": "Región de Antofagasta",
-  "comuna": "María Elena",
-  "monto": 25000000.0,
-  "moneda": "CLP",
-  "publicada": "2026-12-16T16:06:24.203000-03:00",
-  "cierre": "2026-12-21T16:11:00-03:00",
-  "ofertas": null,
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3149-37-LE26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 8,
-    "terminos": [
-     "produccion de eventos",
-     "eventos",
-     "fiesta",
-     "celebracion",
-     "navidad"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
   "codigo": "2389-20-L126",
   "tipo": "Licitación",
   "nombre": "SERVICIO DE LIMPIEZA Y VACIAMIENTO DE FOSAS SEPTICAS RED ESTABLECIEMNTOS DSM PUCON",
@@ -202,7 +83,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3607-15-LE26",
@@ -232,7 +113,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2676-1003-COT26",
@@ -260,7 +141,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1057491-2305-COT26",
@@ -287,7 +168,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -517,7 +398,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 18 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -1172,7 +1053,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 23 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3890-279-E226",
@@ -1202,7 +1083,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 23 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "5067-3300-COT26",
@@ -1378,6 +1259,91 @@
   "subtipo": "servicio"
  },
  {
+  "codigo": "1425-51-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "TOALLAs DE PAPEL Y PAPEL HIGIENICO",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "SERVICIO NACIONAL DE PESCA",
+  "region": "Región de Valparaíso",
+  "comuna": "",
+  "monto": 900000,
+  "moneda": "CLP",
+  "publicada": "2026-12-21T15:58:00-03:00",
+  "cierre": "2026-12-22T16:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1425-51-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "papel higienico",
+     "toallas de papel"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "subtipo": "insumos"
+ },
+ {
+  "codigo": "1214102-1657-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "(RML) INSUMOS DE ASEO",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "CORP MUNICIPAL DE DESARROLLO SOCIAL DE PUDAHUEL",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 2500000,
+  "moneda": "CLP",
+  "publicada": "2026-12-21T15:58:00-03:00",
+  "cierre": "2026-12-22T16:10:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1214102-1657-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "insumos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "insumos"
+ },
+ {
+  "codigo": "1430396-116-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Escenario para Cascanueces",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "CORPORACIÓN CULTURAL DE ÑUÑOA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 7200000,
+  "moneda": "CLP",
+  "publicada": "2026-12-21T16:05:00-03:00",
+  "cierre": "2026-12-22T16:10:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1430396-116-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "escenario"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
   "codigo": "1057539-5544-COT26",
   "tipo": "Compra Ágil",
   "nombre": "N° 2026-1110 - SANITIZACION PLANTA",
@@ -1398,6 +1364,120 @@
     "puntaje": 4,
     "terminos": [
      "sanitizacion"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "subtipo": "servicio"
+ },
+ {
+  "codigo": "1210-165-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Compra de artículos de aseo para stock de materiales según Minuta N°7145 y anexos.",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "SECRETARIA REGIONAL MINISTERIAL DE EDUCACION IV REGION",
+  "region": "Región de Coquimbo",
+  "comuna": "",
+  "monto": 1606278,
+  "moneda": "CLP",
+  "publicada": "2026-12-21T16:27:00-03:00",
+  "cierre": "2026-12-22T16:30:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1210-165-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "articulos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "insumos"
+ },
+ {
+  "codigo": "4968-1012-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "PRODUCTOS DE LIMPIEZA  ALIMENTACION HPMM",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "HOSPITAL DE QUILPUE",
+  "region": "Región de Valparaíso",
+  "comuna": "",
+  "monto": 1800000,
+  "moneda": "CLP",
+  "publicada": "2026-12-21T16:22:00-03:00",
+  "cierre": "2026-12-22T16:30:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=4968-1012-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "subtipo": "insumos"
+ },
+ {
+  "codigo": "3675-191-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ARTICULOS DE ASEO",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE PETORCA",
+  "region": "Región de Valparaíso",
+  "comuna": "",
+  "monto": 3900735,
+  "moneda": "CLP",
+  "publicada": "2026-12-21T16:34:00-03:00",
+  "cierre": "2026-12-22T16:45:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3675-191-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "articulos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "insumos"
+ },
+ {
+  "codigo": "3284-586-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQUISICIONES / LIMPIEZA DE CAÑOS COMBUSTIONES EN OFICINAS",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE CHAITEN",
+  "region": "Región de los Lagos",
+  "comuna": "",
+  "monto": 241000,
+  "moneda": "CLP",
+  "publicada": "2026-12-21T16:36:00-03:00",
+  "cierre": "2026-12-22T17:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3284-586-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
     ]
    }
   },
@@ -1434,7 +1514,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 26 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 25 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1665,6 +1745,33 @@
   "subtipo": "servicio"
  },
  {
+  "codigo": "1214071-92-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "S250-26/CORPORACION/PRODUCCION/ARRIENDO DE ESCENARIO PARA TMT AL AIRE LIBRE 2026",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "CORPORACION MUNICIPAL PARA EL DESARROLLO CULTURAL DE TEMUCO",
+  "region": "Región de la Araucanía",
+  "comuna": "",
+  "monto": 4000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-21T15:57:00-03:00",
+  "cierre": "2026-12-23T12:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1214071-92-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "escenario"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
   "codigo": "1457281-138-COT26",
   "tipo": "Compra Ágil",
   "nombre": "Insumos de Aseo y Hospitalidad",
@@ -1722,7 +1829,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 47 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 46 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1784,7 +1891,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 47 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 46 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1746-48-LE26",
@@ -1813,8 +1920,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 47 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1844,8 +1951,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 47 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1940,6 +2047,34 @@
   },
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "48-168-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "adquisicion de insumos para limpieza reposicion de inventario de cabañas",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION AREA METROPOLITANA",
+  "region": "Región de Coquimbo",
+  "comuna": "",
+  "monto": 350000,
+  "moneda": "CLP",
+  "publicada": "2026-12-21T15:59:00-03:00",
+  "cierre": "2026-12-24T09:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=48-168-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "subtipo": "insumos"
  },
  {
   "codigo": "4295-111-LE26",
@@ -3998,6 +4133,85 @@
   "subtipo": "servicio"
  },
  {
+  "codigo": "906-22-LE26",
+  "tipo": "Licitación",
+  "nombre": "9211 PNFS Servicio de auxiliar y aseo oficina Vict",
+  "descripcion": "E102RT9 - El Servicio Agrícola y Ganadero requiere licitar el servicio de auxiliar y aseo para la Oficina Sectorial de Victoria, ubicada en Calle General Pedro Lagos Nro. 270 , Comuna de Victoria, Región de La Araucanía",
+  "productos": [
+   "Servicios de limpieza de edificios Servicio de auxiliar y aseo para oficina sectorial Victoria, ubicada en calle Lagos N°270, comuna de Victoria"
+  ],
+  "organismo": "SERVICIO AGRICOLA Y GANADERO",
+  "region": "Región de la Araucanía",
+  "comuna": "Temuco",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-21T16:50:18.540000-03:00",
+  "cierre": "2026-12-31T09:01:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=906-22-LE26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 5,
+    "terminos": [
+     "limpieza",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "subtipo": "servicio"
+ },
+ {
+  "codigo": "1232837-28-LE26",
+  "tipo": "Licitación",
+  "nombre": "IMPRESIONES Y MERCHANDISING EVENTOS 2027",
+  "descripcion": "La presente licitación tiene por objeto la contratación de los servicios de fabricación, impresión, suministro, transporte, entrega e instalación de material gráfico, señalética, elementos promocionales, revestimientos y estructuras requeridos para el desarrollo de los eventos organizados o coorganizados por la Corporación Municipal de Fomento Productivo de Arica Costa Chinchorro, conforme a las prestaciones, cantidades, características y condiciones establecidas en las Especificaciones Técnicas y en el Anexo N.º 4.\r\nLa presente contratación comprende exclusivamente los 64 ítems correspondientes a los eventos denominados Latidos del Norte, Carnaval Fest, Carnaval Andino y Festival de Verano, individualizados en los Anexos N.º 4 y N.º 6 de las presentes bases.\r\nAsimismo, será responsabilidad del adjudicatario adoptar todas las medidas técnicas, operacionales y de seguridad necesarias para asegurar la adecuada prestación del servicio durante la totalidad del desarrollo de cada uno de los eventos, cumpliendo la normativa legal y reglamentaria vigente aplicable.",
+  "productos": [
+   "Impresión digital LATIDOS DEL NORTE 05 DE ENERO 2027\r\nÍtem 1. Gráfica escenario frente\r\nSe deberá suministrar 1 unidad, conforme a las siguientes características: Malla Mesh\r\nimpresión 1440 dpi con refuerzos y ojales. Dimensiones o capacidad: 12,5x1,50 m.",
+   "Impresión digital LATIDOS DEL NORTE 05 DE ENERO 2027\r\nÍtem 2. Gráfica escenario torres\r\nSe deberá suministrar 7 unidades, conforme a las siguientes características: Malla Mesh\r\nimpresión 1440 dpi con refuerzos y ojales. Dimensiones o capacidad: 2,5x10 m.",
+   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 3. Credencial\r\nSe deberá suministrar 400 unidades, conforme a las siguientes características: Credencial\r\nPai impresión uv mate tiro y retiro. Dimensiones o capacidad: 16x12 cm.",
+   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 4. Caminero\r\nSe deberá suministrar 10 unidades, conforme a las siguientes características: Banner pvc\r\nimpresión 1440 dpi con refuerzos y ojales. Dimensiones o capacidad: 4,00x1,00 m. La gráfica deberá ajustarse a",
+   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 5. Ingreso Parque Centenario\r\nSe deberá suministrar 2 unidades, conforme a las siguientes características: Banner pvc\r\nimpresión 1440 dpi con refuerzos y ojales. Dimensiones o capacidad: 3,00x2,00 m",
+   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 6. Afiche\r\nSe deberá suministrar 100 unidades, conforme a las siguientes características: papel\r\ncoche. Papel couché 180 grs impreso. Dimensiones o capacidad: 0,33x0,48 m.",
+   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 7. Cenefa emprendedores\r\nSe deberá suministrar 34 unidades, conforme a las siguientes características: Banner pvc\r\nimpresión 1440 dpi con refuerzos y ojales. Dimensiones o capacidad: 3,00x0,50 m.",
+   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 8. Cenefa Meson deck\r\nSe deberá suministrar 18 unidades, conforme a las siguientes características: Banner pvc\r\nimpresión 1440 dpi con refuerzos y ojales. Dimensiones o capacidad: 1,60x0,95 m.",
+   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 9. Señalética\r\nSe deberá suministrar 30 unidades, conforme a las siguientes características: Sintra con\r\nadhesivo impreso. Dimensiones o capacidad: 0,70x0,50 m.",
+   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 10. Mapa evento\r\nSe deberá suministrar 2 unidades, conforme a las siguientes características: Banner pvc\r\nimpresión 1440 dpi con refuerzos y ojales. Dimensiones o capacidad: 2,00x1,25 m.",
+   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 11. Acrílico Parque Centenario\r\nSe deberá suministrar 2 unidades, conforme a las siguientes características: Acrilico con\r\nimpresión uv. Dimensiones o capacidad: 1,00x2,44 m.",
+   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 12. Gráfica Parque centenario\r\nSe deberá suministrar 1 unidad, conforme a las siguientes características: Adhesivo\r\nimpreso. Dimensiones o capacidad: 2,00x1,25 m.",
+   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 13. Pórtico grande calle 2\r\nSe deberá suministrar 1 unidad, conforme a las siguientes características: Sintra con\r\nadhesivo impreso. Forrado estructuras porticos medidas 12x5mt. Dimensiones o\r\ncapacidad: 70,2 m².",
+   "Impresión digital CARNAVAL ANDINO 22, 23 Y 24 DE ENERO 2027\r\nÍtem 14. Cenefa Circuito Carnaval\r\nSe deberá suministrar 160 unidades, conforme a las siguientes características: Banner\r\nPVC impresión 1440 dpi con refuerzos y ojales. Dimensiones o capacidad: 2,44x0,74 m.",
+   "Impresión digital CARNAVAL ANDINO 22, 23 Y 24 DE ENERO 2027\r\nÍtem 15. Carpeta A4\r\nSe deberá suministrar 300 unidades, conforme a las siguientes características: Papel\r\ncouché 300g con laminado mate. Carpeta corporativa con bolsillo interior. Dimensiones o\r\ncapacidad: 23,5x",
+   "Impresión digital CARNAVAL ANDINO 22, 23 Y 24 DE ENERO 2027\r\nÍtem 16. Credencial\r\nSe deberá suministrar un total de 500 credenciales confeccionadas en PAI, con impresión\r\nUV, sublimación a todo color por ambas caras (tiro y retiro) y terminación mate, de\r\ndimensiones de 16",
+   "Impresión digital CARNAVAL ANDINO 22, 23 Y 24 DE ENERO 2027\r\nÍtem 17. Stickers\r\nSe deberá suministrar 10.000 unidades, conforme a las siguientes características: Sticker\r\nadhesivo troquelado. Dimensiones o capacidad: 7x7 cm.",
+   "Impresión digital CARNAVAL ANDINO 22, 23 Y 24 DE ENERO 2027\r\nÍtem 18. Lanyard\r\nSe deberá suministrar 250 unidades, conforme a las siguientes características: Tela.\r\nLanyard sublimado según requerimiento. Dimensiones o capacidad: 100x2,5cm.",
+   "Impresión digital CARNAVAL ANDINO 22, 23 Y 24 DE ENERO 2027\r\nÍtem 19. Bolsas Morral\r\nSe deberá suministrar 300 unidades, conforme a las siguientes características: Poliester.\r\nBolso con logos según requerimiento. Dimensiones o capacidad: 40x30 cm.",
+   "Impresión digital CARNAVAL ANDINO 22, 23 Y 24 DE ENERO 2027\r\nÍtem 20. Pañuelos\r\nSe deberá suministrar 450 unidades, conforme a las siguientes características: Algodón /\r\nPoliester. Pañuelo sublimado según requerimiento. Dimensiones o capacidad: 0,5x0,5 m."
+  ],
+  "organismo": "CORPORACION MUNICIPAL DE FOMENTO   PRODUCTIVO DE ARICA",
+  "region": "Región de Arica y Parinacota",
+  "comuna": "Arica",
+  "monto": 72800000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-21T16:04:31.163000-03:00",
+  "cierre": "2026-12-31T11:30:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1232837-28-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "escenario",
+     "evento",
+     "eventos"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "2462-54-LE26",
   "tipo": "Licitación",
   "nombre": "EVENTOS ACTIVANDO PROVIDENCIA Y FERIA DE SERVICIOS",
@@ -4545,6 +4759,37 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
+  "codigo": "3084-37-LE26",
+  "tipo": "Licitación",
+  "nombre": "CONTRATACIÓN DEL SERVICIO DE ASEO PARA DIRECTELINF Y CICA",
+  "descripcion": "“CONTRATACIÓN DEL SERVICIO DE ASEO POR UN PERIODO DE VEINTICUATRO (24) MESES, PARA LA DIRECCIÓN DE TELECOMUNICACIONES E INFORMÁTICA DE LA ARMADA Y EL CENTRO DE INFORMÁTICA Y COMPUTACIÓN DE LA ARMADA”.",
+  "productos": [
+   "Servicios de limpieza de edificios Servicio de aseo en las dependencias de la Dirección de Telecomunicaciones e Informática de la Armada (Directelinf) y del Centro de Informática y Computación de la Armada (CICA), por un periodo de 24 meses."
+  ],
+  "organismo": "DIRECCION DE ABASTECIMIENTO DE LA ARMADA",
+  "region": "Región de Valparaíso",
+  "comuna": "",
+  "monto": 38400000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-21T16:42:32.297000-03:00",
+  "cierre": "2027-01-12T15:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3084-37-LE26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 9,
+    "terminos": [
+     "servicio de aseo",
+     "limpieza",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "servicio"
+ },
+ {
   "codigo": "1462-35-LP26",
   "tipo": "Licitación",
   "nombre": "SERVICIO DE ASEO Y LIMPIEZA DE CONSULTORIO ADOSADO Y UNIDADES DE APOYO DEL HOSPITAL DE HUALAÑÉ",
@@ -4575,6 +4820,35 @@
   },
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "servicio"
+ },
+ {
+  "codigo": "2261-54-O126",
+  "tipo": "Licitación",
+  "nombre": "Cons. Limpieza Manual de la Faja, Saneamiento y Drenajes, Comuna de Ercilla",
+  "descripcion": "El proyecto consiste en realizar una conservación de la ruta, mediante limpieza manual de la faja y mantención del saneamiento existente, en cuanto a limpieza de fosos y contrafosos no revestidos y limpieza de alcantarilla, etc.",
+  "productos": [
+   "Licitación Pública de Obra Licitación Pública de Obra"
+  ],
+  "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+  "region": "Región de la Araucanía",
+  "comuna": "Temuco",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-21T16:47:45.257000-03:00",
+  "cierre": "2027-01-13T09:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2261-54-O126",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
   "subtipo": "servicio"
  },
  {
@@ -4788,6 +5062,37 @@
      "limpieza",
      "aseo",
      "higiene"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "servicio"
+ },
+ {
+  "codigo": "592-55-LR26",
+  "tipo": "Licitación",
+  "nombre": "SERVICIO DE ASEO DE EDIFICIO FRAY CAMILO HENRIQUEZ",
+  "descripcion": "Contar con el Servicio de Aseo para el edificio ubicado en Calle Fray Camilo Henríquez N° 262, comuna de Santiago, de la Región Metropolitana de Santiago. \r\nEl servicio comprende mantener una base común para tareas diarias, semanales, quincenales, mensuales, trimestrales y semestrales de aseo y limpieza. Éstas se adecuarán según las características de cada dependencia.",
+  "productos": [
+   "Servicios de limpieza de edificios Valor Mensual Neto del Servicio de Aseo"
+  ],
+  "organismo": "SUBSECRETARIA DEL MINISTERIO DE EDUCACION PUBLICA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Alhué",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-21T16:01:41.610000-03:00",
+  "cierre": "2027-02-01T17:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=592-55-LR26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 9,
+    "terminos": [
+     "servicio de aseo",
+     "limpieza",
+     "aseo"
     ]
    }
   },
