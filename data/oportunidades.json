@@ -1,33 +1,5 @@
 [
  {
-  "codigo": "1057491-2305-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQUISICIÓN DE INSUMOS PARA DESINFECCIÓN Y ESTERILIZACIÓN DE INSTRUMENTAL CLÍNICO",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 3600000,
-  "moneda": "CLP",
-  "publicada": "2026-12-19T20:25:00-03:00",
-  "cierre": "2026-12-21T20:44:00-03:00",
-  "ofertas": 2,
-  "llamado": "segundo_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1057491-2305-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "desinfeccion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "insumos"
- },
- {
   "codigo": "759-462-COT26",
   "tipo": "Compra Ágil",
   "nombre": "SERVICIO DE ASEO - SEREMI OHIGGINS",
@@ -254,7 +226,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 14 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 10 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -909,7 +881,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 19 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 15 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3890-279-E226",
@@ -939,7 +911,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 19 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 15 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "5067-3300-COT26",
@@ -1510,7 +1482,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 18 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -2108,6 +2080,33 @@
   "subtipo": "insumos"
  },
  {
+  "codigo": "1750-112-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Adquisición de galvanos de cristal para ceremonia de reconocimiento institucional",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "DIRECCION NACIONAL DEL SERVICIO CIVIL",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 600000,
+  "moneda": "CLP",
+  "publicada": "2026-12-21T19:50:00-03:00",
+  "cierre": "2026-12-23T13:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1750-112-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "ceremonia"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
   "codigo": "1183-33-COT26",
   "tipo": "Compra Ágil",
   "nombre": "SERVICIO DE CONTROL DE PLAGAS, SANITIZACIÓN Y LIMPIEZA EDIFICIO Y SERVICIOS MOP",
@@ -2166,7 +2165,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 43 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 39 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -2228,7 +2227,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 43 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 39 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1746-48-LE26",
@@ -2258,7 +2257,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 44 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -2289,7 +2288,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 44 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -2321,7 +2320,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 45 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -2383,7 +2382,36 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 45 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta."
+ },
+ {
+  "codigo": "1042-69-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQUISICIÓN INSUMOS DE ASEO PARA VEHICULOS DAP",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+  "region": "Región del Biobío",
+  "comuna": "",
+  "monto": 550000,
+  "moneda": "CLP",
+  "publicada": "2026-12-21T20:28:00-03:00",
+  "cierre": "2026-12-24T09:00:00-03:00",
+  "ofertas": 1,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1042-69-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "insumos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "insumos"
  },
  {
   "codigo": "48-168-COT26",
@@ -4638,6 +4666,37 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
+  "codigo": "1232837-29-LE26",
+  "tipo": "Licitación",
+  "nombre": "PRODUCCION EVENTO CENA GALA INKAS Y ÑUSTAS 2027",
+  "descripcion": "LLa presente licitación tiene por objeto la contratación del servicio de producción integral\r\ndel evento “CENA GALA INKAS Y ÑUSTAS 2027”, que se realizará en un hotel de la ciudad de\r\nArica, desde las 18:00 horas del 13 de enero hasta las 02:00 horas del 14 de enero de 2027,\r\npara aproximadamente 250 asistentes. El servicio comprende el recinto hotelero, la cena, el\r\nmobiliario, la decoración, ornamentación y ambientación, el equipamiento técnico, la\r\nconducción, la musicalización, las presentaciones artísticas, los souvenirs y el apoyo de\r\nproducción, conforme al Anexo N.o 4 y a las Especificaciones Técnicas.\r\nAsimismo, será responsabilidad del adjudicatario adoptar todas las medidas técnicas,\r\noperacionales y de seguridad necesarias para asegurar la adecuada prestación del servicio\r\ndurante la totalidad del desarrollo del evento, cumpliendo la normativa legal y\r\nreglamentaria vigente aplicable.",
+  "productos": [
+   "Producción de eventos SERVICIO DE PRODUCCION DE EVENTOS CENA GALA INKAS Y ÑUSTAS 2027 SEGUN ESPECIFICACIONES TECNICAS"
+  ],
+  "organismo": "CORPORACION MUNICIPAL DE FOMENTO   PRODUCTIVO DE ARICA",
+  "region": "Región de Arica y Parinacota",
+  "comuna": "Arica",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-21T20:12:40.130000-03:00",
+  "cierre": "2026-12-31T11:30:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1232837-29-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 9,
+    "terminos": [
+     "produccion de eventos",
+     "produccion integral",
+     "evento",
+     "eventos"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "2462-54-LE26",
   "tipo": "Licitación",
   "nombre": "EVENTOS ACTIVANDO PROVIDENCIA Y FERIA DE SERVICIOS",
@@ -5281,6 +5340,37 @@
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
   "subtipo": "servicio"
+ },
+ {
+  "codigo": "4022-26-LP26",
+  "tipo": "Licitación",
+  "nombre": "PRODUCCION DE EVENTO ANATA DE LOS PUEBLOS 2027",
+  "descripcion": "Contratar a una persona natural o jurídica que ejecute la producción integral del evento ANATA de los Pueblos 2027, suministrando los recursos técnicos, artísticos, logísticos y operativos necesarios para ambas jornadas, en conformidad con las presentes Bases Técnicas, las Bases Administrativas, los anexos del proceso y la normativa vigente aplicable.",
+  "productos": [
+   "Producción de eventos PRODUCCION DE EVENTO ANATA DE LOS PUEBLOS 2027"
+  ],
+  "organismo": "ILUSTRE MUNICIPALIDAD DE PUTRE",
+  "region": "Región de Arica y Parinacota",
+  "comuna": "Putre",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-21T20:11:58.780000-03:00",
+  "cierre": "2027-01-11T15:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4022-26-LP26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 9,
+    "terminos": [
+     "produccion de eventos",
+     "produccion integral",
+     "evento",
+     "eventos"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
   "codigo": "3084-37-LE26",
