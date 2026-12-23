@@ -1,5 +1,5 @@
 Resumen de Aseo y limpieza — 2026-12-23
-110 oportunidades abiertas, separadas en servicio y insumos.
+105 oportunidades abiertas, separadas en servicio y insumos.
 
 ## Servicio: 67 abiertas; se muestran 15, por fecha de cierre.
 
@@ -29,14 +29,14 @@ Resumen de Aseo y limpieza — 2026-12-23
 
 - [No postular] CONTRATACIÓN SERVICIOS DE ASEO SLEP LOS CEREZOS
   Licitación · SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS CEREZOS · Región del Maule
-  Cierra en 2 horas (mié 23 dic, 15:00) · Monto no informado · Código 1456838-18-LE26
-  Motivo: Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 1 horas (mié 23 dic, 15:00) · Monto no informado · Código 1456838-18-LE26
+  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1456838-18-LE26
 
 - [No postular] Desratización perimetral Edificio INFOR Valdivia. Desde 04/01/2027 hasta 31/12/2027, de acuerdo a TDR adjunto.
   Compra Ágil · INSTITUTO FORESTAL · Región de Los Ríos
-  Cierra en 2 horas (mié 23 dic, 15:00) · $1.500.000 · Código 1733-214-COT26
-  Motivo: Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 1 horas (mié 23 dic, 15:00) · $1.500.000 · Código 1733-214-COT26
+  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1733-214-COT26
 
 - [No postular] ADQUISICIÓN DE ACCESORIOS DE HIGIENE Y ASEO PARA LAS DEPENDENCIAS MUNICIPALES.
@@ -47,118 +47,88 @@ Resumen de Aseo y limpieza — 2026-12-23
 
 - [No postular] CONVENIO DE SERVICIO DE ASEO Y LIMPIEZA PARA SERVI
   Licitación · SERVICIO DE SALUD CHILOE · Región de los Lagos
-  Cierra en 4 horas (mié 23 dic, 17:01) · Monto no informado · Código 2048-126-LE26
-  Motivo: Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 3 horas (mié 23 dic, 17:01) · Monto no informado · Código 2048-126-LE26
+  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2048-126-LE26
 
 - [No postular] Servicio de limpieza vehículos
   Compra Ágil · I MUNICIPALIDAD DE NACIMIENTO · Región del Biobío
-  Cierra en 4 horas (mié 23 dic, 17:20) · $500.000 · Código 4360-70-COT26
-  Motivo: Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 3 horas (mié 23 dic, 17:20) · $500.000 · Código 4360-70-COT26
+  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=4360-70-COT26
 
 - [No postular] ADQUISICIONES / LIMPIEZA DE CAÑOS COMBUSTIONES EN OFICINAS
   Compra Ágil · I MUNICIPALIDAD DE CHAITEN · Región de los Lagos
-  Cierra en 4 horas (mié 23 dic, 17:23) · $241.000 · Código 3284-586-COT26
-  Motivo: Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 3 horas (mié 23 dic, 17:23) · $241.000 · Código 3284-586-COT26
+  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=3284-586-COT26
 
 - [No postular] Servicio de limpieza de pileta - Colegio San Constantino
   Compra Ágil · Corporación de Desarrollo de La Reina · Región Metropolitana de Santiago
-  Cierra en 4 horas (mié 23 dic, 17:30) · $564.000 · Código 1221016-279-COT26
-  Motivo: Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 3 horas (mié 23 dic, 17:30) · $564.000 · Código 1221016-279-COT26
+  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1221016-279-COT26
 
-- [Revisar] Servicio de limpieza de sifón mediante sondaje, Villa Los Conquistadores, Lo Miranda
+- [No postular] Servicio de limpieza de sifón mediante sondaje, Villa Los Conquistadores, Lo Miranda
   Compra Ágil · I MUNICIPALIDAD DE DONIHUE · Región del Libertador General Bernardo O´Higgins
-  Cierra en 6 horas (mié 23 dic, 18:50) · $1.000.000 · Código 4164-466-COT26
-  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Cierra en 5 horas (mié 23 dic, 18:50) · $1.000.000 · Código 4164-466-COT26
+  Motivo: Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=4164-466-COT26
 
 - [Revisar] E1O2RT8 DAF dgo Limpieza Sillas
   Compra Ágil · SUBSECRETARIA DE SALUD PUBLICA · Región de Valparaíso
-  Cierra en 21 horas (jue 24 dic, 10:32) · $324.000 · Código 2123-552-COT26
+  Cierra en 20 horas (jue 24 dic, 10:32) · $324.000 · Código 2123-552-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2123-552-COT26
 
 - [Postular] SERVICIO DE LIMPIEZA, HIGIENIZACIÓN Y DESINFECCIÓN
   Compra Ágil · SERVICIO NACIONAL DE PROTECCIÓN ESPECIALIZADA A LA NIÑEZ Y ADOLESCENCI · Región Metropolitana de Santiago
-  Cierra en 22 horas (jue 24 dic, 11:00) · $4.000.000 · Código 1210674-134-COT26
+  Cierra en 21 horas (jue 24 dic, 11:00) · $4.000.000 · Código 1210674-134-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1210674-134-COT26
 
 - [Postular] SERVICIO DE FUMIGACION, DESRATIZACION Y SANITIZACION DE DEPENDENCIAS DEL DEPARTAMENTO DE SALUD
   Compra Ágil · Ilustre Municipalidad de Yumbel - Depto. Salud · Región del Biobío
-  Cierra en 22 horas (jue 24 dic, 11:00) · $1.500.000 · Código 4075-204-COT26
+  Cierra en 21 horas (jue 24 dic, 11:00) · $1.500.000 · Código 4075-204-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=4075-204-COT26
 
-## Insumos: 43 abiertas; se muestran 15, por fecha de cierre.
-
-- [No postular] ADQUISICION DE 300 BOLSAS DE BASURA 140X160, PARA RETIRO DE RESIDUOS DE PUNTOS LIMPIOS DE LA COMUNA. Y 30 CINTAS DE EMBALAJE CAFE.
-  Compra Ágil · I MUNICIPALIDAD DE PEUMO · Región del Libertador General Bernardo O´Higgins
-  Cierra en 1 horas (mié 23 dic, 12:55) · $450.000 · Código 554734-362-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=554734-362-COT26
-
-- [No postular] ADQ. DE ARTICULOS DE ASEO PARA EL SERVICIO FUNERARIO DEL DEPTO ASISTENCIAL.(779/2026)
-  Compra Ágil · Division de Bienestar Social · Región Metropolitana de Santiago
-  Cierra en 1 horas (mié 23 dic, 13:00) · $1.211.622 · Código 2974-332-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=2974-332-COT26
-
-- [No postular] MATERIAL DE ASEO E HIGIENE PARA JARDÍN LOS CANTARITOS-VTF
-  Compra Ágil · I MUNICIPALIDAD DE TRAIGUEN · Región de la Araucanía
-  Cierra en 1 horas (mié 23 dic, 13:00) · $700.000 · Código 3518-424-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=3518-424-COT26
-
-- [No postular] Adquisición de materiales de aseo para insumos para cuidados y limpieza de espacios utilizados para ejecucion del  Centro Comunitario de Cuidados. Según TDR adjunto.
-  Compra Ágil · I MUNICIPALIDAD DE MARCHIGUE · Región del Libertador General Bernardo O´Higgins
-  Cierra en 1 horas (mié 23 dic, 13:00) · $300.000 · Código 3598-315-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=3598-315-COT26
-
-- [No postular] MATERIAL DE ASEO E HIGIENE PARA JARDÍN AYUN-VTF
-  Compra Ágil · I MUNICIPALIDAD DE TRAIGUEN · Región de la Araucanía
-  Cierra en 1 horas (mié 23 dic, 13:10) · $830.000 · Código 3518-425-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=3518-425-COT26
+## Insumos: 38 abiertas; se muestran 15, por fecha de cierre.
 
 - [No postular] BOLSAS DE BASURA PARA CESFAM PAREDONES
   Compra Ágil · I MUNICIPALIDAD DE PAREDONES · Región del Libertador General Bernardo O´Higgins
-  Cierra en 2 horas (mié 23 dic, 14:59) · $212.415 · Código 3983-463-COT26
-  Motivo: Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 1 horas (mié 23 dic, 14:59) · $212.415 · Código 3983-463-COT26
+  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=3983-463-COT26
 
 - [No postular] RETIRO Y TRASLADO DE BASURA-ESCOMBROS-MATERIALES EN DESUSO / DESRATIZACIÓN
   Compra Ágil · SERVIU REGION DE MAGALLANES Y DE LA ANTARTICA CHILENA · Región de Magallanes y de la Antártica
-  Cierra en 2 horas (mié 23 dic, 15:30) · $4.000.000 · Código 638-130-COT26
-  Motivo: Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 1 horas (mié 23 dic, 15:30) · $4.000.000 · Código 638-130-COT26
+  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=638-130-COT26
 
 - [No postular] CCP LINARES COTIZA ARTICULOS DE ASEO
   Compra Ágil · Dirección Regional de Gendarmeria - Talca · Región del Maule
-  Cierra en 3 horas (mié 23 dic, 16:00) · $800.000 · Código 1391-849-COT26
-  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 2 horas (mié 23 dic, 16:00) · $800.000 · Código 1391-849-COT26
+  Motivo: Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1391-849-COT26
 
 - [No postular] DIRREG. Tpca/ compra de artículos de aseo para vehículos.
   Compra Ágil · Dirección Regional de Gendarmeria - Iquique · Región de Tarapacá
-  Cierra en 3 horas (mié 23 dic, 16:30) · $761.422 · Código 1407-305-COT26
-  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 2 horas (mié 23 dic, 16:30) · $761.422 · Código 1407-305-COT26
+  Motivo: Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1407-305-COT26
 
 - [No postular] ADQUISICION DE ARTICULOS DE ASEO  PROYECTO PRLAC
   Compra Ágil · I MUNICIPALIDAD DE TIERRA AMARILLA · Región de Atacama
-  Cierra en 4 horas (mié 23 dic, 17:00) · $200.000 · Código 1729-511-COT26
-  Motivo: Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 3 horas (mié 23 dic, 17:00) · $200.000 · Código 1729-511-COT26
+  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1729-511-COT26
 
 - [No postular] ARTICULOS DE ASEO PF CONCEPCIÓN
   Compra Ágil · Consejo de Defensa del Estado · Región del Biobío
-  Cierra en 4 horas (mié 23 dic, 17:30) · $470.000 · Código 605-258-COT26
-  Motivo: Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 3 horas (mié 23 dic, 17:30) · $470.000 · Código 605-258-COT26
+  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=605-258-COT26
 
 - [No postular] ADQUISICIÓN INSUMOS DE ASEO
@@ -169,21 +139,51 @@ Resumen de Aseo y limpieza — 2026-12-23
 
 - [No postular] ARTICULOS DE ASEO Y ESCRITORIO CON DESPACHO A VALDIVIA
   Compra Ágil · Consejo de Defensa del Estado · Región de Los Ríos
-  Cierra en 5 horas (mié 23 dic, 17:55) · $260.000 · Código 605-259-COT26
-  Motivo: Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 4 horas (mié 23 dic, 17:55) · $260.000 · Código 605-259-COT26
+  Motivo: Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=605-259-COT26
 
 - [Postular] Adquisición de 01 horno microondas y 01 horno eléctrico, por reposición, para el comedor de funcionarios de Casa Richter, y de 02 dispensadores de toalla de papel, 06 de papel higiénico y 02 de jabón
   Compra Ágil · SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE · Región de los Lagos
-  Cierra en 19 horas (jue 24 dic, 08:00) · $715.000 · Código 1126922-1289-COT26
+  Cierra en 18 horas (jue 24 dic, 08:00) · $715.000 · Código 1126922-1289-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1126922-1289-COT26
 
 - [Postular] ADQUISICIÓN INSUMOS DE ASEO PARA VEHICULOS DAP
   Compra Ágil · MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF · Región del Biobío
-  Cierra en 20 horas (jue 24 dic, 09:00) · $550.000 · Código 1042-69-COT26
+  Cierra en 19 horas (jue 24 dic, 09:00) · $550.000 · Código 1042-69-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1042-69-COT26
+
+- [Postular] ADQUISISION DE ARTICULOS DE ASEO PARA STOCK MUNICIPAL
+  Compra Ágil · I MUNICIPALIDAD DE OLIVAR · Región del Libertador General Bernardo O´Higgins
+  Cierra en 19 horas (jue 24 dic, 09:00) · $1.800.000 · Código 3994-314-COT26
+  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=3994-314-COT26
+
+- [Revisar] adquisicion de insumos para limpieza reposicion de inventario de cabañas
+  Compra Ágil · SERVICIO DE VIVIENDA Y URBANIZACION AREA METROPOLITANA · Región de Coquimbo
+  Cierra en 19 horas (jue 24 dic, 09:00) · $350.000 · Código 48-168-COT26
+  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=48-168-COT26
+
+- [Postular] La Contraloría General de la República requiere de la adquisición de artículos de aseo para la Contraloría Regional del Maule.
+  Compra Ágil · CONTRALORIA GENERAL DE LA REPUBLICA · Región del Maule
+  Cierra en 19 horas (jue 24 dic, 09:00) · $4.500.000 · Código 885-1064-COT26
+  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=885-1064-COT26
+
+- [Postular] Compra de insumos de aseo para jardines y salas cuna VTF JUNJI, Tomé
+  Compra Ágil · Dirección de Educación Municipal · Región del Biobío
+  Cierra en 19 horas (jue 24 dic, 09:30) · $7.200.000 · Código 2665-576-COT26
+  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=2665-576-COT26
+
+- [Revisar] INSUMOS DE LIMPIEZA PARA AREA DENTAL
+  Compra Ágil · Corporación Municipal de San José de Maipo · Región Metropolitana de Santiago
+  Cierra en 20 horas (jue 24 dic, 10:00) · $3.200.000 · Código 1285526-102-COT26
+  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=1285526-102-COT26
 
 Fuente: Dirección ChileCompra, con datos de la API pública de Mercado Público.
 Oferta Lista es un servicio independiente. No es parte de ChileCompra ni de Mercado Público.

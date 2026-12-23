@@ -1,204 +1,5 @@
 [
  {
-  "codigo": "554734-362-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQUISICION DE 300 BOLSAS DE BASURA 140X160, PARA RETIRO DE RESIDUOS DE PUNTOS LIMPIOS DE LA COMUNA. Y 30 CINTAS DE EMBALAJE CAFE.",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE PEUMO",
-  "region": "Región del Libertador General Bernardo O´Higgins",
-  "comuna": "",
-  "monto": 450000,
-  "moneda": "CLP",
-  "publicada": "2026-12-22T12:49:00-03:00",
-  "cierre": "2026-12-23T12:55:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=554734-362-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "bolsas de basura",
-     "basura"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "insumos"
- },
- {
-  "codigo": "1750-112-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Adquisición de galvanos de cristal para ceremonia de reconocimiento institucional",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "DIRECCION NACIONAL DEL SERVICIO CIVIL",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 600000,
-  "moneda": "CLP",
-  "publicada": "2026-12-21T19:50:00-03:00",
-  "cierre": "2026-12-23T13:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1750-112-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "ceremonia"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "2974-332-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQ. DE ARTICULOS DE ASEO PARA EL SERVICIO FUNERARIO DEL DEPTO ASISTENCIAL.(779/2026)",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "Division de Bienestar Social",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 1211622,
-  "moneda": "CLP",
-  "publicada": "2026-12-22T11:49:00-03:00",
-  "cierre": "2026-12-23T13:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2974-332-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "articulos de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "insumos"
- },
- {
-  "codigo": "3518-424-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "MATERIAL DE ASEO E HIGIENE PARA JARDÍN LOS CANTARITOS-VTF",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE TRAIGUEN",
-  "region": "Región de la Araucanía",
-  "comuna": "",
-  "monto": 700000,
-  "moneda": "CLP",
-  "publicada": "2026-12-22T12:49:00-03:00",
-  "cierre": "2026-12-23T13:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=3518-424-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "aseo",
-     "higiene"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "insumos"
- },
- {
-  "codigo": "3598-315-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Adquisición de materiales de aseo para insumos para cuidados y limpieza de espacios utilizados para ejecucion del  Centro Comunitario de Cuidados. Según TDR adjunto.",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE MARCHIGUE",
-  "region": "Región del Libertador General Bernardo O´Higgins",
-  "comuna": "",
-  "monto": 300000,
-  "moneda": "CLP",
-  "publicada": "2026-12-22T12:33:00-03:00",
-  "cierre": "2026-12-23T13:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=3598-315-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "limpieza",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "insumos"
- },
- {
-  "codigo": "553368-148-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE PUBLICIDAD EN PANTALLA LED EN VÍA PÚBLICA",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "UNIVERSIDAD DE TARAPACA",
-  "region": "Región de Arica y Parinacota",
-  "comuna": "",
-  "monto": 3780000,
-  "moneda": "CLP",
-  "publicada": "2026-12-22T12:51:00-03:00",
-  "cierre": "2026-12-23T13:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=553368-148-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "pantalla led"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "3518-425-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "MATERIAL DE ASEO E HIGIENE PARA JARDÍN AYUN-VTF",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE TRAIGUEN",
-  "region": "Región de la Araucanía",
-  "comuna": "",
-  "monto": 830000,
-  "moneda": "CLP",
-  "publicada": "2026-12-22T13:01:00-03:00",
-  "cierre": "2026-12-23T13:10:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=3518-425-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "aseo",
-     "higiene"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "insumos"
- },
- {
   "codigo": "4020-1316-COT26",
   "tipo": "Compra Ágil",
   "nombre": "CÓCTEL DESAYUNO PARA CEREMONIA DE CIERRE Y CERTIFICACIÓN — ESCUELA MUNICIPAL",
@@ -392,7 +193,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -421,7 +222,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1456838-18-LE26",
@@ -452,7 +253,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -480,7 +281,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -509,7 +310,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3671-104-LE26",
@@ -542,7 +343,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "638-130-COT26",
@@ -570,7 +371,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -599,7 +400,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -630,7 +431,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -661,7 +462,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -690,7 +491,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -748,7 +549,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -780,7 +581,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -810,7 +611,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4360-70-COT26",
@@ -837,7 +638,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -865,7 +666,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -893,7 +694,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -922,7 +723,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -956,7 +757,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4520-294-COT26",
@@ -1013,7 +814,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4377-718-COT26",
@@ -1043,7 +844,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "605-259-COT26",
@@ -1071,7 +872,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -1098,8 +899,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1390,7 +1191,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 20 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "761391-1076-COT26",
@@ -1590,7 +1391,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1648,7 +1449,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4075-204-COT26",
@@ -1793,7 +1594,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1856,7 +1657,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1943,7 +1744,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 23 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1972,7 +1773,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 23 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3151-26-LE26",
@@ -2002,7 +1803,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 23 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "852-37-LE26",
@@ -2033,7 +1834,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 23 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -2177,6 +1978,33 @@
   "subtipo": "servicio"
  },
  {
+  "codigo": "3603-768-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "CONTRATACIÓN DE SERVICIO DE ALIMENTACIÓN PARA AUTORIDADES E INVITADOS ESPECIALES EN CEREMONIA DE ENTREGA DE CERTIFICADOS DEL DIPLOMADO SUBDERE, SEGÚN SP N.° 2517",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE MULCHEN",
+  "region": "Región del Biobío",
+  "comuna": "",
+  "monto": 1200000,
+  "moneda": "CLP",
+  "publicada": "2026-12-23T12:54:00-03:00",
+  "cierre": "2026-12-24T13:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3603-768-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "ceremonia"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
   "codigo": "2623-12-COT26",
   "tipo": "Compra Ágil",
   "nombre": "ADQUISICION INSUMOS / UTILES DE LIMPIEZA",
@@ -2232,7 +2060,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 26 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 25 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -2263,6 +2091,33 @@
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
   "subtipo": "insumos"
+ },
+ {
+  "codigo": "2759-917-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DE AMPLIFICACION. SOL. 38/SECPLAN.",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE CORONEL",
+  "region": "Región del Biobío",
+  "comuna": "",
+  "monto": 1000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-21T17:09:00-03:00",
+  "cierre": "2026-12-25T07:26:00-03:00",
+  "ofertas": 1,
+  "llamado": "segundo_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2759-917-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "amplificacion"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
   "codigo": "3115-299-COT26",
@@ -4838,6 +4693,36 @@
   "subtipo": "insumos"
  },
  {
+  "codigo": "4610-102-LE26",
+  "tipo": "Licitación",
+  "nombre": "Producción Fiesta Costumbrista Fachinal 2027",
+  "descripcion": "La Ilustre Municipalidad de Chile Chico requiere contratar mediante licitación pública los servicios de producción técnica y artística, apoyo a la ejecución de actividades culturales y comunitarias, además de jineteadas y actividades camperas, destinadas a la Fiesta Costumbrista de Fachinal, a ejecutarse los días 15, 16 y 17 de enero de 2027. Las presentes bases de licitación, administrativas y técnicas, regirán la Licitación Pública, adjudicación, formalización, plazos, sanciones y sistema de pago de la propuesta mencionada precedentemente.",
+  "productos": [
+   "Producción de eventos Producción Fiesta Costumbrista Fachinal 2027"
+  ],
+  "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+  "region": "Región Aysén del General Carlos Ibáñez del Campo",
+  "comuna": "Chile Chico",
+  "monto": 15000000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-23T12:54:40.683000-03:00",
+  "cierre": "2027-01-04T15:01:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4610-102-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "produccion de eventos",
+     "eventos",
+     "fiesta"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "4193-42-LE26",
   "tipo": "Licitación",
   "nombre": "Suministro Insumos de Aseo años 2027 y 2028",
@@ -5936,6 +5821,36 @@
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
   "subtipo": "servicio"
+ },
+ {
+  "codigo": "4731-22-LP26",
+  "tipo": "Licitación",
+  "nombre": "CONVENIO DE SUMINISTRO DE SERVICIOS DE PRODUCCIÓN INTEGRAL DE EVENTOS PARA LA MUNICIPALIDAD DE CHOLCHOL AÑO 2027",
+  "descripcion": "La Municipalidad de Cholchol ha determinado convocar a la presente licitación pública para la contratación del “Convenio de Suministro de Servicios de Producción Integral de Eventos para la Municipalidad de Cholchol, Año 2027”, cuyo objetivo es contar con un proveedor que garantice la ejecución oportuna, eficiente y de calidad de las distintas actividades institucionales, comunitarias, culturales, deportivas y protocolares organizadas por los diferentes departamentos y unidades municipales durante el periodo 2027.\r\nEl presente llamado se efectúa en atención a la inexistencia de convenios marco u otros contratos vigentes que satisfagan íntegramente los requerimientos técnicos, logísticos y operativos demandados por el Municipio, conforme a lo dispuesto en la Ley N° 19.886 y su Reglamento (D.S. N° 661/2024).",
+  "productos": [
+   "Producción de eventos CONVENIO DE SUMINISTRO DE SERVICIOS DE PRODUCCIÓN INTEGRAL DE EVENTOS PARA LA MUNICIPALIDAD DE CHOLCHOL, AÑO 2027"
+  ],
+  "organismo": "MUNICIPALIDAD DE CHOLCHOL",
+  "region": "Región de la Araucanía",
+  "comuna": "",
+  "monto": 280000000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-23T13:03:28.513000-03:00",
+  "cierre": "2027-01-22T15:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4731-22-LP26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 9,
+    "terminos": [
+     "produccion de eventos",
+     "produccion integral",
+     "eventos"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
   "codigo": "1057544-437-LR26",
