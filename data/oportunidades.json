@@ -1,60 +1,5 @@
 [
  {
-  "codigo": "3603-764-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "CONTRATACIÓN DE SERVICIO DE ALIMENTACIÓN PARA AUTORIDADES E INVITADOS ESPECIALES EN CEREMONIA DE ENTREGA DE CERTIFICADOS DEL DIPLOMADO SUBDERE, SEGÚN SP N.° 2517",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE MULCHEN",
-  "region": "Región del Biobío",
-  "comuna": "",
-  "monto": 1200000,
-  "moneda": "CLP",
-  "publicada": "2026-12-21T18:08:00-03:00",
-  "cierre": "2026-12-22T18:10:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=3603-764-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "ceremonia"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "4164-466-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Servicio de limpieza de sifón mediante sondaje, Villa Los Conquistadores, Lo Miranda",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE DONIHUE",
-  "region": "Región del Libertador General Bernardo O´Higgins",
-  "comuna": "",
-  "monto": 1000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-21T18:39:00-03:00",
-  "cierre": "2026-12-22T18:45:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=4164-466-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
   "codigo": "1650-250-COT26",
   "tipo": "Compra Ágil",
   "nombre": "Servicio de Desratización, Desinsectación y Control de Maleza",
@@ -1552,7 +1497,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 20 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 16 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1642,7 +1587,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 20 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 16 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "638-130-COT26",
@@ -1730,7 +1675,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1761,7 +1706,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1880,7 +1825,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 18 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -2056,7 +2001,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 23 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 18 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4520-294-COT26",
@@ -2167,6 +2112,64 @@
     "terminos": [
      "articulos de aseo",
      "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "insumos"
+ },
+ {
+  "codigo": "4164-466-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Servicio de limpieza de sifón mediante sondaje, Villa Los Conquistadores, Lo Miranda",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE DONIHUE",
+  "region": "Región del Libertador General Bernardo O´Higgins",
+  "comuna": "",
+  "monto": 1000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-21T18:39:00-03:00",
+  "cierre": "2026-12-23T18:50:00-03:00",
+  "ofertas": 0,
+  "llamado": "segundo_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=4164-466-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "subtipo": "servicio"
+ },
+ {
+  "codigo": "1126922-1289-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Adquisición de 01 horno microondas y 01 horno eléctrico, por reposición, para el comedor de funcionarios de Casa Richter, y de 02 dispensadores de toalla de papel, 06 de papel higiénico y 02 de jabón",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE",
+  "region": "Región de los Lagos",
+  "comuna": "",
+  "monto": 715000,
+  "moneda": "CLP",
+  "publicada": "2026-12-22T21:03:00-03:00",
+  "cierre": "2026-12-24T08:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1126922-1289-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "papel higienico",
+     "toalla de papel",
+     "jabon"
     ]
    }
   },
@@ -2375,7 +2378,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 39 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 35 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "761391-1076-COT26",
@@ -2463,7 +2466,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 36 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -2493,7 +2496,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 36 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4075-204-COT26",
@@ -2553,7 +2556,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 36 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -2587,7 +2590,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 36 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -2618,7 +2621,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 37 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -2647,7 +2650,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 37 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3151-26-LE26",
@@ -2677,7 +2680,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 37 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "852-37-LE26",
@@ -2708,7 +2711,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 37 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -2794,7 +2797,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 45 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -2852,6 +2855,34 @@
   "recomendacion": "Revisar",
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
   "subtipo": "insumos"
+ },
+ {
+  "codigo": "3151-875-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "CARPA EVENTOS",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE LONCOCHE",
+  "region": "Región de la Araucanía",
+  "comuna": "",
+  "monto": 2000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-22T18:04:00-03:00",
+  "cierre": "2026-12-26T17:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3151-875-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "eventos",
+     "carpa"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
   "codigo": "1803-56-COT26",
@@ -5168,6 +5199,38 @@
   },
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "servicio"
+ },
+ {
+  "codigo": "1233616-79-LE26",
+  "tipo": "Licitación",
+  "nombre": "SERV LIMPIEZA CAÑONES ESTUFA Y EVAC. AGUAS LLUVIAS",
+  "descripcion": "El Servicio Local de Educación Pública Punilla Cordillera requiere contratar, bajo la modalidad de suma alzada, el servicio de limpieza de cañones de estufas a leña o combustión lenta y de los sistemas de evacuación de aguas lluvias, en los Establecimientos Educacionales, Salas Cuna y Jardines Infantiles VTF bajo su administración.\r\nEl objeto de esta contratación es mantener condiciones adecuadas de seguridad, funcionamiento y salubridad en los recintos educativos, mediante:\r\n•\tLa limpieza integral de cañones de estufas y de las estufas asociadas, asegurando el correcto despeje de los ductos de evacuación de gases y la reducción de riesgos asociados a la acumulación de hollín y residuos de combustión.\r\n•\tEl sellado de tubos o cañones de estufas en su paso por cubierta, con el fin de asegurar estanqueidad frente a aguas lluvias y prevenir filtraciones.\r\n•\tLa limpieza de los sistemas de evacuación de aguas lluvias, incluyendo canales y bajadas, garantizando su correcto escurrimiento y funcionamiento.\r\n\r\nEl inicio efectivo de la prestación de los servicios será a contar del día siguiente al término del contrato vigente, asociado al proceso de licitación ID 1233616-20-LE26, o hasta que se agote el presupuesto disponible, según lo que ocurra primero. En todo caso, el término del nuevo contrato tendrá como fecha máxima el 29 de abril de 2028, independientemente de la fecha de suscripción del contrato y de la dictación de la Resolución Exenta que lo apruebe.\r\nLa suscripción y aprobación del nuevo contrato podrán efectuarse con anterioridad a la fecha de inicio efectivo de los servicios, sin que ello implique el inicio anticipado de su ejecución.\r\nPara iniciar la prestación de los servicios, el nuevo contrato deberá encontrarse debidamente suscrito por ambas partes y totalmente tramitado el acto administrativo que lo apruebe.\r\nLos servicios deberán ejecutarse de conformidad con el calendario, las condiciones y los requerimientos establecidos en las presentes bases de licitación.",
+  "productos": [
+   "Servicios de canalones (canaletas) y tubos de bajada LINEA 1: SERVICIO DE LIMPIEZA DE CAÑONES DE ESTUFAS Y SISTEMAS DE EVACUACIÓN DE AGUAS LLUVIAS COMUNA DE COIHUECO",
+   "Servicios de canalones (canaletas) y tubos de bajada LINEA 2: SERVICIO DE LIMPIEZA DE CAÑONES DE ESTUFAS Y SISTEMAS DE EVACUACIÓN DE AGUAS LLUVIAS COMUNA DE PINTO",
+   "Servicios de canalones (canaletas) y tubos de bajada LINEA 3: SERVICIO DE LIMPIEZA DE CAÑONES DE ESTUFAS Y SISTEMAS DE EVACUACIÓN DE AGUAS LLUVIAS COMUNA DE SAN CARLOS",
+   "Servicios de canalones (canaletas) y tubos de bajada LINEA 4: SERVICIO DE LIMPIEZA DE CAÑONES DE ESTUFAS Y SISTEMAS DE EVACUACIÓN DE AGUAS LLUVIAS COMUNA DE ÑIQUEN Y SAN FABIÁN"
+  ],
+  "organismo": "Servicio Local de Educación Pública Punilla Cordillera",
+  "region": "Región del Ñuble",
+  "comuna": "",
+  "monto": 35000000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-22T15:57:00.590000-03:00",
+  "cierre": "2027-01-04T17:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1233616-79-LE26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
   "subtipo": "servicio"
  },
  {
