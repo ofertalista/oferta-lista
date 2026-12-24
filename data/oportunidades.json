@@ -1,92 +1,5 @@
 [
  {
-  "codigo": "4377-718-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE ILUMINACIÓN, SONIDO Y PANTALLA LED PARA CELEBRACIÓN DE AÑO NUEVO",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE SAN ROSENDO",
-  "region": "Región del Biobío",
-  "comuna": "",
-  "monto": 2700000,
-  "moneda": "CLP",
-  "publicada": "2026-12-22T17:51:00-03:00",
-  "cierre": "2026-12-23T17:55:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=4377-718-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 10,
-    "terminos": [
-     "pantalla led",
-     "sonido",
-     "iluminacion",
-     "celebracion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "605-259-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ARTICULOS DE ASEO Y ESCRITORIO CON DESPACHO A VALDIVIA",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "Consejo de Defensa del Estado",
-  "region": "Región de Los Ríos",
-  "comuna": "",
-  "monto": 260000,
-  "moneda": "CLP",
-  "publicada": "2026-12-22T17:51:00-03:00",
-  "cierre": "2026-12-23T17:55:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=605-259-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "articulos de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "insumos"
- },
- {
-  "codigo": "4164-466-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Servicio de limpieza de sifón mediante sondaje, Villa Los Conquistadores, Lo Miranda",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE DONIHUE",
-  "region": "Región del Libertador General Bernardo O´Higgins",
-  "comuna": "",
-  "monto": 1000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-21T18:39:00-03:00",
-  "cierre": "2026-12-23T18:50:00-03:00",
-  "ofertas": 0,
-  "llamado": "segundo_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=4164-466-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
   "codigo": "1126922-1289-COT26",
   "tipo": "Compra Ágil",
   "nombre": "Adquisición de 01 horno microondas y 01 horno eléctrico, por reposición, para el comedor de funcionarios de Casa Richter, y de 02 dispensadores de toalla de papel, 06 de papel higiénico y 02 de jabón",
@@ -374,7 +287,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 16 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 11 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "761391-1076-COT26",
@@ -574,7 +487,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 12 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -632,7 +545,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 12 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4075-204-COT26",
@@ -777,7 +690,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 12 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -840,7 +753,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 12 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -927,7 +840,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 12 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -956,7 +869,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 18 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 13 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3151-26-LE26",
@@ -986,7 +899,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 18 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 13 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "852-37-LE26",
@@ -1017,7 +930,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 18 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 13 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1354,7 +1267,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 16 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1667,6 +1580,35 @@
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
+  "codigo": "1272257-2-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "CCP CURICÓ // ADQUISICIÓN DE ARTICULOS DE ASEO PARA EL ECONOMATO DEL CCP CURICO",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "Economato del C.C.P. de Curicó",
+  "region": "Región del Maule",
+  "comuna": "",
+  "monto": 603000,
+  "moneda": "CLP",
+  "publicada": "2026-12-23T19:44:00-03:00",
+  "cierre": "2026-12-24T20:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1272257-2-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "articulos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "insumos"
+ },
+ {
   "codigo": "2628-808-COT26",
   "tipo": "Compra Ágil",
   "nombre": "Insumos de Aseo",
@@ -1830,6 +1772,64 @@
      "aseo",
      "cloro",
      "jabon"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "insumos"
+ },
+ {
+  "codigo": "2948-153-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ARTICULOS DE ASEO CUARZONA",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "Comandancia en Jefe de la IV Zona Naval",
+  "region": "Región de Tarapacá",
+  "comuna": "",
+  "monto": 3000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-23T17:52:00-03:00",
+  "cierre": "2026-12-26T10:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2948-153-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "articulos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "insumos"
+ },
+ {
+  "codigo": "2393-1757-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "INSUMOS DE ASEO, sOL.n°2021 CENTRO MUJER",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD PEDRO AGUIRRE CERDA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 165248,
+  "moneda": "CLP",
+  "publicada": "2026-12-23T18:21:00-03:00",
+  "cierre": "2026-12-26T11:15:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2393-1757-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "insumos de aseo",
+     "aseo"
     ]
    }
   },
@@ -2265,6 +2265,34 @@
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
   "subtipo": "insumos"
+ },
+ {
+  "codigo": "1577-267-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Reposición alfombra pasillera, limpieza y pulido pisos oficinas institucionales, tercer DPR Los Lagos",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "DELEGACIÓN PRESIDENCIAL REGIONAL DE LOS LAGOS",
+  "region": "Región de los Lagos",
+  "comuna": "",
+  "monto": 1000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-23T19:18:00-03:00",
+  "cierre": "2026-12-28T11:30:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1577-267-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "subtipo": "servicio"
  },
  {
   "codigo": "1218393-406-COT26",
