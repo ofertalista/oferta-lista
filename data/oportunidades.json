@@ -1,62 +1,5 @@
 [
  {
-  "codigo": "3200-532-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQUISICIÓN DEL SERVICIO INTEGRAL DE LIMPIEZA, LAVADO, DESINFECCIÓN Y SANITIZACIÓN DE 2 ESTANQUES DE ALMACENAMIENTO DE AGUA POTABLE, CON CAPACIDAD DE 33 M³ (33.000 LITROS) CADA UNO.",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE LONCOCHE",
-  "region": "Región de la Araucanía",
-  "comuna": "",
-  "monto": 3800000,
-  "moneda": "CLP",
-  "publicada": "2026-12-23T10:49:00-03:00",
-  "cierre": "2026-12-24T13:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=3200-532-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 12,
-    "terminos": [
-     "limpieza",
-     "sanitizacion",
-     "desinfeccion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "3603-768-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "CONTRATACIÓN DE SERVICIO DE ALIMENTACIÓN PARA AUTORIDADES E INVITADOS ESPECIALES EN CEREMONIA DE ENTREGA DE CERTIFICADOS DEL DIPLOMADO SUBDERE, SEGÚN SP N.° 2517",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE MULCHEN",
-  "region": "Región del Biobío",
-  "comuna": "",
-  "monto": 1200000,
-  "moneda": "CLP",
-  "publicada": "2026-12-23T12:54:00-03:00",
-  "cierre": "2026-12-24T13:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=3603-768-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "ceremonia"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
   "codigo": "3244-459-COT26",
   "tipo": "Compra Ágil",
   "nombre": "SERVICIO DE COFFE BREAK CEREMONIA EGRESO EDUCACION DE ADULTOS DAEM",
@@ -135,7 +78,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -164,7 +107,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2487-57-COT26",
@@ -192,7 +135,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -223,7 +166,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -252,7 +195,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -281,7 +224,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -309,7 +252,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -338,7 +281,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -367,7 +310,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -395,7 +338,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2676-1020-COT26",
@@ -451,7 +394,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2446-1285-COT26",
@@ -478,7 +421,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2494-369-COT26",
@@ -505,7 +448,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1019,6 +962,34 @@
   },
   "recomendacion": "Revisar",
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "1500781-155-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Sistema de amplificación de sonido portátil",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "CORPORACION MUNICIPAL DE DEPORTES, CULTURA, RECREACION Y FOMENTO DE HU",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 3999999,
+  "moneda": "CLP",
+  "publicada": "2026-12-24T12:45:00-03:00",
+  "cierre": "2026-12-27T08:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1500781-155-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "amplificacion",
+     "sonido"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
   "codigo": "1803-56-COT26",
