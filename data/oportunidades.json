@@ -1,205 +1,5 @@
 [
  {
-  "codigo": "3151-25-LE26",
-  "tipo": "Licitación",
-  "nombre": "ARRIENDO ESCENARIO PRINCIPAL EXPO LONCOCHE 2027",
-  "descripcion": "ARRIENDO ESCENARIO PRINCIPAL EXPO LONCOCHE 2027",
-  "productos": [
-   "Tarimas ARRIENDO ESCENARIO PRINCIPAL EXPO LONCOCHE 2027"
-  ],
-  "organismo": "I MUNICIPALIDAD DE LONCOCHE",
-  "region": "Región de la Araucanía",
-  "comuna": "Loncoche",
-  "monto": null,
-  "moneda": "CLP",
-  "publicada": "2026-12-18T09:28:12.080000-03:00",
-  "cierre": "2026-12-24T11:59:00-03:00",
-  "ofertas": null,
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3151-25-LE26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "escenario"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "3151-26-LE26",
-  "tipo": "Licitación",
-  "nombre": "PRODUCCION DE EVENTO VIVA EL VERANO 2027",
-  "descripcion": "PRODUCCION DE EVENTO VIVA EL VERANO 2027",
-  "productos": [
-   "Producción de eventos PRODUCCION DE EVENTO VIVA EL VERANO 2027"
-  ],
-  "organismo": "I MUNICIPALIDAD DE LONCOCHE",
-  "region": "Región de la Araucanía",
-  "comuna": "Loncoche",
-  "monto": null,
-  "moneda": "CLP",
-  "publicada": "2026-12-18T10:19:42.770000-03:00",
-  "cierre": "2026-12-24T11:59:00-03:00",
-  "ofertas": null,
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3151-26-LE26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 6,
-    "terminos": [
-     "produccion de eventos",
-     "evento",
-     "eventos"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "852-37-LE26",
-  "tipo": "Licitación",
-  "nombre": "SUMINISTRO DE SERVICIO DE ASEO PARA OFICINAS Y CENTRO LOGÍSTICO DE LA DIRECCIÓN REGIONAL DE LA JUNTA NACIONAL DE JARDINES INFANTILES REGIÓN DE LA ARAUCANÍA",
-  "descripcion": "Servicio habitual:\r\n\r\nEl objeto de la presente licitación es suscribir un contrato de suministro de Aseo, con el propósito de responder con la debida prontitud y oportunidad a la necesidad de limpieza que tienen las distintas dependencias de la Dirección Regional de JUNJI ubicadas en:\r\n\r\n1.\tDirección Regional JUNJI Araucanía, ubicada en Vicuña Mackenna 914, Temuco (5 pisos).\r\n2.\tCentro Logístico regional en calle Huérfanos N°1871 esquina Rudecindo Ortega (Bodega N°6), Temuco.\r\n\r\nEstos tipos de servicios se requieren en forma habitual en la institución y por tanto se considera conveniente tener un contrato de suministro, que permita solucionar oportunamente los distintos requerimientos de limpieza que se solicitan desde las oficinas administrativas y Centro Logístico.\r\n\r\nEste proceso se realizará a través del Sistema de Información de la Dirección de Compras y Contratación Pública www.mercadopublico.cl, según lo establecido en la Ley N° 19.886 y en su Reglamento.\r\n\r\nLas Bases Administrativas y Especificaciones Técnicas, sus modificaciones, aclaraciones y otros documentos integrantes de las mismas estarán disponibles en forma gratuita en el Sistema de Información www.mercadopublico.cl, no pudiendo cobrar por ellas a los interesados en participar en el proceso de licitación.\r\n\r\nServicio excepcional:\r\n\r\nExcepcionalmente, y solo cuando existan necesidades extraordinarias debidamente justificadas, La junta nacional de jardines infantiles podrá solicitar servicios adicionales extraordinarios al proveedor adjudicado de la presente licitación, los cuales podrán ser tales como: servicio de aseo, limpieza, higienización y desinfección, para cualquier dependencia o unidad educativa. La Junji podrá solicitar una cotización por el servicio requerido, la cual podrá acepta o rechazada dependiendo de los intereses de la institución y disponibilidad presupuestaria.",
-  "productos": [
-   "Servicios de limpieza de edificios SERVICIO DE SUMINISTRO DE ASEO 2027 PARA LA JUNTA NACIONAL DE JARDINES INFANTILES"
-  ],
-  "organismo": "JUNTA NACIONAL DE JARDINES         INFANTILES",
-  "region": "Región de la Araucanía",
-  "comuna": "Temuco",
-  "monto": null,
-  "moneda": "CLP",
-  "publicada": "2026-12-16T11:29:22.773000-03:00",
-  "cierre": "2026-12-24T11:59:00-03:00",
-  "ofertas": null,
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=852-37-LE26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 12,
-    "terminos": [
-     "servicio de aseo",
-     "limpieza",
-     "desinfeccion",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "425-517-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "FABRICACIÓN E INSTALACIÓN DE TARIMA",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "CORP ADMINISTRATIVA DEL PODER JUDICIAL",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 600000,
-  "moneda": "CLP",
-  "publicada": "2026-12-22T13:34:00-03:00",
-  "cierre": "2026-12-24T12:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=425-517-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "tarima"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "4307-300-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE BANQUETERIA PARA CEREMONIA DE EGRESO DE PARVULOS DE LA SALA CUNA Y JARDIN INFANTIL LOS CORAZONCITOS FONDOS JUNJI",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE ERCILLA",
-  "region": "Región de la Araucanía",
-  "comuna": "",
-  "monto": 500000,
-  "moneda": "CLP",
-  "publicada": "2026-12-23T11:50:00-03:00",
-  "cierre": "2026-12-24T12:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=4307-300-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 6,
-    "terminos": [
-     "ceremonia",
-     "banqueteria"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "5067-3318-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQUISICIÓN TARIMA MODULAR PROFESIONAL",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "UNIVERSIDAD DE SANTIAGO DE CHILE",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 4500000,
-  "moneda": "CLP",
-  "publicada": "2026-12-23T11:59:00-03:00",
-  "cierre": "2026-12-24T12:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=5067-3318-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "tarima"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "5178-6193-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "INSUMOS VARIOS DE LIMPIEZA SP 1082847 MH",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "UNIVERSIDAD DE CHILE",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 325000,
-  "moneda": "CLP",
-  "publicada": "2026-12-23T11:14:00-03:00",
-  "cierre": "2026-12-24T12:30:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=5178-6193-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "insumos"
- },
- {
   "codigo": "3200-532-COT26",
   "tipo": "Compra Ágil",
   "nombre": "ADQUISICIÓN DEL SERVICIO INTEGRAL DE LIMPIEZA, LAVADO, DESINFECCIÓN Y SANITIZACIÓN DE 2 ESTANQUES DE ALMACENAMIENTO DE AGUA POTABLE, CON CAPACIDAD DE 33 M³ (33.000 LITROS) CADA UNO.",
@@ -308,7 +108,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2623-12-COT26",
@@ -335,7 +135,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -364,7 +164,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2487-57-COT26",
@@ -392,7 +192,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -423,7 +223,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -452,7 +252,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -481,7 +281,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -509,7 +309,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -538,7 +338,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -567,7 +367,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -595,7 +395,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2676-1020-COT26",
@@ -623,7 +423,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -651,7 +451,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2446-1285-COT26",
@@ -678,7 +478,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2494-369-COT26",
@@ -705,7 +505,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -733,7 +533,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1272257-2-COT26",
@@ -1419,6 +1219,36 @@
   "recomendacion": "Revisar",
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
   "subtipo": "servicio"
+ },
+ {
+  "codigo": "1564266-5-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQUISICIÓN DE ARTÍCULOS DE ASEO, HIGIENE Y PROTECCIÓN SOLAR",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "CORPORACIÓN MUNICIPAL PARA EL FOMENTO DE OBRAS DE DESARROLLO COMUNAL Y",
+  "region": "Región de Valparaíso",
+  "comuna": "",
+  "monto": 1506892,
+  "moneda": "CLP",
+  "publicada": "2026-12-24T12:21:00-03:00",
+  "cierre": "2026-12-28T08:30:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1564266-5-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 8,
+    "terminos": [
+     "articulos de aseo",
+     "aseo",
+     "higiene"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "insumos"
  },
  {
   "codigo": "3017-959-COT26",
@@ -3406,6 +3236,34 @@
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
+  "codigo": "1195-667-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Contratación de arriendo, mantención y limpieza de cuatro baños sanitarios y traslado, mantención y limpieza de otros dos baños municipales para “Herencia Campera, 110 años de Tradición en Balmaceda”.",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
+  "region": "Región Aysén del General Carlos Ibáñez del Campo",
+  "comuna": "",
+  "monto": 1200000,
+  "moneda": "CLP",
+  "publicada": "2026-12-24T12:14:00-03:00",
+  "cierre": "2026-12-28T18:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1195-667-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "subtipo": "servicio"
+ },
+ {
   "codigo": "4955-14-LE26",
   "tipo": "Licitación",
   "nombre": "SERVICIO DE ASEO PARA LA DIRECCIÓN DE FINANZAS",
@@ -3464,6 +3322,35 @@
   "recomendacion": "Revisar",
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
   "subtipo": "insumos"
+ },
+ {
+  "codigo": "2676-1024-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DE LIMPIEZA,  DESINSECTACIÓN Y FUMIGACIÓN EN DOS APLICACIONES CON VISITA A TERRENO PARA DIAGNÓSTICO  - DIDECO / CASA DE LA MUJER",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE INDEPENDENCIA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 7200000,
+  "moneda": "CLP",
+  "publicada": "2026-12-24T12:09:00-03:00",
+  "cierre": "2026-12-29T09:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2676-1024-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 8,
+    "terminos": [
+     "limpieza",
+     "fumigacion"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "servicio"
  },
  {
   "codigo": "707416-30-LE26",
@@ -4279,6 +4166,38 @@
   "subtipo": "servicio"
  },
  {
+  "codigo": "4052-64-LE26",
+  "tipo": "Licitación",
+  "nombre": "SERVICIO PRODUCCIÓN DE EVENTOS Y CASINO OFICIAL",
+  "descripcion": "Contratar un servicio integral de producción de eventos y funcionamiento del Casino Oficial, que contemple alimentación, Cóctel Oficial, Fiesta Oficial, presentaciones artísticas, amplificación, iluminación, ambientación, coordinación logística y productos conmemorativos, para el desarrollo del XXXIII Festival de la Esquila, los días 23 y 24 de enero de 2027, en Villa Tehuelches.",
+  "productos": [
+   "Producción de eventos SERVICIO DE PRODUCCIÓN DE EVENTOS Y CASINO OFICIAL – XXXIII FESTIVAL DE LA ESQUILA 2027"
+  ],
+  "organismo": "I MUNICIPALIDAD DE LAGUNA BLANCA",
+  "region": "Región de Magallanes y de la Antártica",
+  "comuna": "Laguna Blanca",
+  "monto": 13000000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-24T11:55:35.070000-03:00",
+  "cierre": "2027-01-04T15:01:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4052-64-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 11,
+    "terminos": [
+     "produccion de eventos",
+     "amplificacion",
+     "eventos",
+     "iluminacion",
+     "fiesta"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "4113-71-LP26",
   "tipo": "Licitación",
   "nombre": "ADQ. DE 2.010 CAJAS DE ALIMENTOS E INSUMOS DE ASEO",
@@ -4464,6 +4383,36 @@
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
+  "codigo": "2760-167-LE26",
+  "tipo": "Licitación",
+  "nombre": "SUMINISTRO DE UTILES DE ASEO Y MANTENIMIENTO DE INMUEBLES MUNICIPALES",
+  "descripcion": "SUMINISTRO DE UTILES DE ASEO Y MANTENIMIENTO DE INMUEBLES MUNICIPALES",
+  "productos": [
+   "Jabón de uso público o expendedoras de loción SUMINISTRO DE UTILES DE ASEO Y MANTENIMIENTO DE INMUEBLES, MUNICIPALIDAD DE CORONEL"
+  ],
+  "organismo": "I MUNICIPALIDAD DE CORONEL",
+  "region": "Región del Biobío",
+  "comuna": "Coronel",
+  "monto": 30000000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-24T12:34:24.497000-03:00",
+  "cierre": "2027-01-04T15:05:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2760-167-LE26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 3,
+    "terminos": [
+     "aseo",
+     "jabon"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "subtipo": "insumos"
+ },
+ {
   "codigo": "3416-108-LP26",
   "tipo": "Licitación",
   "nombre": "SERVICIO DE ASEO INDUSTRIAL",
@@ -4587,6 +4536,35 @@
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
   "subtipo": "servicio"
+ },
+ {
+  "codigo": "1430396-8-LE26",
+  "tipo": "Licitación",
+  "nombre": "Escenario y graderías - Festival de Verano Ñuñoa",
+  "descripcion": "La Corporación Cultural de Ñuñoa requiere contratar un servicio de suministro, montaje, operación y desmontaje de escenario, camarines y gradería para disponer de las mejores condiciones técnicas en la realización del Festival Verano Ñuñoa 2027 con la finalidad de entregar la infraestructura necesaria para que los artistas puedan presentar su espectáculo y que el público disfrute en condiciones óptimas de cada espectáculo.",
+  "productos": [
+   "Tarimas Para realizar el Festival de Verano Ñuñoa 2027 con un alto estándar técnico, la Corporación Cultural de Ñuñoa requiere contratar un servicio suministro, montaje y desmontaje de escenario, camarín y graderías, junto con los recursos humanos necesarios"
+  ],
+  "organismo": "CORPORACIÓN CULTURAL DE ÑUÑOA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-24T11:55:55.610000-03:00",
+  "cierre": "2027-01-04T15:10:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1430396-8-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 5,
+    "terminos": [
+     "escenario",
+     "montaje"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
   "codigo": "998-50-LE26",
@@ -5029,6 +5007,38 @@
      "escenario",
      "eventos",
      "sonido"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "4733-51-LE26",
+  "tipo": "Licitación",
+  "nombre": "FIESTA CIERRE TEMPORADA DEL ERIZO",
+  "descripcion": "Las presentes Bases reglamentan la licitación pública para la contratación del servicio de producción artística para la actividad de cierre de la temporada del erizo, a realizarse el día 15 de enero de 2027 en la localidad de Melinka, en el marco del Programa de Diversificación Productiva.\r\n\r\nEl servicio deberá considerar la presentación de artistas, la provisión e instalación de amplificación, sonido y equipamiento técnico necesario para el correcto desarrollo de la actividad, así como la entrega de premios, de acuerdo con los montos y condiciones establecidos en las presentes bases técnicas, siendo todos estos costos con cargo del proveedor adjudicado",
+  "productos": [
+   "Producción de eventos Las presentes Bases reglamentan la licitación pública para la contratación del servicio de producción artística para la actividad de cierre de la temporada del erizo, a realizarse el día 15 de enero de 2027 en la localidad de Melinka, en el marco del Prog"
+  ],
+  "organismo": "I MUNICIPALIDAD DE LAS GUAITECAS",
+  "region": "Región Aysén del General Carlos Ibáñez del Campo",
+  "comuna": "Las Guaitecas",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-24T12:01:10.503000-03:00",
+  "cierre": "2027-01-06T15:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4733-51-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 10,
+    "terminos": [
+     "produccion de eventos",
+     "amplificacion",
+     "eventos",
+     "sonido",
+     "fiesta"
     ]
    }
   },
