@@ -1,21 +1,21 @@
 Resumen de Producción de eventos — 2026-12-24
-53 oportunidades abiertas; se muestran 15, por fecha de cierre.
+51 oportunidades abiertas; se muestran 15, por fecha de cierre.
 
 - [Revisar] SERVICIO DE AMPLIFICACION. SOL. 38/SECPLAN.
   Compra Ágil · I MUNICIPALIDAD DE CORONEL · Región del Biobío
-  Cierra en 13 horas (vie 25 dic, 07:26) · $1.000.000 · Código 2759-917-COT26
+  Cierra en 8 horas (vie 25 dic, 07:26) · $1.000.000 · Código 2759-917-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2759-917-COT26
 
 - [Revisar] Servicio de Carpa  y Decoración NOCHE DE FIESTA AÑO NUEVO 2027  a realizarse el día 31 de Diciembre año 2026
   Compra Ágil · CORPORACION CULTURAL Y DE TURISMO MUNICIPAL DE PELARCO · Región del Maule
-  Cierra en 15 horas (vie 25 dic, 09:30) · $2.380.000 · Código 1367960-221-COT26
+  Cierra en 10 horas (vie 25 dic, 09:30) · $2.380.000 · Código 1367960-221-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1367960-221-COT26
 
 - [Revisar] SERVICIO DE ARRIENDO, MONTAJE, ORNAMENTACIÓN Y DESMONTAJE DE CARPA PARA LA ACTIVIDAD HITO CERO CARRETERA AUSTRAL”, A REALIZARSE EL 29 DE DICIEMBRE DE 2026/ DIRECCION DE TURISMO
   Compra Ágil · I MUNICIPALIDAD DE PUERTO MONTT · Región de los Lagos
-  Cierra en 17 horas (vie 25 dic, 11:06) · $2.952.000 · Código 2324-1472-COT26
+  Cierra en 12 horas (vie 25 dic, 11:06) · $2.952.000 · Código 2324-1472-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2324-1472-COT26
 
@@ -73,12 +73,6 @@ Resumen de Producción de eventos — 2026-12-24
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2585-202-LE26
 
-- [Postular] Fiesta Año Nuevo Papudo-Pullally
-  Licitación · I MUNICIPALIDAD DE PAPUDO · Región de Valparaíso
-  Cierra en 3 días (lun 28 dic, 15:01) · Monto no informado · Código 3596-45-LE26
-  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
-  Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3596-45-LE26
-
 - [Revisar] SERVICIO DE PRODUCCIÓN INTEGRAL DE RECUPERACIÓN Y FORTALECMIENTO DE LAS TRADICIONES CURANILAHUE VIVE BIO BIO 2026
   Licitación · I MUNICIPALIDAD DE CURANILAHUE · Región del Biobío
   Cierra en 3 días (lun 28 dic, 15:01) · Monto no informado · Código 4236-41-LE26
@@ -90,6 +84,12 @@ Resumen de Producción de eventos — 2026-12-24
   Cierra en 3 días (lun 28 dic, 15:01) · $8.500.000 · Código 4314-59-LE26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4314-59-LE26
+
+- [Postular] PRODUCCIÓN DE EVENTOS - ACTIVIDAD MUNICIPAL
+  Licitación · I MUNICIPALIDAD DE HUALQUI · Región del Biobío
+  Cierra en 3 días (lun 28 dic, 15:01) · $24.300.000 · Código 4454-42-LE26
+  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
+  Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4454-42-LE26
 
 Fuente: Dirección ChileCompra, con datos de la API pública de Mercado Público.
 Oferta Lista es un servicio independiente. No es parte de ChileCompra ni de Mercado Público.
