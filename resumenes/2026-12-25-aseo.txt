@@ -1,5 +1,5 @@
 Resumen de Aseo y limpieza — 2026-12-25
-70 oportunidades abiertas, separadas en servicio y insumos.
+69 oportunidades abiertas, separadas en servicio y insumos.
 
 ## Servicio: 51 abiertas; se muestran 15, por fecha de cierre.
 
@@ -93,29 +93,23 @@ Resumen de Aseo y limpieza — 2026-12-25
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2297-1693-COT26
 
-## Insumos: 19 abiertas; se muestran 15, por fecha de cierre.
-
-- [No postular] Contraloría General de la República requiere insumos de aseo, tales como cloro, desinfectantes de ambientes, jabón y desinfectante de verduras, entre otros.
-  Compra Ágil · CONTRALORIA GENERAL DE LA REPUBLICA · Región Metropolitana de Santiago
-  Cierra en 1 horas (vie 25 dic, 16:00) · $911.200 · Código 885-1067-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=885-1067-COT26
+## Insumos: 18 abiertas; se muestran 15, por fecha de cierre.
 
 - [Revisar] Materiales de aseo e higiene para el Departamento Provincial de Educación de Valdivia.
   Compra Ágil · Depto. Provincial Educación Valdivia · Región de Los Ríos
-  Cierra en 17 horas (sáb 26 dic, 08:00) · $655.027 · Código 2027-87-COT26
+  Cierra en 14 horas (sáb 26 dic, 08:00) · $655.027 · Código 2027-87-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2027-87-COT26
 
 - [Postular] ARTICULOS DE ASEO CUARZONA
   Compra Ágil · Comandancia en Jefe de la IV Zona Naval · Región de Tarapacá
-  Cierra en 19 horas (sáb 26 dic, 10:00) · $3.000.000 · Código 2948-153-COT26
+  Cierra en 16 horas (sáb 26 dic, 10:00) · $3.000.000 · Código 2948-153-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2948-153-COT26
 
 - [Postular] INSUMOS DE ASEO, sOL.n°2021 CENTRO MUJER
   Compra Ágil · I MUNICIPALIDAD PEDRO AGUIRRE CERDA · Región Metropolitana de Santiago
-  Cierra en 20 horas (sáb 26 dic, 11:15) · $165.248 · Código 2393-1757-COT26
+  Cierra en 17 horas (sáb 26 dic, 11:15) · $165.248 · Código 2393-1757-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2393-1757-COT26
 
@@ -175,15 +169,21 @@ Resumen de Aseo y limpieza — 2026-12-25
 
 - [Postular] ADQ. DE 2.010 CAJAS DE ALIMENTOS E INSUMOS DE ASEO
   Licitación · ILUSTRE MUNICIPALIDAD MELIPEUCO · Región de la Araucanía
-  Cierra en 10 días (lun 4 ene, 15:01) · Monto no informado · Código 4113-71-LP26
+  Cierra en 9 días (lun 4 ene, 15:01) · Monto no informado · Código 4113-71-LP26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4113-71-LP26
 
 - [Postular] ADQ. DE 2.010 CAJAS DE ALIMENTOS E INSUMOS DE ASEO
   Licitación · ILUSTRE MUNICIPALIDAD MELIPEUCO · Región de la Araucanía
-  Cierra en 10 días (lun 4 ene, 15:01) · Monto no informado · Código 4113-73-LP26
+  Cierra en 9 días (lun 4 ene, 15:01) · Monto no informado · Código 4113-73-LP26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4113-73-LP26
+
+- [Postular] Suministro Insumos de Aseo años 2027 y 2028
+  Licitación · I MUNICIPALIDAD DE CALDERA · Región de Atacama
+  Cierra en 9 días (lun 4 ene, 15:02) · $15.000.000 · Código 4193-42-LE26
+  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
+  Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4193-42-LE26
 
 Fuente: Dirección ChileCompra, con datos de la API pública de Mercado Público.
 Oferta Lista es un servicio independiente. No es parte de ChileCompra ni de Mercado Público.

@@ -1,36 +1,5 @@
 [
  {
-  "codigo": "885-1067-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Contraloría General de la República requiere insumos de aseo, tales como cloro, desinfectantes de ambientes, jabón y desinfectante de verduras, entre otros.",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "CONTRALORIA GENERAL DE LA REPUBLICA",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 911200,
-  "moneda": "CLP",
-  "publicada": "2026-12-23T12:10:00-03:00",
-  "cierre": "2026-12-25T16:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=885-1067-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 10,
-    "terminos": [
-     "insumos de aseo",
-     "aseo",
-     "cloro",
-     "jabon"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "insumos"
- },
- {
   "codigo": "2027-87-COT26",
   "tipo": "Compra Ágil",
   "nombre": "Materiales de aseo e higiene para el Departamento Provincial de Educación de Valdivia.",
