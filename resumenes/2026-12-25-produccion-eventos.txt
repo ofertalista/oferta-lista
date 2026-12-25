@@ -1,5 +1,5 @@
 Resumen de Producción de eventos — 2026-12-25
-45 oportunidades abiertas; se muestran 15, por fecha de cierre.
+43 oportunidades abiertas; se muestran 15, por fecha de cierre.
 
 - [Revisar] CARPA EVENTOS
   Compra Ágil · I MUNICIPALIDAD DE LONCOCHE · Región de la Araucanía
@@ -61,12 +61,6 @@ Resumen de Producción de eventos — 2026-12-25
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4236-41-LE26
 
-- [Postular] PRODUCCIÓN DE EVENTOS - ACTIVIDAD MUNICIPAL
-  Licitación · I MUNICIPALIDAD DE HUALQUI · Región del Biobío
-  Cierra en 3 días (lun 28 dic, 15:01) · $24.300.000 · Código 4454-42-LE26
-  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
-  Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4454-42-LE26
-
 - [Revisar] ADQUISICIÓN DE BIENES PARA LA FERIA DE LA PAPA 2027
   Licitación · I MUNICIPALIDAD DE CARAHUE · Región de la Araucanía
   Cierra en 3 días (lun 28 dic, 15:05) · $52.800.000 · Código 3516-65-LE26
@@ -90,6 +84,12 @@ Resumen de Producción de eventos — 2026-12-25
   Cierra en 3 días (lun 28 dic, 17:00) · $55.000.000 · Código 906816-28-LE26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=906816-28-LE26
+
+- [Revisar] Arriendo Stand Feria Verano 2027
+  Licitación · ILUSTRE MUNICIPALIDAD DE PICHILEMU · Región del Libertador General Bernardo O´Higgins
+  Cierra en 3 días (lun 28 dic, 17:48) · Monto no informado · Código 3810-30-LE26
+  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3810-30-LE26
 
 Fuente: Dirección ChileCompra, con datos de la API pública de Mercado Público.
 Oferta Lista es un servicio independiente. No es parte de ChileCompra ni de Mercado Público.

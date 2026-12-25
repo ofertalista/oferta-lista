@@ -1,6 +1,6 @@
 {
- "ejecutado": "2026-12-25T13:37:23.952989-03:00",
- "nuevas_revisadas": 1211,
+ "ejecutado": "2026-12-25T14:16:18.200321-03:00",
+ "nuevas_revisadas": 1152,
  "abiertas_por_rubro": {
   "produccion-eventos": 65,
   "aseo": 109
@@ -11,6 +11,6 @@
  ],
  "ultimo_exito": {
   "licitaciones": "2026-12-22T13:47:46.462286-03:00",
-  "compra_agil": "2026-12-25T13:37:23.952989-03:00"
+  "compra_agil": "2026-12-25T14:16:18.200321-03:00"
  }
 }
