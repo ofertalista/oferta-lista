@@ -1,5 +1,5 @@
 Resumen de Aseo y limpieza — 2026-12-26
-66 oportunidades abiertas, separadas en servicio y insumos.
+65 oportunidades abiertas, separadas en servicio y insumos.
 
 ## Servicio: 50 abiertas; se muestran 15, por fecha de cierre.
 
@@ -71,7 +71,7 @@ Resumen de Aseo y limpieza — 2026-12-26
 
 - [Revisar] Reposición alfombra pasillera, limpieza y pulido pisos oficinas institucionales, tercer DPR Los Lagos
   Compra Ágil · DELEGACIÓN PRESIDENCIAL REGIONAL DE LOS LAGOS · Región de los Lagos
-  Cierra en 2 días (lun 28 dic, 11:30) · $1.000.000 · Código 1577-267-COT26
+  Cierra en 1 días (lun 28 dic, 11:30) · $1.000.000 · Código 1577-267-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1577-267-COT26
 
@@ -93,13 +93,7 @@ Resumen de Aseo y limpieza — 2026-12-26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2297-1693-COT26
 
-## Insumos: 16 abiertas; se muestran 15, por fecha de cierre.
-
-- [No postular] INSUMOS DE ASEO, sOL.n°2021 CENTRO MUJER
-  Compra Ágil · I MUNICIPALIDAD PEDRO AGUIRRE CERDA · Región Metropolitana de Santiago
-  Cierra en 1 horas (sáb 26 dic, 11:15) · $165.248 · Código 2393-1757-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=2393-1757-COT26
+## Insumos: 15 abiertas; se muestran 15, por fecha de cierre.
 
 - [Postular] INSUMOS DE ASEO / SP 1083286 / NG
   Compra Ágil · UNIVERSIDAD DE CHILE · Región Metropolitana de Santiago
@@ -139,7 +133,7 @@ Resumen de Aseo y limpieza — 2026-12-26
 
 - [Postular] Limpieza y sanitización de dos dispensadores de agua fría y caliente DPR LOS LAGOS
   Compra Ágil · DELEGACIÓN PRESIDENCIAL REGIONAL DE LOS LAGOS · Región de los Lagos
-  Cierra en 2 días (lun 28 dic, 11:30) · $100.000 · Código 1577-262-COT26
+  Cierra en 1 días (lun 28 dic, 11:30) · $100.000 · Código 1577-262-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1577-262-COT26
 
@@ -184,6 +178,12 @@ Resumen de Aseo y limpieza — 2026-12-26
   Cierra en 12 días (jue 7 ene, 15:00) · Monto no informado · Código 3047-73-LE26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3047-73-LE26
+
+- [Postular] Suministro de artículos de aseo y escritorio
+  Licitación · CORPORACION MUNICIPAL DE PENALOLEN PARA EL DESARROLO SOCIAL CORMUP · Región Metropolitana de Santiago
+  Cierra en 30 días (lun 25 ene, 15:30) · $227.280.000 · Código 514862-176-LP26
+  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
+  Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=514862-176-LP26
 
 Fuente: Dirección ChileCompra, con datos de la API pública de Mercado Público.
 Oferta Lista es un servicio independiente. No es parte de ChileCompra ni de Mercado Público.

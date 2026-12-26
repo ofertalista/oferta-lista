@@ -1,16 +1,16 @@
 {
- "ejecutado": "2026-12-26T11:11:51.821822-03:00",
- "nuevas_revisadas": 161,
+ "ejecutado": "2026-12-26T11:52:51.693181-03:00",
+ "nuevas_revisadas": 96,
  "abiertas_por_rubro": {
   "produccion-eventos": 65,
-  "aseo": 106
+  "aseo": 105
  },
- "llamadas_api": 15,
+ "llamadas_api": 13,
  "errores": [
   "Licitaciones: HTTP 500 en https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json"
  ],
  "ultimo_exito": {
   "licitaciones": "2026-12-22T13:47:46.462286-03:00",
-  "compra_agil": "2026-12-26T11:11:51.821822-03:00"
+  "compra_agil": "2026-12-26T11:52:51.693181-03:00"
  }
 }
