@@ -1,63 +1,5 @@
 [
  {
-  "codigo": "2027-87-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Materiales de aseo e higiene para el Departamento Provincial de Educación de Valdivia.",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "Depto. Provincial Educación Valdivia",
-  "region": "Región de Los Ríos",
-  "comuna": "",
-  "monto": 655027,
-  "moneda": "CLP",
-  "publicada": "2026-12-24T10:21:00-03:00",
-  "cierre": "2026-12-26T08:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2027-87-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "aseo",
-     "higiene"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
-  "subtipo": "insumos"
- },
- {
-  "codigo": "2948-153-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ARTICULOS DE ASEO CUARZONA",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "Comandancia en Jefe de la IV Zona Naval",
-  "region": "Región de Tarapacá",
-  "comuna": "",
-  "monto": 3000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-23T17:52:00-03:00",
-  "cierre": "2026-12-26T10:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2948-153-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "articulos de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
-  "subtipo": "insumos"
- },
- {
   "codigo": "2393-1757-COT26",
   "tipo": "Compra Ágil",
   "nombre": "INSUMOS DE ASEO, sOL.n°2021 CENTRO MUJER",
@@ -82,8 +24,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -111,8 +53,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1500781-155-COT26",
