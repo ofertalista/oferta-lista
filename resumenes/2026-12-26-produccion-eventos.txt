@@ -3,13 +3,13 @@ Resumen de Producción de eventos — 2026-12-26
 
 - [No postular] CARPA EVENTOS
   Compra Ágil · I MUNICIPALIDAD DE LONCOCHE · Región de la Araucanía
-  Cierra en 3 horas (sáb 26 dic, 17:00) · $2.000.000 · Código 3151-875-COT26
-  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 1 horas (sáb 26 dic, 17:00) · $2.000.000 · Código 3151-875-COT26
+  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=3151-875-COT26
 
 - [Postular] Sistema de amplificación de sonido portátil
   Compra Ágil · CORPORACION MUNICIPAL DE DEPORTES, CULTURA, RECREACION Y FOMENTO DE HU · Región Metropolitana de Santiago
-  Cierra en 18 horas (dom 27 dic, 08:00) · $3.999.999 · Código 1500781-155-COT26
+  Cierra en 15 horas (dom 27 dic, 08:00) · $3.999.999 · Código 1500781-155-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1500781-155-COT26
 
@@ -55,22 +55,22 @@ Resumen de Producción de eventos — 2026-12-26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2793-1247-COT26
 
-- [Postular] SS. PRODUCCION DE EVENTOS LANZAMIENTO DEL CARNAVAL. ORD N° 1468. CULTURA. NNR. IMA.
+- [No postular] SS. PRODUCCION DE EVENTOS LANZAMIENTO DEL CARNAVAL. ORD N° 1468. CULTURA. NNR. IMA.
   Licitación · I MUNICIPALIDAD DE ARICA · Región de Arica y Parinacota
-  Cierra en 2 días (lun 28 dic, 15:01) · $36.000.000 · Código 2585-202-LE26
-  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
+  Cierra en 1 días (lun 28 dic, 15:01) · $36.000.000 · Código 2585-202-LE26
+  Motivo: Cierra en 46 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2585-202-LE26
 
-- [Revisar] SERVICIO DE PRODUCCIÓN INTEGRAL DE RECUPERACIÓN Y FORTALECMIENTO DE LAS TRADICIONES CURANILAHUE VIVE BIO BIO 2026
+- [No postular] SERVICIO DE PRODUCCIÓN INTEGRAL DE RECUPERACIÓN Y FORTALECMIENTO DE LAS TRADICIONES CURANILAHUE VIVE BIO BIO 2026
   Licitación · I MUNICIPALIDAD DE CURANILAHUE · Región del Biobío
-  Cierra en 2 días (lun 28 dic, 15:01) · Monto no informado · Código 4236-41-LE26
-  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Cierra en 1 días (lun 28 dic, 15:01) · Monto no informado · Código 4236-41-LE26
+  Motivo: Cierra en 46 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4236-41-LE26
 
-- [Postular] CONTRATACIÓN DE SERVICIOS ARTÍSTICOS Y ANIMACIÓN 28° CONCURSO DEL VINO DE RÁNQUIL 2027
+- [No postular] CONTRATACIÓN DE SERVICIOS ARTÍSTICOS Y ANIMACIÓN 28° CONCURSO DEL VINO DE RÁNQUIL 2027
   Licitación · Ilustre Municipalidad de Ranquil · Región del Ñuble
-  Cierra en 2 días (lun 28 dic, 15:26) · Monto no informado · Código 2129-17-LE26
-  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
+  Cierra en 1 días (lun 28 dic, 15:26) · Monto no informado · Código 2129-17-LE26
+  Motivo: Cierra en 46 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2129-17-LE26
 
 - [Revisar] Arriendo Stand Feria Verano 2027
