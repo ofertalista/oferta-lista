@@ -3,13 +3,13 @@ Resumen de Producción de eventos — 2026-12-26
 
 - [No postular] CARPA EVENTOS
   Compra Ágil · I MUNICIPALIDAD DE LONCOCHE · Región de la Araucanía
-  Cierra en 5 horas (sáb 26 dic, 17:00) · $2.000.000 · Código 3151-875-COT26
-  Motivo: Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 4 horas (sáb 26 dic, 17:00) · $2.000.000 · Código 3151-875-COT26
+  Motivo: Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=3151-875-COT26
 
 - [Postular] Sistema de amplificación de sonido portátil
   Compra Ágil · CORPORACION MUNICIPAL DE DEPORTES, CULTURA, RECREACION Y FOMENTO DE HU · Región Metropolitana de Santiago
-  Cierra en 20 horas (dom 27 dic, 08:00) · $3.999.999 · Código 1500781-155-COT26
+  Cierra en 19 horas (dom 27 dic, 08:00) · $3.999.999 · Código 1500781-155-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1500781-155-COT26
 
@@ -31,6 +31,12 @@ Resumen de Producción de eventos — 2026-12-26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=4236-769-COT26
 
+- [Postular] TÉCNICA EVENTO NOCHE VIEJA Y AÑO NUEVO 2027. (SONIDO, ILUMINACIÓN, PANTALLA)
+  Compra Ágil · I MUNICIPALIDAD DE CANELA · Región de Coquimbo
+  Cierra en 1 días (lun 28 dic, 10:00) · $3.600.000 · Código 2288-903-COT26
+  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=2288-903-COT26
+
 - [Postular] ADQUISICIÓN DE SERVICIO DE PRODUCCIÓN DE EVENTOS PARA CELEBRACIÓN DE AÑO NUEVO 2027 EN LA BAHÍA DE CORRAL
   Compra Ágil · MUNICIPALIDAD DE CORRAL · Región de Los Ríos
   Cierra en 1 días (lun 28 dic, 10:00) · $952.000 · Código 3986-485-COT26
@@ -39,7 +45,7 @@ Resumen de Producción de eventos — 2026-12-26
 
 - [Revisar] Servicio de Producción Integral Cierre de año Nuevo 2026-2027
   Compra Ágil · I MUNICIPALIDAD DE ANGOL · Región de la Araucanía
-  Cierra en 2 días (lun 28 dic, 12:00) · $6.000.000 · Código 2743-18-COT26
+  Cierra en 1 días (lun 28 dic, 12:00) · $6.000.000 · Código 2743-18-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2743-18-COT26
 
@@ -78,12 +84,6 @@ Resumen de Producción de eventos — 2026-12-26
   Cierra en 4 días (mié 30 dic, 17:00) · Monto no informado · Código 4192-81-LE26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4192-81-LE26
-
-- [Postular] Arriendo de Toldos y Otros Fiesta Chepicana.
-  Licitación · I MUNICIPALIDAD DE CHEPICA · Región del Libertador General Bernardo O´Higgins
-  Cierra en 4 días (mié 30 dic, 17:46) · Monto no informado · Código 2564-49-LE26
-  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
-  Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2564-49-LE26
 
 - [Revisar] Producción eventos menores verano 2027
   Licitación · ILUSTRE MUNICIPALIDAD DE QUILLON · Región del Ñuble

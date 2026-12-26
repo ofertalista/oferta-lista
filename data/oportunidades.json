@@ -25,7 +25,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1500781-155-COT26",
@@ -514,6 +514,35 @@
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
   "subtipo": "insumos"
+ },
+ {
+  "codigo": "2288-903-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "TÉCNICA EVENTO NOCHE VIEJA Y AÑO NUEVO 2027. (SONIDO, ILUMINACIÓN, PANTALLA)",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE CANELA",
+  "region": "Región de Coquimbo",
+  "comuna": "",
+  "monto": 3600000,
+  "moneda": "CLP",
+  "publicada": "2026-12-26T11:52:00-03:00",
+  "cierre": "2026-12-28T10:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2288-903-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "evento",
+     "sonido",
+     "iluminacion"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
   "codigo": "3986-485-COT26",
