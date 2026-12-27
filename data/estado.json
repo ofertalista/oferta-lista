@@ -1,14 +1,14 @@
 {
- "ejecutado": "2026-12-27T11:35:46.117189-03:00",
- "nuevas_revisadas": 79,
+ "ejecutado": "2026-12-27T13:12:14.063262-03:00",
+ "nuevas_revisadas": 83,
  "abiertas_por_rubro": {
   "produccion-eventos": 64,
   "aseo": 106
  },
- "llamadas_api": 5,
+ "llamadas_api": 7,
  "errores": [],
  "ultimo_exito": {
-  "licitaciones": "2026-12-27T11:35:46.117189-03:00",
-  "compra_agil": "2026-12-27T11:35:46.117189-03:00"
+  "licitaciones": "2026-12-27T13:12:14.063262-03:00",
+  "compra_agil": "2026-12-27T13:12:14.063262-03:00"
  }
 }
