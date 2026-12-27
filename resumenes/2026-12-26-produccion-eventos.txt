@@ -1,15 +1,9 @@
 Resumen de Producción de eventos — 2026-12-26
-37 oportunidades abiertas; se muestran 15, por fecha de cierre.
-
-- [No postular] CARPA EVENTOS
-  Compra Ágil · I MUNICIPALIDAD DE LONCOCHE · Región de la Araucanía
-  Cierra en 1 horas (sáb 26 dic, 17:00) · $2.000.000 · Código 3151-875-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=3151-875-COT26
+36 oportunidades abiertas; se muestran 15, por fecha de cierre.
 
 - [Postular] Sistema de amplificación de sonido portátil
   Compra Ágil · CORPORACION MUNICIPAL DE DEPORTES, CULTURA, RECREACION Y FOMENTO DE HU · Región Metropolitana de Santiago
-  Cierra en 15 horas (dom 27 dic, 08:00) · $3.999.999 · Código 1500781-155-COT26
+  Cierra en 9 horas (dom 27 dic, 08:00) · $3.999.999 · Código 1500781-155-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1500781-155-COT26
 
@@ -58,30 +52,30 @@ Resumen de Producción de eventos — 2026-12-26
 - [No postular] SS. PRODUCCION DE EVENTOS LANZAMIENTO DEL CARNAVAL. ORD N° 1468. CULTURA. NNR. IMA.
   Licitación · I MUNICIPALIDAD DE ARICA · Región de Arica y Parinacota
   Cierra en 1 días (lun 28 dic, 15:01) · $36.000.000 · Código 2585-202-LE26
-  Motivo: Cierra en 46 horas: muy poco tiempo para preparar una buena oferta.
+  Motivo: Cierra en 40 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2585-202-LE26
 
 - [No postular] SERVICIO DE PRODUCCIÓN INTEGRAL DE RECUPERACIÓN Y FORTALECMIENTO DE LAS TRADICIONES CURANILAHUE VIVE BIO BIO 2026
   Licitación · I MUNICIPALIDAD DE CURANILAHUE · Región del Biobío
   Cierra en 1 días (lun 28 dic, 15:01) · Monto no informado · Código 4236-41-LE26
-  Motivo: Cierra en 46 horas: muy poco tiempo para preparar una buena oferta.
+  Motivo: Cierra en 40 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4236-41-LE26
 
 - [No postular] CONTRATACIÓN DE SERVICIOS ARTÍSTICOS Y ANIMACIÓN 28° CONCURSO DEL VINO DE RÁNQUIL 2027
   Licitación · Ilustre Municipalidad de Ranquil · Región del Ñuble
   Cierra en 1 días (lun 28 dic, 15:26) · Monto no informado · Código 2129-17-LE26
-  Motivo: Cierra en 46 horas: muy poco tiempo para preparar una buena oferta.
+  Motivo: Cierra en 41 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2129-17-LE26
 
-- [Revisar] Arriendo Stand Feria Verano 2027
+- [No postular] Arriendo Stand Feria Verano 2027
   Licitación · ILUSTRE MUNICIPALIDAD DE PICHILEMU · Región del Libertador General Bernardo O´Higgins
-  Cierra en 2 días (lun 28 dic, 17:48) · Monto no informado · Código 3810-30-LE26
-  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Cierra en 1 días (lun 28 dic, 17:48) · Monto no informado · Código 3810-30-LE26
+  Motivo: Cierra en 43 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3810-30-LE26
 
 - [Revisar] ADQUISICION CARPA MECANO
   Licitación · I MUNICIPALIDAD DE CALDERA · Región de Atacama
-  Cierra en 4 días (mié 30 dic, 17:00) · Monto no informado · Código 4192-81-LE26
+  Cierra en 3 días (mié 30 dic, 17:00) · Monto no informado · Código 4192-81-LE26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4192-81-LE26
 
@@ -90,6 +84,12 @@ Resumen de Producción de eventos — 2026-12-26
   Cierra en 4 días (jue 31 dic, 10:00) · $32.500.000 · Código 1213301-19-LE26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1213301-19-LE26
+
+- [Postular] IMPRESIONES Y MERCHANDISING EVENTOS 2027
+  Licitación · CORPORACION MUNICIPAL DE FOMENTO   PRODUCTIVO DE ARICA · Región de Arica y Parinacota
+  Cierra en 4 días (jue 31 dic, 11:30) · $72.800.000 · Código 1232837-28-LE26
+  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
+  Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1232837-28-LE26
 
 Fuente: Dirección ChileCompra, con datos de la API pública de Mercado Público.
 Oferta Lista es un servicio independiente. No es parte de ChileCompra ni de Mercado Público.
