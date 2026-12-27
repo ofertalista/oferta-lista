@@ -1,33 +1,5 @@
 [
  {
-  "codigo": "1500781-155-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Sistema de amplificación de sonido portátil",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "CORPORACION MUNICIPAL DE DEPORTES, CULTURA, RECREACION Y FOMENTO DE HU",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 3999999,
-  "moneda": "CLP",
-  "publicada": "2026-12-24T12:45:00-03:00",
-  "cierre": "2026-12-27T08:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1500781-155-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 6,
-    "terminos": [
-     "amplificacion",
-     "sonido"
-    ]
-   }
-  },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
- },
- {
   "codigo": "1057503-3263-COT26",
   "tipo": "Compra Ágil",
   "nombre": "OP: SERVICIO DE LABVADO Y SANITIZACION DE ESTANQUES DE AGUA POTABLE SANITARIA CON TOMA DE MUESTRA POR LABORATORIO ACREDITADO.",
@@ -51,8 +23,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1028,7 +1000,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1059,7 +1031,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1091,7 +1063,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2063-13-LE26",
@@ -1121,7 +1093,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1155,7 +1127,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2495-31-LP26",
@@ -1188,7 +1160,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2585-202-LE26",
@@ -1218,7 +1190,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2743-61-LE26",
@@ -1246,7 +1218,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1277,7 +1249,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3637-57-L126",
@@ -1306,7 +1278,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1336,7 +1308,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3997-70-LE26",
@@ -1370,7 +1342,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1400,7 +1372,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4236-41-LE26",
@@ -1429,7 +1401,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4301-89-LE26",
@@ -1458,7 +1430,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4314-59-LE26",
@@ -1490,7 +1462,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4454-42-LE26",
@@ -1519,7 +1491,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4880-49-LE26",
@@ -1549,7 +1521,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1580,7 +1552,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1610,7 +1582,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1644,7 +1616,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1060500-7-LE26",
@@ -1674,7 +1646,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1711,7 +1683,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3712-100-LE26",
@@ -1742,7 +1714,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3796-8-LE26",
@@ -1776,7 +1748,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2012-11-LE26",
@@ -1807,7 +1779,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1838,7 +1810,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1869,7 +1841,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1047296-4-LE26",
@@ -1899,7 +1871,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1929,7 +1901,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -1960,7 +1932,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "635-232-LE26",
@@ -1990,7 +1962,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -2021,7 +1993,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -2051,7 +2023,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -2082,7 +2054,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 28 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2273-72-LE26",
@@ -2111,7 +2083,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 28 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1057429-136-LE26",
@@ -2140,7 +2112,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 42 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 29 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -2174,7 +2146,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 42 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 29 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "906816-28-LE26",
@@ -2206,7 +2178,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 42 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 29 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3885-73-LE26",
@@ -2234,7 +2206,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 43 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 29 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3950-64-LE26",
@@ -2267,7 +2239,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 43 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 29 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -2297,7 +2269,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 43 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 30 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1195-667-COT26",
@@ -2355,7 +2327,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 44 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 31 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -2444,8 +2416,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 45 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
