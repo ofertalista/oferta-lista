@@ -1,13 +1,7 @@
 Resumen de Aseo y limpieza — 2026-12-28
 57 oportunidades abiertas, separadas en servicio y insumos.
 
-## Servicio: 43 abiertas; se muestran 15, por fecha de cierre.
-
-- [No postular] Servicio de Aseo para Postas Rurales
-  Licitación · DIRECCION SALUD RURAL · Región Aysén del General Carlos Ibáñez del Campo
-  Cierra en 1 horas (lun 28 dic, 17:31) · Monto no informado · Código 3950-64-LE26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3950-64-LE26
+## Servicio: 42 abiertas; se muestran 15, por fecha de cierre.
 
 - [No postular] Contratación de arriendo, mantención y limpieza de cuatro baños sanitarios y traslado, mantención y limpieza de otros dos baños municipales para “Herencia Campera, 110 años de Tradición en Balmaceda”.
   Compra Ágil · I MUNICIPALIDAD DE COYHAIQUE · Región Aysén del General Carlos Ibáñez del Campo
@@ -35,13 +29,13 @@ Resumen de Aseo y limpieza — 2026-12-28
 
 - [Revisar] OP: SERVICIO DE LABVADO Y SANITIZACION DE ESTANQUES DE AGUA POTABLE SANITARIA CON TOMA DE MUESTRA POR LABORATORIO ACREDITADO.
   Compra Ágil · HOSPITAL PADRE ALBERTO HURTADO · Región Metropolitana de Santiago
-  Cierra en 18 horas (mar 29 dic, 11:38) · $6.664.000 · Código 1057503-3263-COT26
+  Cierra en 17 horas (mar 29 dic, 11:38) · $6.664.000 · Código 1057503-3263-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1057503-3263-COT26
 
 - [Revisar] SERVICIO DE LIMPIEZA, EXTRACCIÓN Y DISPOSICIÓN FINAL DE RESIDUOS DE (2) FOSAS SÉPTICAS PERTENECIENTES AL PARQUE NACIONAL CERRO CASTILLO, CONVENIO SBAP-CONAF.
   Compra Ágil · Servicio de Biodiversidad y Áreas Protegidas · Región Aysén del General Carlos Ibáñez del Campo
-  Cierra en 19 horas (mar 29 dic, 12:30) · $1.300.000 · Código 1494998-34-COT26
+  Cierra en 18 horas (mar 29 dic, 12:30) · $1.300.000 · Código 1494998-34-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1494998-34-COT26
 
@@ -53,19 +47,19 @@ Resumen de Aseo y limpieza — 2026-12-28
 
 - [Postular] SERVICIO DE FUMIGACION Y DESRATIZACION. ADMINISTRACION
   Compra Ágil · I MUNICIPALIDAD DE TIL TIL · Región Metropolitana de Santiago
-  Cierra en 20 horas (mar 29 dic, 13:20) · $200.000 · Código 3665-884-COT26
+  Cierra en 19 horas (mar 29 dic, 13:20) · $200.000 · Código 3665-884-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=3665-884-COT26
 
 - [Postular] Contratación de servicio de aseo, ornato y mantención.
   Compra Ágil · I MUNICIPALIDAD DE LA LIGUA · Región de Valparaíso
-  Cierra en 21 horas (mar 29 dic, 14:15) · $2.000.000 · Código 2783-425-COT26
+  Cierra en 20 horas (mar 29 dic, 14:15) · $2.000.000 · Código 2783-425-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2783-425-COT26
 
 - [Postular] SERVICIO DE FUMIGACIÓN Y SANITIZACIÓN SEDE REGIONAL IFOP ARICA
   Compra Ágil · INSTITUTO DE FOMENTO PESQUERO · Región de Arica y Parinacota
-  Cierra en 21 horas (mar 29 dic, 14:30) · $1.450.000 · Código 1049-2104-COT26
+  Cierra en 20 horas (mar 29 dic, 14:30) · $1.450.000 · Código 1049-2104-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1049-2104-COT26
 
@@ -77,7 +71,7 @@ Resumen de Aseo y limpieza — 2026-12-28
 
 - [Revisar] Servicio fumigación de plaga de moscas. Coordinación de Gestión del Campus del CFT.
   Compra Ágil · CENTRO DE FORMACION TECNICA DE LA REGION DE TARAPACA · Región de Tarapacá
-  Cierra en 22 horas (mar 29 dic, 15:15) · $500.000 · Código 1026727-455-COT26
+  Cierra en 21 horas (mar 29 dic, 15:15) · $500.000 · Código 1026727-455-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1026727-455-COT26
 
@@ -93,7 +87,13 @@ Resumen de Aseo y limpieza — 2026-12-28
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=802-42-COT26
 
-## Insumos: 14 abiertas; se muestran 14, por fecha de cierre.
+- [Revisar] PUB. DE AVISO P.P. 33-2026 ACCIONES DE CIERRE DESARME LIMPIEZA E INHABILITACIÓN DE SITIOS CAMPAMENTO TOMA PROTESTA , COMUNA DE ALTO HOSPICIO, EN DIARIO DE CIRCULACION DE LA REGION DE TARAPACA UN DIA
+  Compra Ágil · SERVICIO DE VIVIENDA Y URBANIZACION I REGION · Región de Tarapacá
+  Cierra en 23 horas (mar 29 dic, 17:15) · $130.000 · Código 6-157-COT26
+  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=6-157-COT26
+
+## Insumos: 15 abiertas; se muestran 15, por fecha de cierre.
 
 - [Revisar] BOLSAS DE BASURA TRANSPARENTES VARIAS MEDIDAS
   Compra Ágil · SERVICIO NACIONAL DE SALUD HOSPITAL DE CORONEL · Región del Biobío
@@ -103,13 +103,13 @@ Resumen de Aseo y limpieza — 2026-12-28
 
 - [Postular] Artículos de aseo personal – Folio 1564 - DIDECO
   Compra Ágil · I MUNICIPALIDAD DE AYSEN · Región Aysén del General Carlos Ibáñez del Campo
-  Cierra en 18 horas (mar 29 dic, 11:15) · $1.500.000 · Código 2713-1508-COT26
+  Cierra en 17 horas (mar 29 dic, 11:15) · $1.500.000 · Código 2713-1508-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2713-1508-COT26
 
 - [Revisar] ADQUISICION DE ARTICULOS DE LIMPIEZA PARA LA UNIDAD.
   Compra Ágil · LST Chacabuco · Región del Biobío
-  Cierra en 21 horas (mar 29 dic, 14:30) · $800.000 · Código 3055-59-COT26
+  Cierra en 20 horas (mar 29 dic, 14:30) · $800.000 · Código 3055-59-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=3055-59-COT26
 
@@ -127,9 +127,15 @@ Resumen de Aseo y limpieza — 2026-12-28
 
 - [Postular] COMPRA DE ARTÍCULOS DE ASEO Y FERRETERÍA VARIADA - MUNICIPALIDAD DE COLCHANE
   Compra Ágil · I MUNICIPALIDAD DE COLCHANE · Región de Tarapacá
-  Cierra en 22 horas (mar 29 dic, 15:30) · $2.164.432 · Código 525512-340-COT26
+  Cierra en 21 horas (mar 29 dic, 15:30) · $2.164.432 · Código 525512-340-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=525512-340-COT26
+
+- [Revisar] Insumos de limpieza
+  Compra Ágil · DIRECCION GENERAL DE AERONAUTICA CIVIL · Región de Antofagasta
+  Cierra en 23 horas (mar 29 dic, 17:25) · $1.212.000 · Código 1417-165-COT26
+  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=1417-165-COT26
 
 - [Postular] Adquisición de insumos de aseo para Jardín Infantil y Sala Cuna Santa Rita de Casia
   Compra Ágil · INFANCIA - CORP MARIA PINTO · Región Metropolitana de Santiago

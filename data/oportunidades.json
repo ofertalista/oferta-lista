@@ -1,96 +1,5 @@
 [
  {
-  "codigo": "3885-73-LE26",
-  "tipo": "Licitación",
-  "nombre": "ADQ. PANTALLA LED OUTDOOR",
-  "descripcion": "La necesidad de realizar la adquisición de pantalla led outdoor fortalecer la difusión y promoción turística de la comuna de Pica",
-  "productos": [
-   "Pantallas de plasma (PDP) PANTALLA LED OUTDOOR, según lo indicado en art. 35 de las bases administrativas y técnicas"
-  ],
-  "organismo": "I MUNICIPALIDAD DE PICA",
-  "region": "Región de Tarapacá",
-  "comuna": "Pica",
-  "monto": 8500000.0,
-  "moneda": "CLP",
-  "publicada": "2026-12-18T14:09:25.600000-03:00",
-  "cierre": "2026-12-28T17:30:00-03:00",
-  "ofertas": null,
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3885-73-LE26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "pantalla led"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "3950-64-LE26",
-  "tipo": "Licitación",
-  "nombre": "Servicio de Aseo para Postas Rurales",
-  "descripcion": "Servicio de Aseo para Postas Rurales PSR PUERTO IBAÑEZ, BAHÍA MURTA, PUERTO TRANQUILO Y MELINKA",
-  "productos": [
-   "Servicios de limpieza de edificios SERVICIO DE ASEO EN POSTA RURAL DE PUERTO TRANQUILO",
-   "Servicios de limpieza de edificios SERVICIO DE ASEO EN POSTA RURAL PUERTO IBAÑEZ",
-   "Servicios de limpieza de edificios SERVICIO DE ASEO EN POSTA RURAL BAHÍA MURTA",
-   "Servicios de limpieza de edificios SERVICIO DE ASEOPARA POSTA RURAL DE MELINKA SENDA"
-  ],
-  "organismo": "DIRECCION SALUD RURAL",
-  "region": "Región Aysén del General Carlos Ibáñez del Campo",
-  "comuna": "Coyhaique",
-  "monto": null,
-  "moneda": "CLP",
-  "publicada": "2026-12-23T16:02:57.400000-03:00",
-  "cierre": "2026-12-28T17:31:00-03:00",
-  "ofertas": null,
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3950-64-LE26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 9,
-    "terminos": [
-     "servicio de aseo",
-     "limpieza",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "3810-30-LE26",
-  "tipo": "Licitación",
-  "nombre": "Arriendo Stand Feria Verano 2027",
-  "descripcion": "Arriendo e instalación de  stands tipo feria para la Feria de Artesanía y Emprendimientos Locales, Verano 2027, incluyendo mantención, instalación eléctrica y retiro.",
-  "productos": [
-   "Toldos Arriendo e instalación de stands tipo feria para Feria de Artesanía y Emprendimientos Locales, Verano 2027, incluyendo mantención, instalación eléctrica y retiro."
-  ],
-  "organismo": "ILUSTRE MUNICIPALIDAD DE PICHILEMU",
-  "region": "Región del Libertador General Bernardo O´Higgins",
-  "comuna": "Pichilemu",
-  "monto": null,
-  "moneda": "CLP",
-  "publicada": "2026-12-21T17:31:43.033000-03:00",
-  "cierre": "2026-12-28T17:48:00-03:00",
-  "ofertas": null,
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3810-30-LE26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 3,
-    "terminos": [
-     "toldos",
-     "feria"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
   "codigo": "1195-667-COT26",
   "tipo": "Compra Ágil",
   "nombre": "Contratación de arriendo, mantención y limpieza de cuatro baños sanitarios y traslado, mantención y limpieza de otros dos baños municipales para “Herencia Campera, 110 años de Tradición en Balmaceda”.",
@@ -1041,7 +950,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3173-31-LE26",
@@ -1071,7 +980,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1159,7 +1068,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 23 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "802-42-COT26",
@@ -1191,6 +1100,62 @@
   "subtipo": "servicio"
  },
  {
+  "codigo": "6-157-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "PUB. DE AVISO P.P. 33-2026 ACCIONES DE CIERRE DESARME LIMPIEZA E INHABILITACIÓN DE SITIOS CAMPAMENTO TOMA PROTESTA , COMUNA DE ALTO HOSPICIO, EN DIARIO DE CIRCULACION DE LA REGION DE TARAPACA UN DIA",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION I REGION",
+  "region": "Región de Tarapacá",
+  "comuna": "",
+  "monto": 130000,
+  "moneda": "CLP",
+  "publicada": "2026-12-28T17:10:00-03:00",
+  "cierre": "2026-12-29T17:15:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=6-157-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "subtipo": "servicio"
+ },
+ {
+  "codigo": "1417-165-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Insumos de limpieza",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "DIRECCION GENERAL DE AERONAUTICA CIVIL",
+  "region": "Región de Antofagasta",
+  "comuna": "",
+  "monto": 1212000,
+  "moneda": "CLP",
+  "publicada": "2026-12-28T17:22:00-03:00",
+  "cierre": "2026-12-29T17:25:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1417-165-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "subtipo": "insumos"
+ },
+ {
   "codigo": "3950-63-LE26",
   "tipo": "Licitación",
   "nombre": "Servicio de Aseo para Postas Rurales",
@@ -1220,7 +1185,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 24 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 23 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1273,6 +1238,34 @@
     "puntaje": 4,
     "terminos": [
      "sanitizacion"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "subtipo": "servicio"
+ },
+ {
+  "codigo": "4164-471-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "CONTRATACIÓN DE SUMINISTRO DEL SERVICIO DE LIMPIEZA Y DESPEJE DE SIFONES EN LA COMUNA DE DOÑIHUE.",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE DONIHUE",
+  "region": "Región del Libertador General Bernardo O´Higgins",
+  "comuna": "",
+  "monto": 5000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-28T17:46:00-03:00",
+  "cierre": "2026-12-30T10:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=4164-471-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
     ]
    }
   },
@@ -1455,7 +1448,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 46 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 45 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1514,8 +1507,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 47 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2564-50-LE26",
@@ -3450,6 +3443,37 @@
   "subtipo": "servicio"
  },
  {
+  "codigo": "1096351-3-LE26",
+  "tipo": "Licitación",
+  "nombre": "Expo Cabrina: Aniversario N° 99 de Las cabras Somos Campo Lago y Palma Chilena",
+  "descripcion": "Se requiere contratar el servicio de producción de eventos denominado “Expo Cabrina: Aniversario N° 99 de Las Cabras, Somos Campo, Lago y Palma Chilena”, con el propósito de conmemorar el aniversario de la comuna, rescatar sus tradiciones y costumbres rurales, promover sus atractivos turísticos y fomentar el desarrollo económico local, mediante espacios gratuitos de cultura, recreación y comercialización. La actividad se realizará los días viernes 29 y sábado 30 de enero de 2027, durante toda la jornada, en el marco de la temporada estival. Para efectos del montaje y desmontaje, la vigencia del servicio comprenderá desde el 27 de enero, a las 21:00 horas, hasta la madrugada del 31 de enero de 2027.",
+  "productos": [
+   "Producción de eventos Servicio de producción de eventos denominado “Expo Cabrina: Aniversario N° 99 de Las Cabras, Somos Campo, Lago y Palma Chilena”, con el propósito de conmemorar el aniversario de la comuna, rescatar sus tradiciones y costumbres rurales."
+  ],
+  "organismo": "I MUNICIPALIDAD DE LAS CABRAS",
+  "region": "Región del Libertador General Bernardo O´Higgins",
+  "comuna": "Las Cabras",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-28T17:05:25.630000-03:00",
+  "cierre": "2027-01-12T09:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1096351-3-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 7,
+    "terminos": [
+     "produccion de eventos",
+     "eventos",
+     "montaje",
+     "aniversario"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "1161266-9-LE26",
   "tipo": "Licitación",
   "nombre": "SERV. PRODUCCIÓN EVENTO FERIA COMUNAL VIVE BIO BIO",
@@ -4176,6 +4200,37 @@
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
   "subtipo": "insumos"
+ },
+ {
+  "codigo": "3443-57-LR26",
+  "tipo": "Licitación",
+  "nombre": "Servicio de Aseo y Tareas Especiales Menores.",
+  "descripcion": "Servicios consistentes en mantener las dependencias municipales en condiciones higiénicas, de limpieza, orden y ventilación, para ser usadas por los funcionarios, en su trabajo diario y recepción de los usuarios, que concurran a ellas.",
+  "productos": [
+   "Servicios de limpieza de edificios Servicio de Aseo y Tareas Especiales Menores en Dependencias Municipales."
+  ],
+  "organismo": "I MUNICIPALIDAD DE PURRANQUE",
+  "region": "Región de los Lagos",
+  "comuna": "Purranque",
+  "monto": 1289000000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-28T17:34:45.683000-03:00",
+  "cierre": "2027-01-29T15:32:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3443-57-LR26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 9,
+    "terminos": [
+     "servicio de aseo",
+     "limpieza",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "servicio"
  },
  {
   "codigo": "592-55-LR26",
