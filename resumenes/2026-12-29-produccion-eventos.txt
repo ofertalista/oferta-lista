@@ -1,83 +1,53 @@
 Resumen de Producción de eventos — 2026-12-29
-37 oportunidades abiertas; se muestran 15, por fecha de cierre.
+40 oportunidades abiertas; se muestran 15, por fecha de cierre.
 
-- [Revisar] Contratacion de servicio de amplificacion
-  Compra Ágil · I MUNICIPALIDAD DE LA LIGUA · Región de Valparaíso
-  Cierra en 8 horas (mar 29 dic, 09:30) · $1.000.000 · Código 2783-421-COT26
-  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=2783-421-COT26
-
-- [Postular] Arriendo de Audio, Iluminación, Pantalla LED y Genereador Eléctrico
-  Compra Ágil · I MUNICIPALIDAD DE MONTEPATRIA · Región de Coquimbo
-  Cierra en 9 horas (mar 29 dic, 10:30) · $7.200.000 · Código 3000-1478-COT26
-  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=3000-1478-COT26
-
-- [Postular] Equipamiento técnico y servicio incluidos de sonido, amplificación e iluminación
-  Compra Ágil · I MUNICIPALIDAD DE SAN JAVIER · Región del Maule
-  Cierra en 9 horas (mar 29 dic, 11:00) · $1.000.000 · Código 2320-203-COT26
-  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=2320-203-COT26
-
-- [Revisar] Arriendo de Amplificacion
-  Compra Ágil · I MUNICIPALIDAD DE LA LIGUA · Región de Valparaíso
-  Cierra en 10 horas (mar 29 dic, 11:05) · $2.000.000 · Código 2783-422-COT26
-  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=2783-422-COT26
-
-- [Postular] Servicio de Amplificación e Iluminación para actividad Municipal
-  Compra Ágil · I MUNICIPALIDAD DE HUASCO · Región de Atacama
-  Cierra en 10 horas (mar 29 dic, 12:00) · $1.200.000 · Código 3703-614-COT26
-  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=3703-614-COT26
-
-- [Postular] 3.Contratación de servicio de producción de eventos (amplificación, sonido e iluminación)
-  Compra Ágil · I MUNICIPALIDAD DE CURANILAHUE · Región del Biobío
-  Cierra en 10 horas (mar 29 dic, 12:00) · $900.000 · Código 4236-773-COT26
-  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=4236-773-COT26
-
-- [Postular] CONTRATACIÓN DE SERVICIO AMPLIFICACIÓN E ILUMINACIÓN PARA ACTIVIDAD FIN DE AÑO COLLIPULLI 2026.
-  Compra Ágil · I MUNICIPALIDAD DE COLLIPULLI · Región de la Araucanía
-  Cierra en 10 horas (mar 29 dic, 12:00) · $2.800.000 · Código 701426-466-COT26
-  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=701426-466-COT26
-
-- [Revisar] SERVICIO DE PRODUCCION, IMPLEMENTACION GRAFICA Y ANIMACION PARQUE GASTRONOMICO
+- [No postular] SERVICIO DE PRODUCCION, IMPLEMENTACION GRAFICA Y ANIMACION PARQUE GASTRONOMICO
   Compra Ágil · ILUSTRE MUNICIPALIDAD DE SAN CARLOS · Región del Ñuble
-  Cierra en 11 horas (mar 29 dic, 13:00) · $7.000.000 · Código 2724-1208-COT26
-  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Cierra en 1 horas (mar 29 dic, 13:00) · $7.000.000 · Código 2724-1208-COT26
+  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2724-1208-COT26
 
-- [Postular] PRODUCCION DE EVENTOS FESTIVAL VIOLETA
+- [No postular] PRODUCCION DE EVENTOS FESTIVAL VIOLETA
   Compra Ágil · ILUSTRE MUNICIPALIDAD DE SAN CARLOS · Región del Ñuble
-  Cierra en 11 horas (mar 29 dic, 13:00) · $2.000.000 · Código 2724-1210-COT26
-  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
+  Cierra en 1 horas (mar 29 dic, 13:00) · $2.000.000 · Código 2724-1210-COT26
+  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2724-1210-COT26
 
-- [Revisar] ADQUISICIÓN DE TOLDOS PARA ANIVERSARIO 2027, COMUNA DE LONQUIMAY, MUNICIPALIDAD DE LONQUIMAY
+- [No postular] ADQUISICIÓN DE TOLDOS PARA ANIVERSARIO 2027, COMUNA DE LONQUIMAY, MUNICIPALIDAD DE LONQUIMAY
   Compra Ágil · I MUNICIPALIDAD DE LONQUIMAY · Región de la Araucanía
-  Cierra en 13 horas (mar 29 dic, 14:05) · $250.000 · Código 4050-1035-COT26
-  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Cierra en 1 horas (mar 29 dic, 14:05) · $250.000 · Código 4050-1035-COT26
+  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=4050-1035-COT26
 
-- [Postular] Amplificación, iluminación y pantalla Fiesta Fin de Año
+- [No postular] Amplificación, iluminación y pantalla Fiesta Fin de Año
   Compra Ágil · CORPORACION CULTURAL Y DE TURISMO MUNICIPAL DE PELARCO · Región del Maule
-  Cierra en 17 horas (mar 29 dic, 18:20) · $3.000.000 · Código 1367960-225-COT26
-  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
+  Cierra en 5 horas (mar 29 dic, 18:20) · $3.000.000 · Código 1367960-225-COT26
+  Motivo: Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1367960-225-COT26
 
 - [Postular] SERVICIO DE PRODUCCIÓN (AMPLIFICACIÓN, ILUMINACION PARA ACTIVIDADES DE TEATRO Y FIESTA DE ARTESANÍA Y PRIMAVERA)
   Compra Ágil · I MUNICIPALIDAD DE TENO · Región del Maule
-  Cierra en 17 horas (mar 29 dic, 18:55) · $6.100.000 · Código 872535-630-COT26
+  Cierra en 6 horas (mar 29 dic, 18:55) · $6.100.000 · Código 872535-630-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=872535-630-COT26
 
+- [Revisar] 2-46290 Alojamiento para invitados  Seminario Internacional de Bioeconomía Circular
+  Compra Ágil · UNIVERSIDAD DE TALCA · Región del Maule
+  Cierra en 18 horas (mié 30 dic, 07:20) · $1.400.000 · Código 1469-4716-COT26
+  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=1469-4716-COT26
+
 - [Postular] Kits Institucionales para Ceremonia de Graduación
   Compra Ágil · UNIVERSIDAD DE CHILE · Región Metropolitana de Santiago
-  Cierra en 1 días (mié 30 dic, 10:00) · $450.000 · Código 5537-382-COT26
+  Cierra en 21 horas (mié 30 dic, 10:00) · $450.000 · Código 5537-382-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=5537-382-COT26
+
+- [Revisar] 263-2640 KIT AMPLIFICACION ARBOVIROSIS
+  Compra Ágil · SERVICIO DE SALUD METROPOLITANA NORTE HOSPITAL SAN JOSE · Región Metropolitana de Santiago
+  Cierra en 23 horas (mié 30 dic, 12:20) · $5.000.000 · Código 1549-5207-COT26
+  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=1549-5207-COT26
 
 - [Revisar] PRODUCCION DE EVENTO INAUGURACION ESCUELA DE VERANO 2027
   Compra Ágil · I MUNICIPALIDAD DE ALGARROBO · Región de Valparaíso
@@ -85,11 +55,41 @@ Resumen de Producción de eventos — 2026-12-29
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=377-502-COT26
 
-- [No postular] ADQUISICION CARPA MECANO
-  Licitación · I MUNICIPALIDAD DE CALDERA · Región de Atacama
-  Cierra en 1 días (mié 30 dic, 17:00) · Monto no informado · Código 4192-81-LE26
-  Motivo: Cierra en 39 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4192-81-LE26
+- [Postular] SERVICIO DE AMPLIFICACIÓN, ILUMINACIÓN, GENERADOR Y PANTALLA LED PARA 2 ACTIVIDADES
+  Compra Ágil · I MUNICIPALIDAD DE TIRUA · Región del Biobío
+  Cierra en 1 días (mié 30 dic, 14:30) · $6.000.000 · Código 4858-787-COT26
+  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=4858-787-COT26
+
+- [Revisar] EQUIPO DE AMPLIFICACIÓN
+  Compra Ágil · ILUSTRE MUNICIPALIDAD DE SAN CARLOS · Región del Ñuble
+  Cierra en 1 días (jue 31 dic, 10:00) · $345.500 · Código 2727-863-COT26
+  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=2727-863-COT26
+
+- [Revisar] Adquisición de sistema de amplificación profesional para Escuela Chorombo Bajo G-733
+  Compra Ágil · DIRECCION COMUNAL DE EDUCACION - CORP MARIA PINTO · Región Metropolitana de Santiago
+  Cierra en 2 días (vie 1 ene, 08:00) · $1.774.929 · Código 1389584-147-COT26
+  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=1389584-147-COT26
+
+- [Revisar] ADQUISICION DE EQUIPO DE AMPLIFICACION (FACTURA EXENTA DE IVA)
+  Compra Ágil · Dirección de Telecomunicaciones e Informática de la Armada · Región de Valparaíso
+  Cierra en 5 días (lun 4 ene, 08:00) · $600.000 · Código 3084-93-COT26
+  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=3084-93-COT26
+
+- [Postular] SP 1144 Arriendo de carpas
+  Compra Ágil · ILUSTRE MUNICIPALIDAD DE PUDAHUEL · Región Metropolitana de Santiago
+  Cierra en 5 días (lun 4 ene, 10:00) · $6.500.000 · Código 2279-981-COT26
+  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=2279-981-COT26
+
+- [Revisar] SERVICIO DE PRODUCCIÓN INTEGRAL PARA  DÍA DEL PATRIMONIO DE VERANO Y CARTELERA PARA PERÍODO DE VACACIONES
+  Compra Ágil · SERVICIO NACIONAL DEL PATRIMONIO CULTURAL · Región del Maule
+  Cierra en 5 días (lun 4 ene, 10:00) · $3.000.000 · Código 4380-28-COT26
+  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=4380-28-COT26
 
 Fuente: Dirección ChileCompra, con datos de la API pública de Mercado Público.
 Oferta Lista es un servicio independiente. No es parte de ChileCompra ni de Mercado Público.
