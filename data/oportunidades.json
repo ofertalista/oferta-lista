@@ -1,240 +1,5 @@
 [
  {
-  "codigo": "1049-2104-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE FUMIGACIÓN Y SANITIZACIÓN SEDE REGIONAL IFOP ARICA",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "INSTITUTO DE FOMENTO PESQUERO",
-  "region": "Región de Arica y Parinacota",
-  "comuna": "",
-  "monto": 1450000,
-  "moneda": "CLP",
-  "publicada": "2026-12-28T14:05:00-03:00",
-  "cierre": "2026-12-29T14:30:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1049-2104-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 8,
-    "terminos": [
-     "sanitizacion",
-     "fumigacion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "3055-59-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQUISICION DE ARTICULOS DE LIMPIEZA PARA LA UNIDAD.",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "LST Chacabuco",
-  "region": "Región del Biobío",
-  "comuna": "",
-  "monto": 800000,
-  "moneda": "CLP",
-  "publicada": "2026-12-28T14:27:00-03:00",
-  "cierre": "2026-12-29T14:30:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=3055-59-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "insumos"
- },
- {
-  "codigo": "1437-926-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQUISICIÓN DE MATERIALES PARA LA MANTENCIÓN Y LIMPIEZA DE ESCULTURAS DE LA COMUNA DE LLANQUIHUE. REQUERIMIENTO SOLICITADO POR UNIDAD DE MEDIO AMBIENTE, ASEO Y ORNATO",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE LLANQUIHUE",
-  "region": "Región de los Lagos",
-  "comuna": "",
-  "monto": 6400000,
-  "moneda": "CLP",
-  "publicada": "2026-12-28T14:07:00-03:00",
-  "cierre": "2026-12-29T15:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1437-926-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "limpieza",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "insumos"
- },
- {
-  "codigo": "2324-1482-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE INSTALACIÓN, LIMPIEZA Y MANTENCIÓN DE 8 BAÑOS QUÍMICOS PARA EL PÚBLICO EN GENERAL/ DIMAO",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE PUERTO MONTT",
-  "region": "Región de los Lagos",
-  "comuna": "",
-  "monto": 5586027,
-  "moneda": "CLP",
-  "publicada": "2026-12-28T14:53:00-03:00",
-  "cierre": "2026-12-29T15:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2324-1482-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "4404-153-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Adquisición de artículos de aseo para establecimientos JUNJI y DAEM de la comuna de San Clemente con recursos de JUNJI Y DAEM s/c 1352",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE SAN CLEMENTE",
-  "region": "Región del Maule",
-  "comuna": "",
-  "monto": 1285873,
-  "moneda": "CLP",
-  "publicada": "2026-12-28T12:33:00-03:00",
-  "cierre": "2026-12-29T15:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=4404-153-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "articulos de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "insumos"
- },
- {
-  "codigo": "545774-45-LE26",
-  "tipo": "Licitación",
-  "nombre": "servicio de limpieza de sumideros de aguas lluvia",
-  "descripcion": "La Municipalidad de San Miguel, invita a participar en la Licitación Pública para contratar la ejecución del proyecto denominado Catástrofe-Limpieza y Reposición Sumideros Aguas Lluvias, Comuna de San Miguel, el que contempla la limpieza de sumideros afectados por las contingencias climáticas, en la forma y condiciones establecidas en Bases Administrativas y Especificaciones Técnicas",
-  "productos": [
-   "Cámaras preliminares de sedimentación La Municipalidad de San Miguel, invita a participar en la Licitación Pública para contratar la ejecución del proyecto denominado Catástrofe-Limpieza y Reposición Sumideros Aguas Lluvias, Comuna de San Miguel, el que contempla la limpieza de sumideros afec"
-  ],
-  "organismo": "I MUNICIPALIDAD DE SAN MIGUEL",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "San Miguel",
-  "monto": null,
-  "moneda": "CLP",
-  "publicada": "2026-12-16T17:04:46.407000-03:00",
-  "cierre": "2026-12-29T15:00:00-03:00",
-  "ofertas": null,
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=545774-45-LE26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "744-8-LE26",
-  "tipo": "Licitación",
-  "nombre": "SERVICIO DE ASEO OFICINA DE PROYECTOS INE VALPO",
-  "descripcion": "El Instituto Nacional de Estadísticas, en adelante el INE, requiere contratar el Servicio de Aseo para la oficina de proyecto del INE Dirección Regional Valparaíso, por un periodo de 13 Meses, dotada de los conocimientos, formación y comprobada experiencia, capaz de velar por el cumplimiento de las normas sanitarias de aseo.\r\nLas ofertas deberán estar basadas en el cumplimiento de las condiciones higiénicas y sanitarias de excelencia, demostrar experiencia en el rubro, así como contar con recursos humanos y materiales necesarios para desarrollar esta labor, y enfrentar situaciones excepcionales y de emergencia cuando aquello sea requerido.",
-  "productos": [
-   "Servicios de limpieza de edificios Servicio de Aseo para la oficina de proyecto del INE Dirección Regional Valparaíso, por un periodo de 13 Meses, dotada de los conocimientos, formación y comprobada experiencia, capaz de velar por el cumplimiento de las normas sanitarias de aseo."
-  ],
-  "organismo": "INSTITUTO NACIONAL DE ESTADISTICAS",
-  "region": "Región de Valparaíso",
-  "comuna": "Viña del Mar",
-  "monto": null,
-  "moneda": "CLP",
-  "publicada": "2026-12-14T12:30:04.870000-03:00",
-  "cierre": "2026-12-29T15:00:00-03:00",
-  "ofertas": null,
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=744-8-LE26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 9,
-    "terminos": [
-     "servicio de aseo",
-     "limpieza",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "4052-59-LE26",
-  "tipo": "Licitación",
-  "nombre": "SERVICIO PRODUCCIÓN DE EVENTOS XXXIII VERSIÓN FEST",
-  "descripcion": "SERVICIO DE PRODUCCION DE EVENTOS XXXIII VERSIÓN FESTIVAL DE LA ESQUILA 2027. COMUNA DE BLANCA.",
-  "productos": [
-   "Producción de eventos Espectáculo artístico - musical",
-   "Producción de eventos Actividades Tradicionales, Competencias Rurales y Destrezas Campestres",
-   "Producción de eventos Servicios de Logística y apoyo operacional",
-   "Producción de eventos SERVICIO DE PRODUCCION DE EVENTOS XXXIII VERSIÓN FESTIVAL DE LA ESQUILA 2027. COMUNA DE BLANCA."
-  ],
-  "organismo": "I MUNICIPALIDAD DE LAGUNA BLANCA",
-  "region": "Región de Magallanes y de la Antártica",
-  "comuna": "Laguna Blanca",
-  "monto": 72500000.0,
-  "moneda": "CLP",
-  "publicada": "2026-12-15T09:56:00-03:00",
-  "cierre": "2026-12-29T15:01:00-03:00",
-  "ofertas": null,
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4052-59-LE26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 6,
-    "terminos": [
-     "produccion de eventos",
-     "eventos"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
   "codigo": "1026727-455-COT26",
   "tipo": "Compra Ágil",
   "nombre": "Servicio fumigación de plaga de moscas. Coordinación de Gestión del Campus del CFT.",
@@ -409,7 +174,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "802-42-COT26",
@@ -437,7 +202,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -493,7 +258,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -526,7 +291,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -556,7 +321,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1165648-342-COT26",
@@ -584,7 +349,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -614,7 +379,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "711-284-COT26",
@@ -641,8 +406,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1014,7 +779,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 20 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3927-549-COT26",
@@ -1246,7 +1011,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 24 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 23 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1276,7 +1041,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 25 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 24 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1306,7 +1071,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 26 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 25 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2564-49-LE26",
@@ -1336,7 +1101,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 26 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2564-50-LE26",
@@ -1365,7 +1130,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 28 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1454,7 +1219,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 42 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1487,7 +1252,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 43 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 42 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2727-863-COT26",
@@ -1592,7 +1357,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 45 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 44 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1232837-29-LE26",
@@ -1623,7 +1388,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 45 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 44 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2462-54-LE26",
@@ -1653,7 +1418,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 45 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 44 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1081-1-L126",
