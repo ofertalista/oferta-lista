@@ -1,14 +1,14 @@
 {
- "ejecutado": "2026-12-29T15:08:27.275856-03:00",
- "nuevas_revisadas": 2243,
+ "ejecutado": "2026-12-29T18:55:33.919807-03:00",
+ "nuevas_revisadas": 2219,
  "abiertas_por_rubro": {
-  "produccion-eventos": 56,
-  "aseo": 91
+  "produccion-eventos": 64,
+  "aseo": 93
  },
- "llamadas_api": 79,
+ "llamadas_api": 84,
  "errores": [],
  "ultimo_exito": {
-  "licitaciones": "2026-12-29T15:08:27.275856-03:00",
-  "compra_agil": "2026-12-29T15:08:27.275856-03:00"
+  "licitaciones": "2026-12-29T18:55:33.919807-03:00",
+  "compra_agil": "2026-12-29T18:55:33.919807-03:00"
  }
 }
