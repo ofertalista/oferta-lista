@@ -1,64 +1,5 @@
 [
  {
-  "codigo": "1195-667-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Contratación de arriendo, mantención y limpieza de cuatro baños sanitarios y traslado, mantención y limpieza de otros dos baños municipales para “Herencia Campera, 110 años de Tradición en Balmaceda”.",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
-  "region": "Región Aysén del General Carlos Ibáñez del Campo",
-  "comuna": "",
-  "monto": 1200000,
-  "moneda": "CLP",
-  "publicada": "2026-12-24T12:14:00-03:00",
-  "cierre": "2026-12-28T18:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1195-667-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "4955-14-LE26",
-  "tipo": "Licitación",
-  "nombre": "SERVICIO DE ASEO PARA LA DIRECCIÓN DE FINANZAS",
-  "descripcion": "SERVICIO DE ASEO PARA LA DIRECCIÓN DE FINANZAS Y DEPARTAMENTOS QUE SE INDICAN POR UN PERÍODO DE 06 SEIS MESES.",
-  "productos": [
-   "Servicios de limpieza de edificios SERVICIO DE ASEO PARA LA DIRECCIÓN DE FINANZAS Y DEPTO. QUE SE INDICAN"
-  ],
-  "organismo": "DIRECCION DE LOGISTICA DE CARABINEROS",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "Santiago",
-  "monto": 30926528.0,
-  "moneda": "CLP",
-  "publicada": "2026-12-16T16:42:41.243000-03:00",
-  "cierre": "2026-12-28T19:00:00-03:00",
-  "ofertas": null,
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4955-14-LE26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 9,
-    "terminos": [
-     "servicio de aseo",
-     "limpieza",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
   "codigo": "1057429-2052-COT26",
   "tipo": "Compra Ágil",
   "nombre": "BOLSAS DE BASURA TRANSPARENTES VARIAS MEDIDAS",
@@ -145,7 +86,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 15 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 11 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -827,7 +768,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -858,7 +799,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -891,7 +832,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1026727-455-COT26",
@@ -950,7 +891,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 18 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3173-31-LE26",
@@ -980,7 +921,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 18 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1068,7 +1009,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 19 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "802-42-COT26",
@@ -1185,7 +1126,123 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 23 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 20 horas: muy poco tiempo para preparar una buena oferta.",
+  "subtipo": "servicio"
+ },
+ {
+  "codigo": "1367960-225-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Amplificación, iluminación y pantalla Fiesta Fin de Año",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "CORPORACION CULTURAL Y DE TURISMO MUNICIPAL DE PELARCO",
+  "region": "Región del Maule",
+  "comuna": "",
+  "monto": 3000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-28T18:13:00-03:00",
+  "cierre": "2026-12-29T18:20:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1367960-225-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 8,
+    "terminos": [
+     "amplificacion",
+     "iluminacion",
+     "fiesta"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "1165648-342-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "INSUMOS DE ASEO prog IMAG DIAGNOSTICAS  sol N°777",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE LIMACHE",
+  "region": "Región de Valparaíso",
+  "comuna": "",
+  "monto": 1800000,
+  "moneda": "CLP",
+  "publicada": "2026-12-28T18:34:00-03:00",
+  "cierre": "2026-12-29T18:45:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1165648-342-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "insumos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "insumos"
+ },
+ {
+  "codigo": "872535-630-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DE PRODUCCIÓN (AMPLIFICACIÓN, ILUMINACION PARA ACTIVIDADES DE TEATRO Y FIESTA DE ARTESANÍA Y PRIMAVERA)",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE TENO",
+  "region": "Región del Maule",
+  "comuna": "",
+  "monto": 6100000,
+  "moneda": "CLP",
+  "publicada": "2026-12-28T18:48:00-03:00",
+  "cierre": "2026-12-29T18:55:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=872535-630-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 8,
+    "terminos": [
+     "amplificacion",
+     "iluminacion",
+     "fiesta"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "711-284-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "servicio de Desratización, desinsectación y sanitización para la  Subsecretaría de Transportes por 12 meses",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "SUBSECRETARIA DE TRANSPORTES",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 2500000,
+  "moneda": "CLP",
+  "publicada": "2026-12-28T20:43:00-03:00",
+  "cierre": "2026-12-29T21:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=711-284-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 8,
+    "terminos": [
+     "sanitizacion",
+     "desratizacion"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
   "subtipo": "servicio"
  },
  {
@@ -1359,7 +1416,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 42 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 38 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "377-502-COT26",
@@ -1418,7 +1475,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 45 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1448,7 +1505,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 45 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 42 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1478,7 +1535,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 47 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 43 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2564-49-LE26",
@@ -1508,7 +1565,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 47 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 44 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2564-50-LE26",
@@ -1536,8 +1593,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 45 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1563,6 +1620,35 @@
      "sanitizacion",
      "desinfeccion",
      "desratizacion"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "servicio"
+ },
+ {
+  "codigo": "807-49-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Servicio de Aseo Oficina de CONADI en Castro, Chiloé",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "CORP NACIONAL DE DESARROLLO INDIGENA",
+  "region": "Región de los Lagos",
+  "comuna": "",
+  "monto": 7200000,
+  "moneda": "CLP",
+  "publicada": "2026-12-28T18:25:00-03:00",
+  "cierre": "2026-12-31T09:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=807-49-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "servicio de aseo",
+     "aseo"
     ]
    }
   },
@@ -1631,6 +1717,35 @@
   },
   "recomendacion": "Revisar",
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "5537-383-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Artículos de aseo",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "UNIVERSIDAD DE CHILE",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 1500000,
+  "moneda": "CLP",
+  "publicada": "2026-12-28T18:12:00-03:00",
+  "cierre": "2026-12-31T11:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=5537-383-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "articulos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "insumos"
  },
  {
   "codigo": "1232837-28-LE26",
@@ -3503,6 +3618,38 @@
   },
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "1891-2-LE26",
+  "tipo": "Licitación",
+  "nombre": "Servicios de Aseo  DR SERNAMEG IX",
+  "descripcion": "Servicio de aseo para la Dirección Regional de La Araucanía de acuerdo a  RESOLUCIÓN EXENTA Nº 002242026",
+  "productos": [
+   "Servicios de limpieza de edificios Servicio de aseo para la Dirección Regional SERNAMEG Región de La Araucanía"
+  ],
+  "organismo": "SERVICIO NACIONAL DE LA MUJER Y LA EQUIDAD DE GENERO",
+  "region": "Región de la Araucanía",
+  "comuna": "Temuco",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-28T17:57:07.820000-03:00",
+  "cierre": "2027-01-12T12:36:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1891-2-LE26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 12,
+    "terminos": [
+     "servicio de aseo",
+     "servicios de aseo",
+     "limpieza",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "servicio"
  },
  {
   "codigo": "3084-37-LE26",
