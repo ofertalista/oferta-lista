@@ -24,8 +24,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -86,7 +86,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 11 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 7 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -768,7 +768,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 13 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -799,7 +799,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 13 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -832,7 +832,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 14 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1026727-455-COT26",
@@ -891,7 +891,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 18 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 14 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3173-31-LE26",
@@ -921,7 +921,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 18 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 14 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1009,7 +1009,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 19 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 15 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "802-42-COT26",
@@ -1126,7 +1126,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 20 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 16 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1244,6 +1244,35 @@
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
   "subtipo": "servicio"
+ },
+ {
+  "codigo": "948-226-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Adquisición de insumos de aseo para SECREDUC Tarapacá",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "Secretaría Regional Ministerial de Educación de la Primera Región",
+  "region": "Región de Tarapacá",
+  "comuna": "",
+  "monto": 1200000,
+  "moneda": "CLP",
+  "publicada": "2026-12-28T21:32:00-03:00",
+  "cierre": "2026-12-29T22:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=948-226-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "insumos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "insumos"
  },
  {
   "codigo": "1389586-9-COT26",
@@ -1416,7 +1445,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 38 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 34 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "377-502-COT26",
@@ -1475,7 +1504,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 37 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1505,7 +1534,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 42 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 38 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1535,7 +1564,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 43 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 39 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2564-49-LE26",
@@ -1565,7 +1594,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 44 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2564-50-LE26",
@@ -1594,7 +1623,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 45 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -4347,6 +4376,36 @@
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
   "subtipo": "insumos"
+ },
+ {
+  "codigo": "3014-15-LR26",
+  "tipo": "Licitación",
+  "nombre": "SERVICIO DE ASEO Y ORNATO DE ÁREAS VERDES",
+  "descripcion": "Las presente Bases, contemplan los requerimientos de la Municipalidad de Coinco, para llamar a Licitación Pública denominada: “SERVICIO DE ASEO Y ORNATO DE ÁREAS VERDES, PLAZAS Y ESPACIOS PÚBLICOS, Y ASEO DE EDIFICIOS Y DEPENDENCIAS MUNICIPALES DE LA COMUNA DE COINCO”, por un periodo 24 meses, según se establecen en las bases técnicas y demás Anexos adjuntos al proceso.",
+  "productos": [
+   "Jardines SERVICIO DE ASEO Y ORNATO DE ÁREAS VERDES, PLAZAS Y ESPACIOS PÚBLICOS, Y ASEO DE EDIFICIOS Y DEPENDENCIAS MUNICIPALES DE LA COMUNA DE COINCO"
+  ],
+  "organismo": "I MUNICIPALIDAD DE COINCO",
+  "region": "Región del Libertador General Bernardo O´Higgins",
+  "comuna": "Coinco",
+  "monto": 552000000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-28T18:58:07.183000-03:00",
+  "cierre": "2027-01-28T10:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3014-15-LR26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "servicio de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "servicio"
  },
  {
   "codigo": "3443-57-LR26",
