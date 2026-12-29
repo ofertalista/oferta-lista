@@ -1,174 +1,5 @@
 [
  {
-  "codigo": "2724-1208-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE PRODUCCION, IMPLEMENTACION GRAFICA Y ANIMACION PARQUE GASTRONOMICO",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "ILUSTRE MUNICIPALIDAD DE SAN CARLOS",
-  "region": "Región del Ñuble",
-  "comuna": "",
-  "monto": 7000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-28T12:40:00-03:00",
-  "cierre": "2026-12-29T13:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2724-1208-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "animacion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "2724-1210-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "PRODUCCION DE EVENTOS FESTIVAL VIOLETA",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "ILUSTRE MUNICIPALIDAD DE SAN CARLOS",
-  "region": "Región del Ñuble",
-  "comuna": "",
-  "monto": 2000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-28T12:51:00-03:00",
-  "cierre": "2026-12-29T13:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2724-1210-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 6,
-    "terminos": [
-     "produccion de eventos",
-     "eventos"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "2854-1012-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "COTIZACION SERVICIO DE LIMPIEZA DE AGUA Y COMBUSTIBLE EN GRUPO ELECTRÓGENO DE LA POSTA DE COLONIA RIO SUR, PUERTO VARAS",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE PUERTO VARAS",
-  "region": "Región de los Lagos",
-  "comuna": "",
-  "monto": 550000,
-  "moneda": "CLP",
-  "publicada": "2026-12-28T12:51:00-03:00",
-  "cierre": "2026-12-29T13:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2854-1012-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 4,
-    "terminos": [
-     "limpieza"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "3665-884-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE FUMIGACION Y DESRATIZACION. ADMINISTRACION",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE TIL TIL",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 200000,
-  "moneda": "CLP",
-  "publicada": "2026-12-28T13:14:00-03:00",
-  "cierre": "2026-12-29T13:20:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=3665-884-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 8,
-    "terminos": [
-     "desratizacion",
-     "fumigacion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "4050-1035-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQUISICIÓN DE TOLDOS PARA ANIVERSARIO 2027, COMUNA DE LONQUIMAY, MUNICIPALIDAD DE LONQUIMAY",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE LONQUIMAY",
-  "region": "Región de la Araucanía",
-  "comuna": "",
-  "monto": 250000,
-  "moneda": "CLP",
-  "publicada": "2026-12-28T13:43:00-03:00",
-  "cierre": "2026-12-29T14:05:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=4050-1035-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "toldos",
-     "aniversario"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "2783-425-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Contratación de servicio de aseo, ornato y mantención.",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE LA LIGUA",
-  "region": "Región de Valparaíso",
-  "comuna": "",
-  "monto": 2000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-28T14:09:00-03:00",
-  "cierre": "2026-12-29T14:15:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2783-425-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "servicio de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
   "codigo": "1049-2104-COT26",
   "tipo": "Compra Ágil",
   "nombre": "SERVICIO DE FUMIGACIÓN Y SANITIZACIÓN SEDE REGIONAL IFOP ARICA",
@@ -251,7 +82,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -279,7 +110,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -308,7 +139,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -337,7 +168,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -368,7 +199,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -401,7 +232,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1026727-455-COT26",
@@ -428,7 +259,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -460,7 +291,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3173-31-LE26",
@@ -490,7 +321,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -519,7 +350,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -547,7 +378,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -578,7 +409,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "802-42-COT26",
@@ -606,7 +437,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -634,7 +465,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -662,7 +493,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -695,7 +526,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -725,7 +556,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1165648-342-COT26",
@@ -753,7 +584,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -782,8 +613,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "711-284-COT26",
@@ -1183,7 +1014,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 23 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3927-549-COT26",
@@ -1298,6 +1129,36 @@
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
+  "codigo": "1049-2114-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO MENSUAL DE FUMIGACIÓN (SANITIZACIÓN, DESINSECTACIÓN, DESRATIZACIÓN) - PUERTO MONTT (ALREDEDORES)",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "INSTITUTO DE FOMENTO PESQUERO",
+  "region": "Región de los Lagos",
+  "comuna": "",
+  "monto": 6900000,
+  "moneda": "CLP",
+  "publicada": "2026-12-29T12:56:00-03:00",
+  "cierre": "2026-12-30T13:30:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1049-2114-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 12,
+    "terminos": [
+     "sanitizacion",
+     "desratizacion",
+     "fumigacion"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "servicio"
+ },
+ {
   "codigo": "4858-787-COT26",
   "tipo": "Compra Ágil",
   "nombre": "SERVICIO DE AMPLIFICACIÓN, ILUMINACIÓN, GENERADOR Y PANTALLA LED PARA 2 ACTIVIDADES",
@@ -1320,6 +1181,36 @@
      "amplificacion",
      "pantalla led",
      "iluminacion"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "4858-788-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DE AMPLIFICACIÓN, ILUMINACIÓN, GENERADOR Y PANTALLA LED PARA ACTIVIDAD FERIA ARTE Y CULTURA .",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE TIRUA",
+  "region": "Región del Biobío",
+  "comuna": "",
+  "monto": 6000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-29T12:52:00-03:00",
+  "cierre": "2026-12-30T14:30:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=4858-788-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 12,
+    "terminos": [
+     "amplificacion",
+     "pantalla led",
+     "iluminacion",
+     "feria"
     ]
    }
   },
@@ -1355,7 +1246,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 26 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 24 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1385,7 +1276,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 26 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 25 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1415,7 +1306,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 28 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 26 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2564-49-LE26",
@@ -1445,7 +1336,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 28 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2564-50-LE26",
@@ -1474,7 +1365,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 30 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 28 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1563,7 +1454,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 44 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 42 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1596,7 +1487,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 45 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 43 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2727-863-COT26",
@@ -1701,7 +1592,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 46 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 45 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1232837-29-LE26",
@@ -1732,7 +1623,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 46 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 45 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2462-54-LE26",
@@ -1762,7 +1653,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 47 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 45 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1081-1-L126",
@@ -3110,6 +3001,34 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
+  "codigo": "1221016-286-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Limpieza y mantención integral de alcantarillados para  jardines infantiles.",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "Corporación de Desarrollo de La Reina",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 7200000,
+  "moneda": "CLP",
+  "publicada": "2026-12-29T13:10:00-03:00",
+  "cierre": "2027-01-05T17:30:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1221016-286-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "subtipo": "servicio"
+ },
+ {
   "codigo": "1531341-8-LE26",
   "tipo": "Licitación",
   "nombre": "Servicios de Mantención del Escenario del TMS Mes",
@@ -3597,6 +3516,37 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
+  "codigo": "4032-32-LP26",
+  "tipo": "Licitación",
+  "nombre": "SERVICIO DE ARRIENDO E INSTALACIÓN DE CARPAS FAGAF 2027",
+  "descripcion": "El objeto es el servicio integral de arriendo, transporte, montaje, habilitación, mantención y asistencia técnica durante la realización de FAGAF 2027, desmontaje y retiro de las carpas, toldos, cubiertas, divisiones, pisos, alfombras y demás elementos definidos en los Términos de Referencia (TDR), en el Parque Anique, comuna de Cañete.",
+  "productos": [
+   "Carpas SERVICIO DE ARRIENDO E INSTALACIÓN DE CARPA PARA FAGAF 2027"
+  ],
+  "organismo": "I MUNICIPALIDAD DE CANETE",
+  "region": "Región del Biobío",
+  "comuna": "",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-29T13:43:30.063000-03:00",
+  "cierre": "2027-01-08T14:01:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4032-32-LP26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 5,
+    "terminos": [
+     "carpa",
+     "carpas",
+     "toldos",
+     "montaje"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
   "codigo": "1456835-6-LE26",
   "tipo": "Licitación",
   "nombre": "SERVICIO DE ASEO OFICINA CENTRAL SLEP DEL LITORAL",
@@ -3688,6 +3638,35 @@
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
   "subtipo": "servicio"
+ },
+ {
+  "codigo": "4117-45-LP26",
+  "tipo": "Licitación",
+  "nombre": "Servicio de Producción de Eventos Programa Conociendo Mi País 2027",
+  "descripcion": "Se requiere realizar la contratación el servicio de producción de eventos para la ejecución de las actividades contempladas en el marco del Programa Social denominado “CONOCIENDO MI PAIS” año 2027, elaborado por la Dirección de Desarrollo Comunitario de la Municipalidad de Curacautín.",
+  "productos": [
+   "Producción de eventos Servicio de producción de eventos para el Programa \"Conociendo Mi País\" año 2027."
+  ],
+  "organismo": "I MUNICIPALIDAD DE CURACAUTIN",
+  "region": "Región de la Araucanía",
+  "comuna": "Curacautín",
+  "monto": 180000000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-29T14:06:53.643000-03:00",
+  "cierre": "2027-01-08T16:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4117-45-LP26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "produccion de eventos",
+     "eventos"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
   "codigo": "3390-32-LE26",
