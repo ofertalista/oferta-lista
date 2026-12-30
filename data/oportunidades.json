@@ -1,63 +1,5 @@
 [
  {
-  "codigo": "711-284-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "servicio de Desratización, desinsectación y sanitización para la  Subsecretaría de Transportes por 12 meses",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "SUBSECRETARIA DE TRANSPORTES",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 2500000,
-  "moneda": "CLP",
-  "publicada": "2026-12-28T20:43:00-03:00",
-  "cierre": "2026-12-29T21:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=711-284-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 8,
-    "terminos": [
-     "sanitizacion",
-     "desratizacion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "948-226-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Adquisición de insumos de aseo para SECREDUC Tarapacá",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "Secretaría Regional Ministerial de Educación de la Primera Región",
-  "region": "Región de Tarapacá",
-  "comuna": "",
-  "monto": 1200000,
-  "moneda": "CLP",
-  "publicada": "2026-12-28T21:32:00-03:00",
-  "cierre": "2026-12-29T22:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=948-226-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "insumos de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "insumos"
- },
- {
   "codigo": "1469-4716-COT26",
   "tipo": "Compra Ágil",
   "nombre": "2-46290 Alojamiento para invitados  Seminario Internacional de Bioeconomía Circular",
@@ -397,7 +339,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 12 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3927-549-COT26",
@@ -629,7 +571,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 20 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 15 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -714,7 +656,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 20 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 16 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1050,7 +992,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "5060-1393-COT26",
@@ -1135,7 +1077,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 18 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2564-50-LE26",
@@ -1164,8 +1106,36 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 23 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 19 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
+ },
+ {
+  "codigo": "1244679-34-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "PRESENTACIÓN MUSICAL EN VIVO PARA LA CELEBRACIÓN DEL ANIVERSARIO DE LA POBLACIÓN LOS NOGALES",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "CORPORACION CULTURAL ESTACION CENTRAL",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 7200000,
+  "moneda": "CLP",
+  "publicada": "2026-12-29T19:17:00-03:00",
+  "cierre": "2026-12-30T19:30:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1244679-34-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "celebracion",
+     "aniversario"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
   "codigo": "3946-421-COT26",
@@ -1253,7 +1223,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 38 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 33 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -1315,7 +1285,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 39 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 34 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2727-863-COT26",
@@ -1420,7 +1390,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 36 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1232837-29-LE26",
@@ -1451,7 +1421,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 36 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2462-54-LE26",
@@ -1481,7 +1451,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 41 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 36 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "892203-26-COT26",
@@ -1541,7 +1511,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 45 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 40 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -3680,6 +3650,37 @@
      "limpieza",
      "sanitizacion",
      "desinfeccion",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "servicio"
+ },
+ {
+  "codigo": "1233619-67-LE26",
+  "tipo": "Licitación",
+  "nombre": "SERVICIO INTEGRAL DE ASEO P-01 SLEP MC",
+  "descripcion": "CONTRATACIÓN DE SERVICIO INTEGRAL DE ASEO PARA LAS DIFERENTES OFICINAS Y DEPENDENCIAS DEL SLEP MAULE COSTA",
+  "productos": [
+   "Servicios de limpieza de edificios Servicio de aseo para las dependencias del SLEP Maule Costa"
+  ],
+  "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA MAULE COSTA",
+  "region": "Región del Maule",
+  "comuna": "Cauquenes",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-29T20:11:02.110000-03:00",
+  "cierre": "2027-01-11T15:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1233619-67-LE26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 8,
+    "terminos": [
+     "servicio de aseo",
+     "limpieza",
      "aseo"
     ]
    }
