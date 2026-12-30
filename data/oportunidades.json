@@ -1,35 +1,5 @@
 [
  {
-  "codigo": "1049-2114-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO MENSUAL DE FUMIGACIÓN (SANITIZACIÓN, DESINSECTACIÓN, DESRATIZACIÓN) - PUERTO MONTT (ALREDEDORES)",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "INSTITUTO DE FOMENTO PESQUERO",
-  "region": "Región de los Lagos",
-  "comuna": "",
-  "monto": 6900000,
-  "moneda": "CLP",
-  "publicada": "2026-12-29T12:56:00-03:00",
-  "cierre": "2026-12-30T13:30:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1049-2114-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 12,
-    "terminos": [
-     "sanitizacion",
-     "desratizacion",
-     "fumigacion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
   "codigo": "4858-787-COT26",
   "tipo": "Compra Ágil",
   "nombre": "SERVICIO DE AMPLIFICACIÓN, ILUMINACIÓN, GENERADOR Y PANTALLA LED PARA 2 ACTIVIDADES",
@@ -146,7 +116,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4113-584-COT26",
@@ -173,7 +143,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2564-51-LE26",
@@ -202,7 +172,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -230,7 +200,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1540667-236-COT26",
@@ -257,7 +227,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2743-20-COT26",
@@ -284,7 +254,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3055-60-COT26",
@@ -311,7 +281,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -339,7 +309,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -368,7 +338,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -397,7 +367,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2817-878-COT26",
@@ -424,7 +394,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1233619-834-COT26",
@@ -452,7 +422,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -481,7 +451,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -509,7 +479,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "4192-81-LE26",
@@ -538,7 +508,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "5060-1393-COT26",
@@ -565,7 +535,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1070620-4966-COT26",
@@ -592,7 +562,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -623,7 +593,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2564-50-LE26",
@@ -652,7 +622,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -680,8 +650,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3946-421-COT26",
@@ -769,7 +739,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 19 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 18 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -858,7 +828,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 20 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 19 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2713-1511-COT26",
@@ -1103,7 +1073,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1232837-29-LE26",
@@ -1134,7 +1104,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3947-737-COT26",
@@ -1222,7 +1192,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 22 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "892203-26-COT26",
@@ -1311,6 +1281,61 @@
   "subtipo": "servicio"
  },
  {
+  "codigo": "1538637-40-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQUISICIÓN DE EQUIPOS DE AMPLIFICACIÓN CDSPP",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "CORPORACION DEPORTIVA MUNICIPAL DE SAN PEDRO DE LA PAZ",
+  "region": "Región del Biobío",
+  "comuna": "",
+  "monto": 7000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-30T13:10:00-03:00",
+  "cierre": "2026-12-31T13:30:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1538637-40-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "amplificacion"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "1232837-162-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Producción evento Ceremonia de reconocimiento a los auspiciadores del Carnaval Andino Con la Fuerza del Sol 2027",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "CORPORACION MUNICIPAL DE FOMENTO   PRODUCTIVO DE ARICA",
+  "region": "Región de Arica y Parinacota",
+  "comuna": "",
+  "monto": 7100000,
+  "moneda": "CLP",
+  "publicada": "2026-12-30T13:30:00-03:00",
+  "cierre": "2026-12-31T13:40:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1232837-162-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "ceremonia",
+     "evento"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "1081-1-L126",
   "tipo": "Licitación",
   "nombre": "SERVICIO DE ASEO DEPENDENCIAS DCYF REGIONAL",
@@ -1338,7 +1363,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 27 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 26 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
