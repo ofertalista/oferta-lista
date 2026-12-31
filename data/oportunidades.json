@@ -83,7 +83,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1274565-152-COT26",
@@ -111,7 +111,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1456841-91-COT26",
@@ -139,7 +139,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -3404,6 +3404,66 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
+  "codigo": "4168-123-LE26",
+  "tipo": "Licitación",
+  "nombre": "PRODUCCIÓN DE EVENTOS MUESTRA NACIONAL DE FOLCLORE      Y ARTESANÍA PANIMÁVIDA",
+  "descripcion": "La Ilustre Municipalidad de Colbún, en adelante la “Municipalidad”, como Mandante y Unidad Técnica, llama a propuesta pública para contratar el servicio denominado “PRODUCCIÓN DE EVENTOS MUESTRA NACIONAL DE FOLCLORE Y ARTESANÍA PANIMÁVIDA” de acuerdo con las Bases Administrativas y otros antecedentes de Licitación. Esta propuesta se regirá por las presentes Bases y el Contrato a suscribir entre la Municipalidad de Colbún y el oferente adjudicado, además de anexos, aclaraciones y/ o respuestas a consultas formuladas por escrito y demás antecedentes de la licitación.",
+  "productos": [
+   "Producción de eventos El objeto de la presente Licitación Pública es la contratación de servicios integrales de equipamiento para la ejecución de la iniciativa titulada “PRODUCCIÓN DE EVENTOS MUESTRA NACIONAL DE FOLCLORE Y ARTESANÍA PANIMÁVIDA”."
+  ],
+  "organismo": "ILUSTRE MUNICIPALIDAD DE COLBUN",
+  "region": "Región del Maule",
+  "comuna": "Colbún",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T11:58:37.573000-03:00",
+  "cierre": "2027-01-11T15:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4168-123-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "produccion de eventos",
+     "eventos"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "4236-43-LP26",
+  "tipo": "Licitación",
+  "nombre": "SERVICIO INTEGRAL DE PRODUCCIÓN ARTISTICA PARRILLA DE ARTISTAS Y ANIMACIÓN CON DIFUSIÓN  AUDIOVISUAL OPCIONAL DEL FESTIVAL DE CARBÓN DE CURANILAHUE 2027",
+  "descripcion": "LA I. MUNICIPALIDAD DE CURANILAHUE A TRAVÉS REQUIERE CONTRATAR SERVICIO DE PRODUCCIÓN SERVICIO INTEGRAL DE PRODUCCIÓN ARTISTICA, PARRILLA DE ARTISTAS Y ANIMACIÓN, CON DIFUSIÓN  AUDIOVISUAL OPCIONAL, DEL FESTIVAL DE CARBÓN DE CURANILAHUE 2027 SEGUN BASES ADMINISTRATIVAS ESPECIALES",
+  "productos": [
+   "Producción de eventos SERVICIO INTEGRAL DE PRODUCCIÓN ARTISTICA PARRILLA DE ARTISTAS Y ANIMACIÓN CON DIFUSIÓN AUDIOVISUAL OPCIONAL DEL FESTIVAL DE CARBÓN DE CURANILAHUE 2027"
+  ],
+  "organismo": "I MUNICIPALIDAD DE CURANILAHUE",
+  "region": "Región del Biobío",
+  "comuna": "Curanilahue",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T13:26:54.210000-03:00",
+  "cierre": "2027-01-11T15:01:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4236-43-LP26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 10,
+    "terminos": [
+     "produccion de eventos",
+     "animacion",
+     "eventos",
+     "audiovisual"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "906-23-LE26",
   "tipo": "Licitación",
   "nombre": "9111 Servicio de Aseo Oficina SAG Nueva Imperial",
@@ -3433,6 +3493,35 @@
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
   "subtipo": "servicio"
+ },
+ {
+  "codigo": "3712-107-LE26",
+  "tipo": "Licitación",
+  "nombre": "AMPLIFICACION ACTIVIDADES EN PLAYA",
+  "descripcion": "La Municipalidad de Los Vilos, por intermedio de la unidad de Mercado Público, a solicitud de la Dirección de Desarrollo Comunitario, solicita iniciar un proceso de licitación para la adquisición de amplificación para las actividades deportivas recreativas en playas de la comuna de Los Vilos.",
+  "productos": [
+   "Servicios Audio Visuales LÍNEA 1: AMPLIFICACIÓN PLAYA LOS VILOS",
+   "Servicios Audio Visuales LÍNEA 2: AMPLIFICACIÓN PLAYA PICHIDANGUI"
+  ],
+  "organismo": "I MUNICIPALIDAD DE LOS VILOS",
+  "region": "Región de Coquimbo",
+  "comuna": "Los Vilos",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T12:41:00.077000-03:00",
+  "cierre": "2027-01-11T15:05:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3712-107-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "amplificacion"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
   "codigo": "4055-114-LE26",
@@ -4394,6 +4483,36 @@
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
   "subtipo": "servicio"
+ },
+ {
+  "codigo": "4454-44-LP26",
+  "tipo": "Licitación",
+  "nombre": "PRODUCCIÓN DE EVENTOS - ACTIVIDAD MUNICIPAL",
+  "descripcion": "PRODUCCIÓN DE EVENTOS PARA FIESTA COSTUMBRISTA DEL CHOCLO 2027- DIDEL",
+  "productos": [
+   "Producción de eventos PRODUCCIÓN DE EVENTOS  PARA FIESTA COSTUMBRISTA DEL CHOCLO 2027 - DIDEL"
+  ],
+  "organismo": "I MUNICIPALIDAD DE HUALQUI",
+  "region": "Región del Biobío",
+  "comuna": "Hualqui",
+  "monto": 250000000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T12:46:17.353000-03:00",
+  "cierre": "2027-01-19T12:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4454-44-LP26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 7,
+    "terminos": [
+     "produccion de eventos",
+     "eventos",
+     "fiesta"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
   "codigo": "1057492-164-LR26",
