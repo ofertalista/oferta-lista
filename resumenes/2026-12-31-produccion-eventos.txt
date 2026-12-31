@@ -1,39 +1,21 @@
 Resumen de Producción de eventos — 2026-12-31
-47 oportunidades abiertas; se muestran 15, por fecha de cierre.
-
-- [No postular] CONTRATACIÓN ARRIENDO DE AMPLIFICACIÓN, ILUMINACIÓN Y OTROS, FIESTAS DE VERANO, PINTO
-  Compra Ágil · I MUNICIPALIDAD DE PINTO · Región del Ñuble
-  Cierra en 1 horas (jue 31 dic, 15:00) · $7.200.000 · Código 3881-327-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=3881-327-COT26
-
-- [No postular] POR CONCETO DJ Y ANIMACION DOS DIAS DE CHAYA
-  Compra Ágil · I MUNICIPALIDAD DE SAN ESTEBAN · Región de Valparaíso
-  Cierra en 1 horas (jue 31 dic, 16:40) · $700.000 · Código 3661-573-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=3661-573-COT26
-
-- [No postular] “ADQUISICIÓN DE TOLDOS ARAÑA INSTITUCIONALES Y CARPA CEREMONIAL PARA LA CORPORACIÓN CULTURAL DE LAMPA” CORPORACIÓN CULTURAL DE LAMPA
-  Compra Ágil · CORPORACIÓN CULTURAL DE LAMPA · Región Metropolitana de Santiago
-  Cierra en 1 horas (jue 31 dic, 16:45) · $5.550.000 · Código 1274565-152-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=1274565-152-COT26
+43 oportunidades abiertas; se muestran 15, por fecha de cierre.
 
 - [Revisar] Adquisición de sistema de amplificación profesional para Escuela Chorombo Bajo G-733
   Compra Ágil · DIRECCION COMUNAL DE EDUCACION - CORP MARIA PINTO · Región Metropolitana de Santiago
-  Cierra en 17 horas (vie 1 ene, 08:00) · $1.774.929 · Código 1389584-147-COT26
+  Cierra en 13 horas (vie 1 ene, 08:00) · $1.774.929 · Código 1389584-147-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1389584-147-COT26
 
 - [Revisar] SERVICIO DE PRODUCCIÓN INTEGRAL
   Compra Ágil · I MUNICIPALIDAD DE SAN FERNANDO · Región del Libertador General Bernardo O´Higgins
-  Cierra en 18 horas (vie 1 ene, 09:10) · $2.800.000 · Código 2817-878-COT26
+  Cierra en 14 horas (vie 1 ene, 09:10) · $2.800.000 · Código 2817-878-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2817-878-COT26
 
 - [Revisar] Servicio de Amplificación y Musicalización Cierre Campeonato Colchane 2027
   Compra Ágil · I MUNICIPALIDAD DE COLCHANE · Región de Tarapacá
-  Cierra en 21 horas (vie 1 ene, 12:05) · $7.000.000 · Código 525512-343-COT26
+  Cierra en 17 horas (vie 1 ene, 12:05) · $7.000.000 · Código 525512-343-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=525512-343-COT26
 
@@ -90,6 +72,24 @@ Resumen de Producción de eventos — 2026-12-31
   Cierra en 3 días (lun 4 ene, 10:00) · $3.000.000 · Código 4380-28-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=4380-28-COT26
+
+- [Revisar] SERVICIO DE PRODUCCIÓN INTEGRAL DEL FESTIVAL DE SUNSET JAZZ
+  Compra Ágil · CORP CULTURAL DE LAS CONDES · Región Metropolitana de Santiago
+  Cierra en 3 días (lun 4 ene, 15:00) · $6.000.000 · Código 1386073-182-COT26
+  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=1386073-182-COT26
+
+- [Postular] SERVICIO DE ANIMACIÓN, AMPLIFICACIÓN Y JUEGOS RECREATIVOS
+  Compra Ágil · I MUNICIPALIDAD DE NACIMIENTO · Región del Biobío
+  Cierra en 3 días (lun 4 ene, 15:00) · $1.000.000 · Código 4362-11-COT26
+  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=4362-11-COT26
+
+- [Revisar] S86-2026/ DEPARTAMENTO DE RELACIONES PÚBLICAS / SERVICIO DE PRODUCCIÓN SEMINARIO INTERNACIONAL DE AJEDREZ. EDUCACIÓN Y PENSAMIENTO CIENTIFICO
+  Compra Ágil · I MUNICIPALIDAD DE TEMUCO · Región de la Araucanía
+  Cierra en 3 días (lun 4 ene, 16:00) · $4.000.000 · Código 1658-1917-COT26
+  Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
+  Enlace: https://buscador.mercadopublico.cl/ficha?code=1658-1917-COT26
 
 Fuente: Dirección ChileCompra, con datos de la API pública de Mercado Público.
 Oferta Lista es un servicio independiente. No es parte de ChileCompra ni de Mercado Público.
