@@ -1,34 +1,5 @@
 [
  {
-  "codigo": "1049-2104-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE FUMIGACIÓN Y SANITIZACIÓN SEDE REGIONAL IFOP ARICA",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "INSTITUTO DE FOMENTO PESQUERO",
-  "region": "Región de Arica y Parinacota",
-  "comuna": "",
-  "monto": 1450000,
-  "moneda": "CLP",
-  "publicada": "2026-12-28T14:05:00-03:00",
-  "cierre": "2026-12-31T12:37:00-03:00",
-  "ofertas": 2,
-  "llamado": "segundo_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1049-2104-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 8,
-    "terminos": [
-     "sanitizacion",
-     "fumigacion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
   "codigo": "1538637-40-COT26",
   "tipo": "Compra Ágil",
   "nombre": "ADQUISICIÓN DE EQUIPOS DE AMPLIFICACIÓN CDSPP",
@@ -109,7 +80,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1081-1-L126",
@@ -139,7 +110,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -167,7 +138,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1274565-152-COT26",
@@ -195,7 +166,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1456841-91-COT26",
@@ -223,7 +194,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -252,7 +223,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -393,6 +364,62 @@
   },
   "recomendacion": "Revisar",
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "1456841-93-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "P01 - SERVICIO DE PRODUCCIÓN DE EVENTOS - INSTALACIÓN SLEP TALAGANTE 2027",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 2900000,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T12:36:00-03:00",
+  "cierre": "2027-01-02T09:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1456841-93-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "produccion de eventos",
+     "eventos"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "439-547-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "CONTRATACIÓN SERVICIO DE AMPLIFICACIÓN PARA CEREMONIA JARDINES INFANTILES",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I. Municipalidad Sagrada Familia",
+  "region": "Región del Maule",
+  "comuna": "",
+  "monto": 1000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T12:16:00-03:00",
+  "cierre": "2027-01-02T10:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=439-547-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 8,
+    "terminos": [
+     "amplificacion",
+     "ceremonia"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
   "codigo": "4404-155-COT26",
@@ -961,6 +988,36 @@
   "recomendacion": "Revisar",
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
   "subtipo": "servicio"
+ },
+ {
+  "codigo": "5855-244-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "ADQUISICION INSUMOS DE ASEO Y DESINFECCION; SECRETARIA MUNICIPAL",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I.Municipalidad de Camarones",
+  "region": "Región de Arica y Parinacota",
+  "comuna": "",
+  "monto": 110000,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T12:51:00-03:00",
+  "cierre": "2027-01-04T13:30:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=5855-244-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 10,
+    "terminos": [
+     "insumos de aseo",
+     "desinfeccion",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "insumos"
  },
  {
   "codigo": "1230848-47-COT26",
