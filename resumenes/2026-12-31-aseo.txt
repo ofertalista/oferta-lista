@@ -1,7 +1,7 @@
 Resumen de Aseo y limpieza — 2026-12-31
-47 oportunidades abiertas, separadas en servicio y insumos.
+48 oportunidades abiertas, separadas en servicio y insumos.
 
-## Servicio: 36 abiertas; se muestran 15, por fecha de cierre.
+## Servicio: 37 abiertas; se muestran 15, por fecha de cierre.
 
 - [No postular] P01 - SERVICIO DE ASEO – DEPENDENCIAS SLEP TALAGANTE
   Compra Ágil · SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE · Región Metropolitana de Santiago
@@ -11,13 +11,13 @@ Resumen de Aseo y limpieza — 2026-12-31
 
 - [No postular] SERVICIO DE ASEO PARA EDIFICIO MOP LOS RÍOS
   Compra Ágil · MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF · Región de Los Ríos
-  Cierra en 4 horas (jue 31 dic, 18:00) · $4.100.000 · Código 5668-130-COT26
-  Motivo: Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.
+  Cierra en 3 horas (jue 31 dic, 18:00) · $4.100.000 · Código 5668-130-COT26
+  Motivo: Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=5668-130-COT26
 
 - [Postular] SERVICIO DE ASEO EDIFICIOS SLEP MAULE COSTA CONSTITUCIÓN PERÍODO ENERO 2027
   Compra Ágil · SERVICIO LOCAL DE EDUCACIÓN PÚBLICA MAULE COSTA · Región del Maule
-  Cierra en 22 horas (vie 1 ene, 12:00) · $850.000 · Código 1233619-837-COT26
+  Cierra en 21 horas (vie 1 ene, 12:00) · $850.000 · Código 1233619-837-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=1233619-837-COT26
 
@@ -95,10 +95,10 @@ Resumen de Aseo y limpieza — 2026-12-31
 
 ## Insumos: 11 abiertas; se muestran 11, por fecha de cierre.
 
-- [Postular] Insumos de Aseo
+- [No postular] Insumos de Aseo
   Compra Ágil · I MUNICIPALIDAD DE PUTAENDO · Región de Valparaíso
-  Cierra en 6 horas (jue 31 dic, 20:00) · $2.184.060 · Código 2628-809-COT26
-  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
+  Cierra en 5 horas (jue 31 dic, 20:00) · $2.184.060 · Código 2628-809-COT26
+  Motivo: Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=2628-809-COT26
 
 - [Postular] adquisición de artículos de aseo para establecimientos JUNJI y DAEM de la comuna de San Clemente s/c 1352
@@ -139,7 +139,7 @@ Resumen de Aseo y limpieza — 2026-12-31
 
 - [Postular] ADQUISICION INSUMOS DE ASEO Y DESINFECCION; SECRETARIA MUNICIPAL
   Compra Ágil · I.Municipalidad de Camarones · Región de Arica y Parinacota
-  Cierra en 4 días (lun 4 ene, 13:30) · $110.000 · Código 5855-244-COT26
+  Cierra en 3 días (lun 4 ene, 13:30) · $110.000 · Código 5855-244-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=5855-244-COT26
 

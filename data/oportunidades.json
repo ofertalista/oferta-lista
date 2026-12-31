@@ -1,60 +1,5 @@
 [
  {
-  "codigo": "1538637-40-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "ADQUISICIÓN DE EQUIPOS DE AMPLIFICACIÓN CDSPP",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "CORPORACION DEPORTIVA MUNICIPAL DE SAN PEDRO DE LA PAZ",
-  "region": "Región del Biobío",
-  "comuna": "",
-  "monto": 7000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-30T13:10:00-03:00",
-  "cierre": "2026-12-31T13:30:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1538637-40-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "amplificacion"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "1232837-162-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Producción evento Ceremonia de reconocimiento a los auspiciadores del Carnaval Andino Con la Fuerza del Sol 2027",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "CORPORACION MUNICIPAL DE FOMENTO   PRODUCTIVO DE ARICA",
-  "region": "Región de Arica y Parinacota",
-  "comuna": "",
-  "monto": 7100000,
-  "moneda": "CLP",
-  "publicada": "2026-12-30T13:30:00-03:00",
-  "cierre": "2026-12-31T13:40:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1232837-162-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 6,
-    "terminos": [
-     "ceremonia",
-     "evento"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
   "codigo": "3881-327-COT26",
   "tipo": "Compra Ágil",
   "nombre": "CONTRATACIÓN ARRIENDO DE AMPLIFICACIÓN, ILUMINACIÓN Y OTROS, FIESTAS DE VERANO, PINTO",
@@ -110,7 +55,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -138,7 +83,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1274565-152-COT26",
@@ -166,7 +111,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1456841-91-COT26",
@@ -223,7 +168,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -251,8 +196,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -2692,6 +2637,35 @@
   "subtipo": "servicio"
  },
  {
+  "codigo": "3560-364-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DE LIMPIEZA Y SANITIZACIÓN AVÍCOLA TECHUMBRE ESCUELA PALESTINA",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE LA CALERA",
+  "region": "Región de Valparaíso",
+  "comuna": "",
+  "monto": 7280200,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T13:55:00-03:00",
+  "cierre": "2027-01-07T10:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3560-364-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 8,
+    "terminos": [
+     "limpieza",
+     "sanitizacion"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "servicio"
+ },
+ {
   "codigo": "3598-28-LP26",
   "tipo": "Licitación",
   "nombre": "SERVICIO DE PRODUCCION DE EVENTO SEMANA MARCHIGUANA 2027",
@@ -3720,6 +3694,37 @@
   "subtipo": "servicio"
  },
  {
+  "codigo": "1124-8-LE26",
+  "tipo": "Licitación",
+  "nombre": "FERIA EXPO REGIÓN DE COQUIMBO ENERO 2027",
+  "descripcion": "El objetivo de la Licitación es contar con un proveedor responsable que entregue los “SERVICIOS DE PRODUCCION Y MONTAJE DE FERIA QUE SE DESARROLLARÁ EN EL MARCO DE LA EXPO REGIÓN DE COQUIMBO 2027”, para los días 29, 30 y 31 de enero 2027, en Espacio Arenas El Faro, comuna de La Serena, región de Coquimbo.\r\nDetalle descrito en Bases técnicas de esta licitación.",
+  "productos": [
+   "Producción de eventos en el concesionario SERVICIOS PRODUCCION Y MONTAJE DE FERIA QUE SE DESARROLLARÁ EN EL MARCO DE LA EXPO REGIÓN DE COQUIMBO 2027."
+  ],
+  "organismo": "INSTITUTO DE DESARROLLO AGROPECUARIO",
+  "region": "Región de Coquimbo",
+  "comuna": "La Serena",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T12:36:54.530000-03:00",
+  "cierre": "2027-01-12T15:30:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1124-8-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 7,
+    "terminos": [
+     "produccion de eventos",
+     "eventos",
+     "montaje",
+     "feria"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "1462-35-LP26",
   "tipo": "Licitación",
   "nombre": "SERVICIO DE ASEO Y LIMPIEZA DE CONSULTORIO ADOSADO Y UNIDADES DE APOYO DEL HOSPITAL DE HUALAÑÉ",
@@ -4171,6 +4176,37 @@
   "subtipo": "insumos"
  },
  {
+  "codigo": "1422256-7-LE26",
+  "tipo": "Licitación",
+  "nombre": "SERVICIO DE PRODUCCIÓN INTEGRAL PARA LA REALIZACIÓN DEL EVENTO “PARQUE EN VERANO 2027” PARA LA ASOCIACIÓN PARQUE CULTURAL DE VALPARAÍSO",
+  "descripcion": "SERVICIO DE PRODUCCIÓN INTEGRAL PARA LA REALIZACIÓN DEL EVENTO “PARQUE EN VERANO 2027” PARA LA ASOCIACIÓN PARQUE CULTURAL DE VALPARAÍSO",
+  "productos": [
+   "Producción de eventos SERVICIO DE PRODUCCIÓN INTEGRAL PARA LA REALIZACIÓN DEL EVENTO “PARQUE EN VERANO 2027” PARA LA ASOCIACIÓN PARQUE CULTURAL DE VALPARAÍSO."
+  ],
+  "organismo": "ASOCIACION PARQUE CULTURAL DE VALPARAISO",
+  "region": "Región de Valparaíso",
+  "comuna": "Valparaíso",
+  "monto": 9000000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T12:52:56.023000-03:00",
+  "cierre": "2027-01-15T15:30:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1422256-7-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 10,
+    "terminos": [
+     "produccion de eventos",
+     "produccion integral",
+     "evento",
+     "eventos"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "2709-102-LR26",
   "tipo": "Licitación",
   "nombre": "SERVICIOS DE ASEO PARA INMUEBLES DE USO MUNICIPAL COMUNA DE OVALLE",
@@ -4453,6 +4489,35 @@
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
   "subtipo": "servicio"
+ },
+ {
+  "codigo": "2402-127-LP26",
+  "tipo": "Licitación",
+  "nombre": "SERVICIO DE PRODUCCIÓN DE EVENTOS AL AIRE LIBRE",
+  "descripcion": "La presente licitación tiene por objeto contratar, mediante la modalidad de suministro y a valores unitarios, diversos servicios de producción de eventos destinados a atender los requerimientos de los distintos departamentos de la Dirección de Desarrollo Comunitario DIDECO de la Municipalidad de Rancagua, tanto para la ejecución de actividades municipales como para aquellas orientadas al apoyo de organizaciones territoriales, funcionales y de la comunidad en general, promoviendo la participación, integración, identidad barrial y desarrollo comunitario, a través de celebraciones, aniversarios, conmemoraciones, encuentros comunitarios, actividades recreativas, culturales y otras iniciativas, las cuales se desarrollarán de manera eventual, conforme a las necesidades y requerimientos de las unidades municipales correspondientes.",
+  "productos": [
+   "Producción de eventos SERVICIO DE PRODUCCIÓN DE EVENTOS AL AIRE LIBRE EN EL TERRITORIO \r\nDE RANCAGUA AÑO 2027 – 2028."
+  ],
+  "organismo": "I MUNICIPALIDAD DE RANCAGUA",
+  "region": "Región del Libertador General Bernardo O´Higgins",
+  "comuna": "Rancagua",
+  "monto": 231005520.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T09:58:04.820000-03:00",
+  "cierre": "2027-01-20T15:30:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2402-127-LP26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "produccion de eventos",
+     "eventos"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
   "codigo": "4731-22-LP26",
