@@ -1,63 +1,5 @@
 [
  {
-  "codigo": "2564-50-LE26",
-  "tipo": "Licitación",
-  "nombre": "Aseo y Mantención Teatro 2027",
-  "descripcion": "“ASEO Y MANTENCION TEATRO MUNICIPAL 2027”.",
-  "productos": [
-   "Servicios de limpieza de edificios “ASEO Y MANTENCION TEATRO MUNICIPAL 2027”."
-  ],
-  "organismo": "I MUNICIPALIDAD DE CHEPICA",
-  "region": "Región del Libertador General Bernardo O´Higgins",
-  "comuna": "",
-  "monto": null,
-  "moneda": "CLP",
-  "publicada": "2026-12-19T12:04:31.707000-03:00",
-  "cierre": "2026-12-30T18:48:00-03:00",
-  "ofertas": null,
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2564-50-LE26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 5,
-    "terminos": [
-     "limpieza",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "1244679-34-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "PRESENTACIÓN MUSICAL EN VIVO PARA LA CELEBRACIÓN DEL ANIVERSARIO DE LA POBLACIÓN LOS NOGALES",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "CORPORACION CULTURAL ESTACION CENTRAL",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 7200000,
-  "moneda": "CLP",
-  "publicada": "2026-12-29T19:17:00-03:00",
-  "cierre": "2026-12-30T19:30:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1244679-34-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "celebracion",
-     "aniversario"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
   "codigo": "3946-421-COT26",
   "tipo": "Compra Ágil",
   "nombre": "SUMINISTRO DESRATIZACION, SANITIZACION Y DESINFECCION EDIFICIOS MUNICIPALES",
@@ -143,7 +85,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 14 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 10 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -232,7 +174,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 15 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 11 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2713-1511-COT26",
@@ -477,7 +419,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 16 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 12 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1232837-29-LE26",
@@ -508,7 +450,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 16 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 12 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3947-737-COT26",
@@ -596,7 +538,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta."
+  "motivo": "Cierra en 13 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "892203-26-COT26",
@@ -795,7 +737,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 21 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -2418,6 +2360,36 @@
   "subtipo": "servicio"
  },
  {
+  "codigo": "4113-78-LE26",
+  "tipo": "Licitación",
+  "nombre": "ADQ. SERV.PRODUCCION TECNICA ANIVERSARIO COMUNA",
+  "descripcion": "La presente licitación pública tiene por objeto la contratación del Servicio de producción técnica\r\npara el desarrollo de las actividades correspondientes a las Fiestas del 16 y 17 de enero, en\r\nla plaza de Armas de Melipeuco, enmarcadas en el Aniversario de la comuna de Melipeuco,\r\naño 2027, contemplando la provisión, instalación, operación y desmontaje de los equipos y servicios\r\ntécnicos necesarios para el adecuado desarrollo de las actividades programadas.",
+  "productos": [
+   "Producción de eventos en el concesionario “ADQUISICION SERVICIO DE PRODUCCION TECNICA PARA FIESTAS LOS\r\nDIAS 16 Y 17 DE ENERO, ANIVERSARIO MELIPEUCO AÑO 2027”."
+  ],
+  "organismo": "ILUSTRE MUNICIPALIDAD MELIPEUCO",
+  "region": "Región de la Araucanía",
+  "comuna": "Melipeuco",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-30T18:21:08.600000-03:00",
+  "cierre": "2027-01-04T18:31:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4113-78-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "produccion de eventos",
+     "eventos",
+     "aniversario"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "2170-672-COT26",
   "tipo": "Compra Ágil",
   "nombre": "CEPILLO DE CERDAS METÁLICAS PARA LIMPIEZA DE INSTRUMENTAL ***Favor enviar cotización y fotografía de producto a enviar para participar del proceso***",
@@ -3195,6 +3167,35 @@
   "recomendacion": "Revisar",
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
   "subtipo": "insumos"
+ },
+ {
+  "codigo": "3568-56-LE26",
+  "tipo": "Licitación",
+  "nombre": "CONVENIO DE SUMINISTRO DE SERVICIO DE BANQUETERÍA COFFE BREAK Y CÓCTEL PARA CEREMONIAS Y EVENTOS COMUNITARIOS EN LA COMUNA",
+  "descripcion": "CONVENIO DE SUMINISTRO DE SERVICIO DE BANQUETERÍA, COFFE BREAK Y CÓCTEL PARA CEREMONIAS Y EVENTOS COMUNITARIOS EN LA COMUNA",
+  "productos": [
+   "Servicios de catering ERVICIOS DE BANQUETERIA, DE ACUERDO A DETALLE ESTABLECIDO EN ANEXO N°1 ECONÓMICO ADJUNTO.\t"
+  ],
+  "organismo": "I MUNICIPALIDAD DE PANGUIPULLI",
+  "region": "Región de Los Ríos",
+  "comuna": "Panguipulli",
+  "monto": 35000000.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-30T18:58:27.930000-03:00",
+  "cierre": "2027-01-07T15:30:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3568-56-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "eventos",
+     "banqueteria"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
   "codigo": "4494-107-LP26",
@@ -4581,6 +4582,37 @@
      "servicios de aseo",
      "limpieza",
      "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "servicio"
+ },
+ {
+  "codigo": "1057545-137-LP26",
+  "tipo": "Licitación",
+  "nombre": "SERVICIO DE CONTROL DE PLAGAS Y SANITIZACIÓN",
+  "descripcion": "El Servicio de Salud Los Ríos necesita contratar los servicios de control de desinsectación, sanitización, desratización, control de plagas y corte de pasto y maleza para la Red de establecimientos dependientes de acuerdo a Resolución Exenta N°4284  que aprueba las bases administrativas  y Resolución Exenta N°5323 que Autoriza nuevo llamado.",
+  "productos": [
+   "Servicios de saneamiento de aseos El Servicio de Salud Los Ríos necesita contratar los servicios de control de desinsectación, sanitización, desratización, control de plagas y corte de pasto y maleza para la Red de establecimientos dependientes de acuerdo a Resolución Exenta N°4284"
+  ],
+  "organismo": "SERVICIO DE SALUD LOS RIOS",
+  "region": "Región de Los Ríos",
+  "comuna": "Valdivia",
+  "monto": 168000553.0,
+  "moneda": "CLP",
+  "publicada": "2026-12-30T16:04:49.210000-03:00",
+  "cierre": "2027-01-19T09:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057545-137-LP26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 9,
+    "terminos": [
+     "sanitizacion",
+     "desratizacion",
+     "control de plagas"
     ]
    }
   },
