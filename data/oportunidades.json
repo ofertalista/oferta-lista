@@ -1,603 +1,5 @@
 [
  {
-  "codigo": "3946-421-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SUMINISTRO DESRATIZACION, SANITIZACION Y DESINFECCION EDIFICIOS MUNICIPALES",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE PICHIDEGUA",
-  "region": "Región del Libertador General Bernardo O´Higgins",
-  "comuna": "",
-  "monto": 3500000,
-  "moneda": "CLP",
-  "publicada": "2026-12-28T16:22:00-03:00",
-  "cierre": "2026-12-31T09:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=3946-421-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 12,
-    "terminos": [
-     "sanitizacion",
-     "desinfeccion",
-     "desratizacion"
-    ]
-   }
-  },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "807-49-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Servicio de Aseo Oficina de CONADI en Castro, Chiloé",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "CORP NACIONAL DE DESARROLLO INDIGENA",
-  "region": "Región de los Lagos",
-  "comuna": "",
-  "monto": 7200000,
-  "moneda": "CLP",
-  "publicada": "2026-12-28T18:25:00-03:00",
-  "cierre": "2026-12-31T09:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=807-49-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "servicio de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "906-22-LE26",
-  "tipo": "Licitación",
-  "nombre": "9211 PNFS Servicio de auxiliar y aseo oficina Vict",
-  "descripcion": "E102RT9 - El Servicio Agrícola y Ganadero requiere licitar el servicio de auxiliar y aseo para la Oficina Sectorial de Victoria, ubicada en Calle General Pedro Lagos Nro. 270 , Comuna de Victoria, Región de La Araucanía",
-  "productos": [
-   "Servicios de limpieza de edificios Servicio de auxiliar y aseo para oficina sectorial Victoria, ubicada en calle Lagos N°270, comuna de Victoria"
-  ],
-  "organismo": "SERVICIO AGRICOLA Y GANADERO",
-  "region": "Región de la Araucanía",
-  "comuna": "Temuco",
-  "monto": null,
-  "moneda": "CLP",
-  "publicada": "2026-12-21T16:50:18.540000-03:00",
-  "cierre": "2026-12-31T09:01:00-03:00",
-  "ofertas": null,
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=906-22-LE26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 5,
-    "terminos": [
-     "limpieza",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 10 horas: muy poco tiempo para preparar una buena oferta.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "1087-220-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "CONTRATACION DE SERVICIO DE ASEO Y ESTAFETA PARA LA OFICINA REGIONAL A y P",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "CORP NACIONAL FORESTAL",
-  "region": "Región de Arica y Parinacota",
-  "comuna": "",
-  "monto": 6000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-29T17:52:00-03:00",
-  "cierre": "2026-12-31T10:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1087-220-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "servicio de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "1134432-823-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Contratación de servicio de coctel para ceremonia de sorteo y ceremonia de premiación, para  Campeonato Comunal de Verano 2027",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE PUCHUNCAVI",
-  "region": "Región de Valparaíso",
-  "comuna": "",
-  "monto": 1600000,
-  "moneda": "CLP",
-  "publicada": "2026-12-30T09:50:00-03:00",
-  "cierre": "2026-12-31T10:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1134432-823-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "ceremonia"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
-  "codigo": "1213301-19-LE26",
-  "tipo": "Licitación",
-  "nombre": "Producción eventos menores verano 2027",
-  "descripcion": "La presente licitación pública tiene por objeto contratar servicios de producción técnica y artística para ejecutar diversas actividades recreativas, tales como Martes y Jueves Estelares, Domingos Infantiles, la Final del Festival Karaoke AMUQ y Tardes de DVJ en Laguna Avendaño. Esta iniciativa tiene como propósito consolidar a la comuna como un destino turístico activo y atractivo, incrementando el flujo de visitantes y dinamizando la economía local en beneficio directo de artesanos, agricultores y emprendedores, además de fortalecer la convivencia familiar y comunitaria.",
-  "productos": [
-   "Producción de eventos Línea 1: Martes y Jueves Estelares",
-   "Producción de eventos Línea 2: Domingos Infantiles",
-   "Producción de eventos Línea 3: Final Festival karaoke AMUQ",
-   "Producción de eventos Línea 4: Tardes de DVJ en Laguna Avendaño"
-  ],
-  "organismo": "ILUSTRE MUNICIPALIDAD DE QUILLON",
-  "region": "Región del Ñuble",
-  "comuna": "Quillón",
-  "monto": 32500000.0,
-  "moneda": "CLP",
-  "publicada": "2026-12-21T17:20:57.863000-03:00",
-  "cierre": "2026-12-31T10:00:00-03:00",
-  "ofertas": null,
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1213301-19-LE26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 5,
-    "terminos": [
-     "produccion de eventos",
-     "eventos"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 11 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "2713-1511-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Insumos de aseo - DIDECO - Albergue - 1565",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE AYSEN",
-  "region": "Región Aysén del General Carlos Ibáñez del Campo",
-  "comuna": "",
-  "monto": 5000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-30T09:39:00-03:00",
-  "cierre": "2026-12-31T10:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2713-1511-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "insumos de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
-  "subtipo": "insumos"
- },
- {
-  "codigo": "2727-863-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "EQUIPO DE AMPLIFICACIÓN",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "ILUSTRE MUNICIPALIDAD DE SAN CARLOS",
-  "region": "Región del Ñuble",
-  "comuna": "",
-  "monto": 345500,
-  "moneda": "CLP",
-  "publicada": "2026-12-29T09:32:00-03:00",
-  "cierre": "2026-12-31T10:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2727-863-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "amplificacion"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
-  "codigo": "3703-620-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Servicio de Amplificación e Iluminación para actividad Municipal",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE HUASCO",
-  "region": "Región de Atacama",
-  "comuna": "",
-  "monto": 1200000,
-  "moneda": "CLP",
-  "publicada": "2026-12-30T09:34:00-03:00",
-  "cierre": "2026-12-31T10:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=3703-620-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 6,
-    "terminos": [
-     "amplificacion",
-     "iluminacion"
-    ]
-   }
-  },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
- },
- {
-  "codigo": "608-7812-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "(FGC) LAB: Kit de amplificación Respiratory",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "HOSPITAL DR GUSTAVO FRICKE DE VINA DEL MAR",
-  "region": "Región de Valparaíso",
-  "comuna": "",
-  "monto": 1800000,
-  "moneda": "CLP",
-  "publicada": "2026-12-30T10:06:00-03:00",
-  "cierre": "2026-12-31T10:10:00-03:00",
-  "ofertas": 1,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=608-7812-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "amplificacion"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
-  "codigo": "2407-810-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE PRODUCCIÓN PARA CEREMONIA DE EGRESO DEL PROGRAMA DE NIVELACIÓN DE ESTUDIOS 2026 - SP 714 - IDDOC 283259",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE RENCA",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 6000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-30T09:57:00-03:00",
-  "cierre": "2026-12-31T10:30:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2407-810-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "ceremonia"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
-  "codigo": "5537-383-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Artículos de aseo",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "UNIVERSIDAD DE CHILE",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 1500000,
-  "moneda": "CLP",
-  "publicada": "2026-12-28T18:12:00-03:00",
-  "cierre": "2026-12-31T11:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=5537-383-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "articulos de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
-  "subtipo": "insumos"
- },
- {
-  "codigo": "872535-630-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE PRODUCCIÓN (AMPLIFICACIÓN, ILUMINACION PARA ACTIVIDADES DE TEATRO Y FIESTA DE ARTESANÍA Y PRIMAVERA)",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE TENO",
-  "region": "Región del Maule",
-  "comuna": "",
-  "monto": 6100000,
-  "moneda": "CLP",
-  "publicada": "2026-12-28T18:48:00-03:00",
-  "cierre": "2026-12-31T11:01:00-03:00",
-  "ofertas": 2,
-  "llamado": "segundo_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=872535-630-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 8,
-    "terminos": [
-     "amplificacion",
-     "iluminacion",
-     "fiesta"
-    ]
-   }
-  },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
- },
- {
-  "codigo": "1232837-28-LE26",
-  "tipo": "Licitación",
-  "nombre": "IMPRESIONES Y MERCHANDISING EVENTOS 2027",
-  "descripcion": "La presente licitación tiene por objeto la contratación de los servicios de fabricación, impresión, suministro, transporte, entrega e instalación de material gráfico, señalética, elementos promocionales, revestimientos y estructuras requeridos para el desarrollo de los eventos organizados o coorganizados por la Corporación Municipal de Fomento Productivo de Arica Costa Chinchorro, conforme a las prestaciones, cantidades, características y condiciones establecidas en las Especificaciones Técnicas y en el Anexo N.º 4.\r\nLa presente contratación comprende exclusivamente los 64 ítems correspondientes a los eventos denominados Latidos del Norte, Carnaval Fest, Carnaval Andino y Festival de Verano, individualizados en los Anexos N.º 4 y N.º 6 de las presentes bases.\r\nAsimismo, será responsabilidad del adjudicatario adoptar todas las medidas técnicas, operacionales y de seguridad necesarias para asegurar la adecuada prestación del servicio durante la totalidad del desarrollo de cada uno de los eventos, cumpliendo la normativa legal y reglamentaria vigente aplicable.",
-  "productos": [
-   "Impresión digital LATIDOS DEL NORTE 05 DE ENERO 2027\r\nÍtem 1. Gráfica escenario frente\r\nSe deberá suministrar 1 unidad, conforme a las siguientes características: Malla Mesh\r\nimpresión 1440 dpi con refuerzos y ojales. Dimensiones o capacidad: 12,5x1,50 m.",
-   "Impresión digital LATIDOS DEL NORTE 05 DE ENERO 2027\r\nÍtem 2. Gráfica escenario torres\r\nSe deberá suministrar 7 unidades, conforme a las siguientes características: Malla Mesh\r\nimpresión 1440 dpi con refuerzos y ojales. Dimensiones o capacidad: 2,5x10 m.",
-   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 3. Credencial\r\nSe deberá suministrar 400 unidades, conforme a las siguientes características: Credencial\r\nPai impresión uv mate tiro y retiro. Dimensiones o capacidad: 16x12 cm.",
-   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 4. Caminero\r\nSe deberá suministrar 10 unidades, conforme a las siguientes características: Banner pvc\r\nimpresión 1440 dpi con refuerzos y ojales. Dimensiones o capacidad: 4,00x1,00 m. La gráfica deberá ajustarse a",
-   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 5. Ingreso Parque Centenario\r\nSe deberá suministrar 2 unidades, conforme a las siguientes características: Banner pvc\r\nimpresión 1440 dpi con refuerzos y ojales. Dimensiones o capacidad: 3,00x2,00 m",
-   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 6. Afiche\r\nSe deberá suministrar 100 unidades, conforme a las siguientes características: papel\r\ncoche. Papel couché 180 grs impreso. Dimensiones o capacidad: 0,33x0,48 m.",
-   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 7. Cenefa emprendedores\r\nSe deberá suministrar 34 unidades, conforme a las siguientes características: Banner pvc\r\nimpresión 1440 dpi con refuerzos y ojales. Dimensiones o capacidad: 3,00x0,50 m.",
-   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 8. Cenefa Meson deck\r\nSe deberá suministrar 18 unidades, conforme a las siguientes características: Banner pvc\r\nimpresión 1440 dpi con refuerzos y ojales. Dimensiones o capacidad: 1,60x0,95 m.",
-   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 9. Señalética\r\nSe deberá suministrar 30 unidades, conforme a las siguientes características: Sintra con\r\nadhesivo impreso. Dimensiones o capacidad: 0,70x0,50 m.",
-   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 10. Mapa evento\r\nSe deberá suministrar 2 unidades, conforme a las siguientes características: Banner pvc\r\nimpresión 1440 dpi con refuerzos y ojales. Dimensiones o capacidad: 2,00x1,25 m.",
-   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 11. Acrílico Parque Centenario\r\nSe deberá suministrar 2 unidades, conforme a las siguientes características: Acrilico con\r\nimpresión uv. Dimensiones o capacidad: 1,00x2,44 m.",
-   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 12. Gráfica Parque centenario\r\nSe deberá suministrar 1 unidad, conforme a las siguientes características: Adhesivo\r\nimpreso. Dimensiones o capacidad: 2,00x1,25 m.",
-   "Impresión digital CARNAVAL FEST 09 Y 10 DE ENERO 2027\r\nÍtem 13. Pórtico grande calle 2\r\nSe deberá suministrar 1 unidad, conforme a las siguientes características: Sintra con\r\nadhesivo impreso. Forrado estructuras porticos medidas 12x5mt. Dimensiones o\r\ncapacidad: 70,2 m².",
-   "Impresión digital CARNAVAL ANDINO 22, 23 Y 24 DE ENERO 2027\r\nÍtem 14. Cenefa Circuito Carnaval\r\nSe deberá suministrar 160 unidades, conforme a las siguientes características: Banner\r\nPVC impresión 1440 dpi con refuerzos y ojales. Dimensiones o capacidad: 2,44x0,74 m.",
-   "Impresión digital CARNAVAL ANDINO 22, 23 Y 24 DE ENERO 2027\r\nÍtem 15. Carpeta A4\r\nSe deberá suministrar 300 unidades, conforme a las siguientes características: Papel\r\ncouché 300g con laminado mate. Carpeta corporativa con bolsillo interior. Dimensiones o\r\ncapacidad: 23,5x",
-   "Impresión digital CARNAVAL ANDINO 22, 23 Y 24 DE ENERO 2027\r\nÍtem 16. Credencial\r\nSe deberá suministrar un total de 500 credenciales confeccionadas en PAI, con impresión\r\nUV, sublimación a todo color por ambas caras (tiro y retiro) y terminación mate, de\r\ndimensiones de 16",
-   "Impresión digital CARNAVAL ANDINO 22, 23 Y 24 DE ENERO 2027\r\nÍtem 17. Stickers\r\nSe deberá suministrar 10.000 unidades, conforme a las siguientes características: Sticker\r\nadhesivo troquelado. Dimensiones o capacidad: 7x7 cm.",
-   "Impresión digital CARNAVAL ANDINO 22, 23 Y 24 DE ENERO 2027\r\nÍtem 18. Lanyard\r\nSe deberá suministrar 250 unidades, conforme a las siguientes características: Tela.\r\nLanyard sublimado según requerimiento. Dimensiones o capacidad: 100x2,5cm.",
-   "Impresión digital CARNAVAL ANDINO 22, 23 Y 24 DE ENERO 2027\r\nÍtem 19. Bolsas Morral\r\nSe deberá suministrar 300 unidades, conforme a las siguientes características: Poliester.\r\nBolso con logos según requerimiento. Dimensiones o capacidad: 40x30 cm.",
-   "Impresión digital CARNAVAL ANDINO 22, 23 Y 24 DE ENERO 2027\r\nÍtem 20. Pañuelos\r\nSe deberá suministrar 450 unidades, conforme a las siguientes características: Algodón /\r\nPoliester. Pañuelo sublimado según requerimiento. Dimensiones o capacidad: 0,5x0,5 m."
-  ],
-  "organismo": "CORPORACION MUNICIPAL DE FOMENTO   PRODUCTIVO DE ARICA",
-  "region": "Región de Arica y Parinacota",
-  "comuna": "Arica",
-  "monto": 72800000.0,
-  "moneda": "CLP",
-  "publicada": "2026-12-21T16:04:31.163000-03:00",
-  "cierre": "2026-12-31T11:30:00-03:00",
-  "ofertas": null,
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1232837-28-LE26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 6,
-    "terminos": [
-     "escenario",
-     "evento",
-     "eventos"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 12 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "1232837-29-LE26",
-  "tipo": "Licitación",
-  "nombre": "PRODUCCION EVENTO CENA GALA INKAS Y ÑUSTAS 2027",
-  "descripcion": "LLa presente licitación tiene por objeto la contratación del servicio de producción integral\r\ndel evento “CENA GALA INKAS Y ÑUSTAS 2027”, que se realizará en un hotel de la ciudad de\r\nArica, desde las 18:00 horas del 13 de enero hasta las 02:00 horas del 14 de enero de 2027,\r\npara aproximadamente 250 asistentes. El servicio comprende el recinto hotelero, la cena, el\r\nmobiliario, la decoración, ornamentación y ambientación, el equipamiento técnico, la\r\nconducción, la musicalización, las presentaciones artísticas, los souvenirs y el apoyo de\r\nproducción, conforme al Anexo N.o 4 y a las Especificaciones Técnicas.\r\nAsimismo, será responsabilidad del adjudicatario adoptar todas las medidas técnicas,\r\noperacionales y de seguridad necesarias para asegurar la adecuada prestación del servicio\r\ndurante la totalidad del desarrollo del evento, cumpliendo la normativa legal y\r\nreglamentaria vigente aplicable.",
-  "productos": [
-   "Producción de eventos SERVICIO DE PRODUCCION DE EVENTOS CENA GALA INKAS Y ÑUSTAS 2027 SEGUN ESPECIFICACIONES TECNICAS"
-  ],
-  "organismo": "CORPORACION MUNICIPAL DE FOMENTO   PRODUCTIVO DE ARICA",
-  "region": "Región de Arica y Parinacota",
-  "comuna": "Arica",
-  "monto": null,
-  "moneda": "CLP",
-  "publicada": "2026-12-21T20:12:40.130000-03:00",
-  "cierre": "2026-12-31T11:30:00-03:00",
-  "ofertas": null,
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1232837-29-LE26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 9,
-    "terminos": [
-     "produccion de eventos",
-     "produccion integral",
-     "evento",
-     "eventos"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 12 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "3947-737-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE SONIDO E ILUMINACIONPARA FIESTA DE INAUGURACIÓN DEL CLUB DE HUASO VIENTO Y TIERRA",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE SANTA JUANA",
-  "region": "Región del Biobío",
-  "comuna": "",
-  "monto": 1100000,
-  "moneda": "CLP",
-  "publicada": "2026-12-30T11:28:00-03:00",
-  "cierre": "2026-12-31T11:40:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=3947-737-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 6,
-    "terminos": [
-     "sonido",
-     "fiesta",
-     "inauguracion"
-    ]
-   }
-  },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
- },
- {
-  "codigo": "5520-1001-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Servicio de aseo industrial sede de Arica",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "UNIVERSIDAD DE CHILE",
-  "region": "Región de Arica y Parinacota",
-  "comuna": "",
-  "monto": 7200000,
-  "moneda": "CLP",
-  "publicada": "2026-12-30T11:48:00-03:00",
-  "cierre": "2026-12-31T11:50:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=5520-1001-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "servicio de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "2462-54-LE26",
-  "tipo": "Licitación",
-  "nombre": "EVENTOS ACTIVANDO PROVIDENCIA Y FERIA DE SERVICIOS",
-  "descripcion": "La Municipalidad de Providencia, a través del Departamento de Organizaciones Comunitarias, llevará a cabo cinco jornadas denominadas “Activando Providencia Verano 2027” y una “Feria de Servicios y Convenios”, dirigidas a los vecinos y vecinas de la comuna, con el propósito de generar espacios de encuentro, recreación y participación en los distintos barrios de Providencia.",
-  "productos": [
-   "Producción de eventos PRODUCCIÓN DE “EVENTOS ACTIVANDO PROVIDENCIA Y FERIA DE SERVICIOS”, SEGUN BASES."
-  ],
-  "organismo": "I MUNICIPALIDAD DE PROVIDENCIA",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "Providencia",
-  "monto": 25000000.0,
-  "moneda": "CLP",
-  "publicada": "2026-12-21T11:18:29.797000-03:00",
-  "cierre": "2026-12-31T11:59:00-03:00",
-  "ofertas": null,
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2462-54-LE26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 7,
-    "terminos": [
-     "produccion de eventos",
-     "eventos",
-     "feria"
-    ]
-   }
-  },
-  "recomendacion": "No postular",
-  "motivo": "Cierra en 13 horas: muy poco tiempo para preparar una buena oferta."
- },
- {
-  "codigo": "892203-26-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Servicio de aseo y limpieza de las dependencias del Servicio Electoral Dirección Regional de Atacama.",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "SERVICIO ELECTORAL",
-  "region": "Región de Atacama",
-  "comuna": "",
-  "monto": 6000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-29T15:53:00-03:00",
-  "cierre": "2026-12-31T12:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=892203-26-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 10,
-    "terminos": [
-     "servicio de aseo",
-     "limpieza",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "3811-493-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE AMPLIFICACIÓN",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE ISLA DE MAIPO",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 480000,
-  "moneda": "CLP",
-  "publicada": "2026-12-30T12:10:00-03:00",
-  "cierre": "2026-12-31T12:12:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=3811-493-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "amplificacion"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
   "codigo": "1049-2104-COT26",
   "tipo": "Compra Ágil",
   "nombre": "SERVICIO DE FUMIGACIÓN Y SANITIZACIÓN SEDE REGIONAL IFOP ARICA",
@@ -622,8 +24,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -650,8 +52,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1232837-162-COT26",
@@ -678,8 +80,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "3881-327-COT26",
@@ -706,8 +108,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 2 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1081-1-L126",
@@ -737,7 +139,7 @@
    }
   },
   "recomendacion": "No postular",
-  "motivo": "Cierra en 17 horas: muy poco tiempo para preparar una buena oferta.",
+  "motivo": "Cierra en 3 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -764,8 +166,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1274565-152-COT26",
@@ -792,8 +194,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 4 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "1456841-91-COT26",
@@ -820,8 +222,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -849,8 +251,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 5 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -898,6 +300,89 @@
   "ofertas": 0,
   "llamado": "primer_llamado",
   "url": "https://buscador.mercadopublico.cl/ficha?code=1389584-147-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "amplificacion"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "2817-878-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DE PRODUCCIÓN INTEGRAL",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE SAN FERNANDO",
+  "region": "Región del Libertador General Bernardo O´Higgins",
+  "comuna": "",
+  "monto": 2800000,
+  "moneda": "CLP",
+  "publicada": "2026-12-29T16:51:00-03:00",
+  "cierre": "2027-01-01T09:10:00-03:00",
+  "ofertas": 1,
+  "llamado": "segundo_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=2817-878-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "produccion integral"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "1233619-837-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DE ASEO EDIFICIOS SLEP MAULE COSTA CONSTITUCIÓN PERÍODO ENERO 2027",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA MAULE COSTA",
+  "region": "Región del Maule",
+  "comuna": "",
+  "monto": 850000,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T11:32:00-03:00",
+  "cierre": "2027-01-01T12:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1233619-837-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "servicio de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "servicio"
+ },
+ {
+  "codigo": "525512-343-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Servicio de Amplificación y Musicalización Cierre Campeonato Colchane 2027",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE COLCHANE",
+  "region": "Región de Tarapacá",
+  "comuna": "",
+  "monto": 7000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T12:00:00-03:00",
+  "cierre": "2027-01-01T12:05:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=525512-343-COT26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 4,
@@ -1080,6 +565,33 @@
   "subtipo": "servicio"
  },
  {
+  "codigo": "3177-185-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Servicio de Catering para Ceremonia de Premiación del Departamento de Educación (se adjunta requerimiento y ficha para cotizar)",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "ILUSTRE MUNICIPALIDAD DE MACHALI",
+  "region": "Región del Libertador General Bernardo O´Higgins",
+  "comuna": "",
+  "monto": 500000,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T08:37:00-03:00",
+  "cierre": "2027-01-04T08:45:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=3177-185-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "ceremonia"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
   "codigo": "1059109-125-COT26",
   "tipo": "Compra Ágil",
   "nombre": "SERVICIO DESRATIZACION Y SANITIZACIÓN",
@@ -1192,6 +704,34 @@
   },
   "recomendacion": "Revisar",
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "1070620-4966-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "xar. compra de indicador de limpieza termo lavadora PROGRAMA ESTERILIZACION",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "HOSPITAL DOCTOR ERNESTO TORRES GALDAMES",
+  "region": "Región de Tarapacá",
+  "comuna": "",
+  "monto": 1000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-29T17:15:00-03:00",
+  "cierre": "2027-01-04T10:00:00-03:00",
+  "ofertas": 6,
+  "llamado": "segundo_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1070620-4966-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 4,
+    "terminos": [
+     "limpieza"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
+  "subtipo": "servicio"
  },
  {
   "codigo": "1080095-236-COT26",
@@ -1364,6 +904,35 @@
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
   "subtipo": "servicio"
+ },
+ {
+  "codigo": "777304-3907-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Articulos de Aseo",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "HOSPITAL CLINICO METROPOLITANO DE LA FLORIDA DOCTORA ELOISA DIAZ",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 500000,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T11:37:00-03:00",
+  "cierre": "2027-01-04T11:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=777304-3907-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "articulos de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "insumos"
  },
  {
   "codigo": "2546-1310-COT26",
@@ -2241,6 +1810,33 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
+  "codigo": "1658-1917-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "S86-2026/ DEPARTAMENTO DE RELACIONES PÚBLICAS / SERVICIO DE PRODUCCIÓN SEMINARIO INTERNACIONAL DE AJEDREZ. EDUCACIÓN Y PENSAMIENTO CIENTIFICO",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE TEMUCO",
+  "region": "Región de la Araucanía",
+  "comuna": "",
+  "monto": 4000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T12:02:00-03:00",
+  "cierre": "2027-01-04T16:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=1658-1917-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "seminario"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
   "codigo": "3880-90-LE26",
   "tipo": "Licitación",
   "nombre": "SERV. PRODUCCIÓN DE ACTIVIDAD FIESTA DEL CHANCHO",
@@ -2418,6 +2014,35 @@
   "subtipo": "insumos"
  },
  {
+  "codigo": "759-478-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DE ASEO SEREMI VALPARAISO",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "SUBSECRETARIA DEL MINISTERIO DE JUSTICIA",
+  "region": "Región de Valparaíso",
+  "comuna": "",
+  "monto": 2320500,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T10:17:00-03:00",
+  "cierre": "2027-01-05T08:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=759-478-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "servicio de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "servicio"
+ },
+ {
   "codigo": "1803-9-LE26",
   "tipo": "Licitación",
   "nombre": "Contratación Servicio de Aseo en dependencias de JUNAEB Provincia de Palena",
@@ -2538,6 +2163,34 @@
   "recomendacion": "Revisar",
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar.",
   "subtipo": "servicio"
+ },
+ {
+  "codigo": "449-403-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Producción de Eventos",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE LA REINA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "monto": 5000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T10:27:00-03:00",
+  "cierre": "2027-01-05T12:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=449-403-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "produccion de eventos",
+     "eventos"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
   "codigo": "5519-229-COT26",
@@ -2733,6 +2386,35 @@
   },
   "recomendacion": "Revisar",
   "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+ },
+ {
+  "codigo": "759-477-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DE ASEO SEREMI OHIGGINS",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "SUBSECRETARIA DEL MINISTERIO DE JUSTICIA",
+  "region": "Región del Libertador General Bernardo O´Higgins",
+  "comuna": "",
+  "monto": 6732000,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T09:56:00-03:00",
+  "cierre": "2027-01-06T08:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=759-477-COT26",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "servicio de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "servicio"
  },
  {
   "codigo": "2783-21-LE26",
