@@ -1,115 +1,5 @@
 [
  {
-  "codigo": "1389584-147-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Adquisición de sistema de amplificación profesional para Escuela Chorombo Bajo G-733",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "DIRECCION COMUNAL DE EDUCACION - CORP MARIA PINTO",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 1774929,
-  "moneda": "CLP",
-  "publicada": "2026-12-29T10:27:00-03:00",
-  "cierre": "2027-01-01T08:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1389584-147-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "amplificacion"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
-  "codigo": "2817-878-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE PRODUCCIÓN INTEGRAL",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE SAN FERNANDO",
-  "region": "Región del Libertador General Bernardo O´Higgins",
-  "comuna": "",
-  "monto": 2800000,
-  "moneda": "CLP",
-  "publicada": "2026-12-29T16:51:00-03:00",
-  "cierre": "2027-01-01T09:10:00-03:00",
-  "ofertas": 1,
-  "llamado": "segundo_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=2817-878-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "produccion integral"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
-  "codigo": "1233619-837-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE ASEO EDIFICIOS SLEP MAULE COSTA CONSTITUCIÓN PERÍODO ENERO 2027",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA MAULE COSTA",
-  "region": "Región del Maule",
-  "comuna": "",
-  "monto": 850000,
-  "moneda": "CLP",
-  "publicada": "2026-12-31T11:32:00-03:00",
-  "cierre": "2027-01-01T12:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1233619-837-COT26",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "servicio de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
-  "subtipo": "servicio"
- },
- {
-  "codigo": "525512-343-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "Servicio de Amplificación y Musicalización Cierre Campeonato Colchane 2027",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I MUNICIPALIDAD DE COLCHANE",
-  "region": "Región de Tarapacá",
-  "comuna": "",
-  "monto": 7000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-31T12:00:00-03:00",
-  "cierre": "2027-01-01T12:05:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=525512-343-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 4,
-    "terminos": [
-     "amplificacion"
-    ]
-   }
-  },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
- },
- {
   "codigo": "1456841-93-COT26",
   "tipo": "Compra Ágil",
   "nombre": "P01 - SERVICIO DE PRODUCCIÓN DE EVENTOS - INSTALACIÓN SLEP TALAGANTE 2027",
@@ -164,6 +54,35 @@
   },
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "620956-2-COT27",
+  "tipo": "Compra Ágil",
+  "nombre": "SERVICIO DE ASEO COMPLEJO FRONTERIZO JEINIMENI",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
+  "region": "Región Aysén del General Carlos Ibáñez del Campo",
+  "comuna": "",
+  "monto": 5850000,
+  "moneda": "CLP",
+  "publicada": "2027-01-01T08:39:00-03:00",
+  "cierre": "2027-01-02T10:00:00-03:00",
+  "ofertas": 0,
+  "llamado": "primer_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=620956-2-COT27",
+  "rubros": {
+   "aseo": {
+    "puntaje": 6,
+    "terminos": [
+     "servicio de aseo",
+     "aseo"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "subtipo": "servicio"
  },
  {
   "codigo": "4404-155-COT26",
@@ -222,6 +141,33 @@
   "recomendacion": "Postular",
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
   "subtipo": "servicio"
+ },
+ {
+  "codigo": "525512-343-COT26",
+  "tipo": "Compra Ágil",
+  "nombre": "Servicio de Amplificación y Musicalización Cierre Campeonato Colchane 2027",
+  "descripcion": "",
+  "productos": [],
+  "organismo": "I MUNICIPALIDAD DE COLCHANE",
+  "region": "Región de Tarapacá",
+  "comuna": "",
+  "monto": 7000000,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T12:00:00-03:00",
+  "cierre": "2027-01-02T12:09:00-03:00",
+  "ofertas": 0,
+  "llamado": "segundo_llamado",
+  "url": "https://buscador.mercadopublico.cl/ficha?code=525512-343-COT26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 4,
+    "terminos": [
+     "amplificacion"
+    ]
+   }
+  },
+  "recomendacion": "Revisar",
+  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
  },
  {
   "codigo": "2564-217-COT26",
