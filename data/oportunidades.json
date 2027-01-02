@@ -1,90 +1,5 @@
 [
  {
-  "codigo": "1456841-93-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "P01 - SERVICIO DE PRODUCCIÓN DE EVENTOS - INSTALACIÓN SLEP TALAGANTE 2027",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "monto": 2900000,
-  "moneda": "CLP",
-  "publicada": "2026-12-31T12:36:00-03:00",
-  "cierre": "2027-01-02T09:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=1456841-93-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 6,
-    "terminos": [
-     "produccion de eventos",
-     "eventos"
-    ]
-   }
-  },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
- },
- {
-  "codigo": "439-547-COT26",
-  "tipo": "Compra Ágil",
-  "nombre": "CONTRATACIÓN SERVICIO DE AMPLIFICACIÓN PARA CEREMONIA JARDINES INFANTILES",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "I. Municipalidad Sagrada Familia",
-  "region": "Región del Maule",
-  "comuna": "",
-  "monto": 1000000,
-  "moneda": "CLP",
-  "publicada": "2026-12-31T12:16:00-03:00",
-  "cierre": "2027-01-02T10:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=439-547-COT26",
-  "rubros": {
-   "produccion-eventos": {
-    "puntaje": 8,
-    "terminos": [
-     "amplificacion",
-     "ceremonia"
-    ]
-   }
-  },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
- },
- {
-  "codigo": "620956-2-COT27",
-  "tipo": "Compra Ágil",
-  "nombre": "SERVICIO DE ASEO COMPLEJO FRONTERIZO JEINIMENI",
-  "descripcion": "",
-  "productos": [],
-  "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
-  "region": "Región Aysén del General Carlos Ibáñez del Campo",
-  "comuna": "",
-  "monto": 5850000,
-  "moneda": "CLP",
-  "publicada": "2027-01-01T08:39:00-03:00",
-  "cierre": "2027-01-02T10:00:00-03:00",
-  "ofertas": 0,
-  "llamado": "primer_llamado",
-  "url": "https://buscador.mercadopublico.cl/ficha?code=620956-2-COT27",
-  "rubros": {
-   "aseo": {
-    "puntaje": 6,
-    "terminos": [
-     "servicio de aseo",
-     "aseo"
-    ]
-   }
-  },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
-  "subtipo": "servicio"
- },
- {
   "codigo": "4404-155-COT26",
   "tipo": "Compra Ágil",
   "nombre": "adquisición de artículos de aseo para establecimientos JUNJI y DAEM de la comuna de San Clemente s/c 1352",
@@ -109,8 +24,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "insumos"
  },
  {
@@ -138,8 +53,8 @@
     ]
    }
   },
-  "recomendacion": "Postular",
-  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar.",
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.",
   "subtipo": "servicio"
  },
  {
@@ -166,8 +81,8 @@
     ]
    }
   },
-  "recomendacion": "Revisar",
-  "motivo": "Calza en parte con el rubro: revisa el detalle antes de cotizar."
+  "recomendacion": "No postular",
+  "motivo": "Cierra en 1 horas: muy poco tiempo para preparar una buena oferta."
  },
  {
   "codigo": "2564-217-COT26",
@@ -2079,6 +1994,37 @@
   "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
  },
  {
+  "codigo": "3938-47-LE26",
+  "tipo": "Licitación",
+  "nombre": "“PRODUCCIÓN CEREMONIA Y SHOW ANIVERSARIO N°46",
+  "descripcion": "CONTRATACION SERVICIO DE “PRODUCCIÓN CEREMONIA Y SHOW ANIVERSARIO N°46 DE LA COMUNA DE CURARREHUE",
+  "productos": [
+   "Producción de eventos “PRODUCCIÓN CEREMONIA Y SHOW ANIVERSARIO N°46"
+  ],
+  "organismo": "ILUSTRE MUNICIPALIDAD DE CURARREHUE",
+  "region": "Región de la Araucanía",
+  "comuna": "Curarrehue",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T12:00:19.940000-03:00",
+  "cierre": "2027-01-05T16:17:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3938-47-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 10,
+    "terminos": [
+     "produccion de eventos",
+     "ceremonia",
+     "eventos",
+     "aniversario"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
   "codigo": "1221016-286-COT26",
   "tipo": "Compra Ágil",
   "nombre": "Limpieza y mantención integral de alcantarillados para  jardines infantiles.",
@@ -3267,6 +3213,36 @@
      "produccion de eventos",
      "eventos",
      "feria"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "3882-113-LE26",
+  "tipo": "Licitación",
+  "nombre": "SERVICIO DE PANTALLAS LED EVENTOS MUNICIPALES 2027",
+  "descripcion": "Lo anterior tiene por objeto la contratación del servicio de arriendo, instalación, operación técnica y desmontaje de pantallas LED, incluyendo el suministro de equipamiento audiovisual, estructuras de soporte, energía eléctrica, personal técnico especializado y todos los recursos necesarios para su correcta ejecución, para actividades municipales de la Ilustre Municipalidad de Llay Llay.",
+  "productos": [
+   "Pantallas de proyección  Servicio de Pantalla LED P3.9 – 3 m x 2 m, Servicio de Pantalla LED P3.9 – 4 m x 3 m, Servicio de pantalla LED P3.9 de 5 m x 3 m de acuerdo a especificaciones técnicas adjuntas"
+  ],
+  "organismo": "I MUNICIPALIDAD DE LLAY LLAY",
+  "region": "Región de Valparaíso",
+  "comuna": "Llay-Llay",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T10:39:41.987000-03:00",
+  "cierre": "2027-01-11T15:00:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3882-113-LE26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "pantalla led",
+     "eventos",
+     "audiovisual"
     ]
    }
   },
@@ -4702,6 +4678,38 @@
   "cierre": "2027-01-20T10:00:00-03:00",
   "ofertas": null,
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4168-122-LP26",
+  "rubros": {
+   "produccion-eventos": {
+    "puntaje": 6,
+    "terminos": [
+     "produccion de eventos",
+     "eventos"
+    ]
+   }
+  },
+  "recomendacion": "Postular",
+  "motivo": "Calza claramente con el rubro y hay tiempo para cotizar."
+ },
+ {
+  "codigo": "3608-37-LP26",
+  "tipo": "Licitación",
+  "nombre": "Servicio de producción de eventos temporada estival 2027 Comuna de Saavedra",
+  "descripcion": "Servicio de producción de eventos temporada estival 2027 comuna de Saavedra, destinado a la ejecución de la Expo Campesina, el Encuentro Internacional de Danza y la Noche Saavedrina. Se adjunta bases administrativas, bases técnicas y anexos.",
+  "productos": [
+   "Producción de eventos Servicio de producción de eventos “Expo Campesina 2027”. Según Bases.",
+   "Producción de eventos Servicio de producción de eventos “Encuentro Internacional de Danza 2027, Puerto Domínguez”. Según Bases.",
+   "Producción de eventos Servicio de producción de eventos “Encuentro Internacional de Danza 2027, Puerto Saavedra”. Según Bases.",
+   "Producción de eventos Servicio de producción de eventos “Noche Saavedrina 2027”. Según Bases."
+  ],
+  "organismo": "I MUNICIPALIDAD DE SAAVEDRA",
+  "region": "Región de la Araucanía",
+  "comuna": "Puerto Saavedra",
+  "monto": null,
+  "moneda": "CLP",
+  "publicada": "2026-12-31T11:38:38.103000-03:00",
+  "cierre": "2027-01-20T10:03:00-03:00",
+  "ofertas": null,
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3608-37-LP26",
   "rubros": {
    "produccion-eventos": {
     "puntaje": 6,
