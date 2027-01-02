@@ -1,11 +1,5 @@
 Resumen de Producción de eventos — 2027-01-02
-52 oportunidades abiertas; se muestran 15, por fecha de cierre.
-
-- [No postular] Servicio de Amplificación y Musicalización Cierre Campeonato Colchane 2027
-  Compra Ágil · I MUNICIPALIDAD DE COLCHANE · Región de Tarapacá
-  Cierra en 1 horas (sáb 2 ene, 12:09) · $7.000.000 · Código 525512-343-COT26
-  Motivo: Cierra en 1 horas: muy poco tiempo para preparar una buena oferta.
-  Enlace: https://buscador.mercadopublico.cl/ficha?code=525512-343-COT26
+51 oportunidades abiertas; se muestran 15, por fecha de cierre.
 
 - [Revisar] SERVICIO DE AUDIO E ILUMINACIÓN FIESTA DEL FUEGO 2027
   Compra Ágil · I MUNICIPALIDAD DE COINCO · Región del Libertador General Bernardo O´Higgins
@@ -75,13 +69,13 @@ Resumen de Producción de eventos — 2027-01-02
 
 - [Postular] Producción de Eventos
   Compra Ágil · I MUNICIPALIDAD DE LA REINA · Región Metropolitana de Santiago
-  Cierra en 3 días (mar 5 ene, 12:00) · $5.000.000 · Código 449-403-COT26
+  Cierra en 2 días (mar 5 ene, 12:00) · $5.000.000 · Código 449-403-COT26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=449-403-COT26
 
 - [Revisar] Servicio de trabajo menor Sala Seminario, Edificio de Electrotecnologías.
   Compra Ágil · UNIVERSIDAD DE CHILE · Región Metropolitana de Santiago
-  Cierra en 3 días (mar 5 ene, 12:00) · $4.600.000 · Código 5519-229-COT26
+  Cierra en 2 días (mar 5 ene, 12:00) · $4.600.000 · Código 5519-229-COT26
   Motivo: Calza en parte con el rubro: revisa el detalle antes de cotizar.
   Enlace: https://buscador.mercadopublico.cl/ficha?code=5519-229-COT26
 
@@ -90,6 +84,12 @@ Resumen de Producción de eventos — 2027-01-02
   Cierra en 3 días (mar 5 ene, 15:40) · Monto no informado · Código 3986-68-LE26
   Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
   Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3986-68-LE26
+
+- [Postular] “PRODUCCIÓN CEREMONIA Y SHOW ANIVERSARIO N°46
+  Licitación · ILUSTRE MUNICIPALIDAD DE CURARREHUE · Región de la Araucanía
+  Cierra en 3 días (mar 5 ene, 16:17) · Monto no informado · Código 3938-47-LE26
+  Motivo: Calza claramente con el rubro y hay tiempo para cotizar.
+  Enlace: https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3938-47-LE26
 
 Fuente: Dirección ChileCompra, con datos de la API pública de Mercado Público.
 Oferta Lista es un servicio independiente. No es parte de ChileCompra ni de Mercado Público.
